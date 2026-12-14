@@ -6,193 +6,125 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="apple-mobile-web-app-title" content="GTD">
+<meta name="apple-mobile-web-app-title" content="RD · GTD">
 <meta name="theme-color" content="#0e1015">
-<title>GTD · Особиста система</title>
+<title>RD · GTD</title>
+<link rel="apple-touch-icon" sizes="180x180" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0BAMAAADP4xsBAAAAJFBMVEVwiL0YIT0XITwXITsWITsSGjAQFSUPFSUPFSQPFSMKFTELESBLgH5jAAAHZ0lEQVR42u2bPW/bRhjHH6ZW0FoLjyBT1F5KVv4ALZDddOOlWUTHGhIvySLJ0K4oyNIulAMv7VAbgZeoSJdMMqDYMfjlekfqhffcC+8oB+igZ4lNW78c//fc6/M3nH21gA16g96gN+gNeoPeoGuhx8PuPHqje0WPu6fZMi67vXtDj7vn2U1CCNAgxD/J7rr9+0EP32Z/5NhFOI8o/B7Q41527ULRYBYF/Pss7a+LTgcZoznE78wjJux/Iue3/fXQ6duZy8Cd4wMyD/+wE7Jnu3e9ddDp+TVrYecZIdEyCGl1Qvr40V2/Pjod/EWbFxwTL+IiJHtHbiUbtORr1uQYgXO416Fd8MOXfk10Tj4mkTTIYUzZN6Na6P4MwHumINOG7yUAuxd10OmdC96RFykjDCj7pGePHg9ccHRkxg7BUXelEn16Dc6xlsw0ceHhjS06/QwQkKgiwkMXdnt2aCZHEEeVQRJwVCNegR5SOZLIIPx9aF7YoNNz13nimaCZ3Cd9C/Tp1EDoOTtR9aQUnd4YysEicOFp3xg9aEPgmaLDGJwbU3R6adFo2pNt2O0bokdT8D1zdLgnV1uGHoATRxbhteF53widXlsoPVe7eWmEHrg2Sudqu3BjgrZudJ7bko4U0W/ato1muS3JP5B04pZni6bNfj6qRFM9fGt05EOzX4m278SiI0VFBPQ7aNg3mikiTCQg0SOqEYGoCEYP9uvoIVVEQJf1CMkqPPTEExQ5HWnRvB57n1ZRbM+C1fcE5wgeNRg9Lenhu6WTwA6bscIPq+8/emjUNG616IH7TSRFA+yQMprC/+HYYRuLjdBvyvMHjwaKKqNhK0HT3+5Ig6ZSR6pWwzZCw47Hpx8SG9RSYzRMEJo+4BrSuNSg6Sg/UKMDD6G5ZgtiIzQ3Vefo5guaaYlbKJKj6ZOj+RkvQZmtRo9n3KyXo7fzU9cL9qUT52j6xPttIirSQmID6sUEd+O2lw/Cad7IAk2fEP8DLH64yuymBs31YgnN3paiJ0t0FO4wNDdJttytWyX6LdeLHDrO33+FLpKFFxv1I/AJwjUDox0OPcFi0zfToPm1vIye8FrnQwT3YwxPRwo0XgZWGUIIYz6IyuhcbG4ZReMR1AkyRz+hcfiplNdqNJ8ioE6QAu2sbkF8Hu3mA5RDf6vU+ncJWpxDFlq7eKi3+EUMlDOIcuZTolH2gTr3MHoSRXpBUPbx6ECDZg2sjwYNerU2KjOEJnZ551dCjy/Q7oZDFzMHRqPTA5fYZfRnGbpJp+t82psgdCyMRjRmgBsxB5F0NOaUAx5dLDjm6ESC9ubvvs13I2nniwPai1ijlxMonq+38TanqUI7KnSC85p4HwDnXi30UpHF2kgOP4prow49VaKLiSqOFiv6v/MVHeVei9uKmKEX6YD2IfgQWAe9UIRHO0iPeuigtA9R7PnqoueKaHaq9dH5gNwm6v11bXQh9lYJHXwUz4Dm6PwsM8+vMN9Vls4yieTaS43GQyY/b3nLu3b2tfIEthgyI0O0/QVD03B6+n+h1ZNqvCZauYDN6p38TdB/r4tuqdDCZsE6YjgZfR20dvfU+HroB2vpodlOvnnJ71St40clWpyfLBPEfXhpeOBYb5xj9D2OGHRGXy/70GWL7ki6Xu5htDz7QvKEC+k6oD9I4yPY4jN+h3DRSTxpgji3ppcWy+U3ARRBUp0gqBulF6qhQAZpdwe6qxb5BBW4IloiXBij63FQ3yBqGi1rdsW11tlLR7LbkqFlv8f3oniFmIgSSsOv6kWEpkfHwDPRA8S7+Vh/OykZj2FbjnYqxqKAfvcnFvEnV4FOqq7dxavxX6pTT4YWiwUgFDiEA5scjfqb1apGFbUCVzjBGqGj/coyRDpFnzFEB+53VSUfuoXiFWkZaS2r3ckKVbFR8vGL/z5UF6qoIgf2QyaAh5eVaDog0ahRDHSvqpYJlfVXRT8mNUqZuAArV4R7M1Y3NinACrVuabOPOM3aQgFMjh5OBSHFlSDk618No4o0S+0G98kgtE9qVfX/JXD+nvBxwm8WfN6kI+1EhR1iBo0YbUS4OCAGjVaYOFxcleZbzZfsWq65iYPln/lOW+XhUBhmqNqme1Yqh2NhmGGupwqnVjnrd21sPrnPx+hU7SXSnNag0yvXyEMUHgMM7CxVZ68NLGaF60npu1Pa1wZtmiVV9rWAuYdGtug0o8ldwWYb74G96e5sOKOzUOxVkDU2RNBbJzXs0E9crXkSdIbPV5StSu+c7Ogsn1oz6RV9Y19u+SSP6c+crK6Z9GzI/MCkEwtw4jObqpP16ht3hxlrW9D5mYMT75BVv0nWXcduPLx6xUzBQedXUtiCCXME52X0oIJcaZIeXs1yT7RHVwB20M1d0mBiZK62dqeDLC45u+dVTZLdVhreqw3p4272hfCrLhlkw2qfvomNftjPsoTMdyMOCbLswsSjb2b+H/ausixjKy5z/w+7o7N7Q1N4t9t7//79FfvX8CM2f2jxmobFr2/+8mSD3qA36A16g96g+fgPFSANi7S4aP0AAAAASUVORK5CYII=">
 <style>
-:root{--bg:#0e1015;--surface:#171a22;--surface2:#202531;--border:#2b3242;--text:#eef2f7;--muted:#8c96ab;--accent:#5b8cff;--accent-soft:rgba(91,140,255,.16);--green:#34d399;--green-soft:rgba(52,211,153,.15);--yellow:#fbbf24;--yellow-soft:rgba(251,191,36,.15);--red:#f87171;--red-soft:rgba(248,113,113,.15);--r:14px;}
-body.light{--bg:#f3f5f9;--surface:#ffffff;--surface2:#eaeef5;--border:#d8dfec;--text:#171c26;--muted:#647087;--accent:#3b6ef5;--accent-soft:rgba(59,110,245,.12);--green:#16a34a;--green-soft:rgba(22,163,74,.12);--yellow:#ca8a04;--yellow-soft:rgba(202,138,4,.12);--red:#dc2626;--red-soft:rgba(220,38,38,.12);}
+:root{--bg:#0e1015;--sf:#171a22;--sf2:#202531;--bd:#2b3242;--tx:#eef2f7;--mu:#8c96ab;--ac:#5b8cff;--acs:rgba(91,140,255,.16);--gn:#34d399;--gns:rgba(52,211,153,.15);--yl:#fbbf24;--yls:rgba(251,191,36,.15);--rd:#f87171;--rds:rgba(248,113,113,.15);--r:14px;}
+body.light{--bg:#f3f5f9;--sf:#fff;--sf2:#eaeef5;--bd:#d8dfec;--tx:#171c26;--mu:#647087;--ac:#3b6ef5;--acs:rgba(59,110,245,.12);--gn:#16a34a;--gns:rgba(22,163,74,.12);--yl:#ca8a04;--yls:rgba(202,138,4,.12);--rd:#dc2626;--rds:rgba(220,38,38,.12);}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent;}
-html,body{margin:0;padding:0;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text",sans-serif;line-height:1.4;}
-input,select,textarea,button{font-family:inherit;font-size:16px;color:var(--text);}
-button{cursor:pointer;border:none;background:var(--surface2);border-radius:11px;padding:9px 13px;font-weight:500;}
+html,body{margin:0;padding:0;background:var(--bg);color:var(--tx);font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text",sans-serif;line-height:1.4;}
+input,select,textarea,button{font-family:inherit;font-size:16px;color:var(--tx);}
+button{cursor:pointer;border:none;background:var(--sf2);border-radius:11px;padding:9px 13px;font-weight:500;}
 button:active{transform:scale(.97);}
-.btn-p{background:var(--accent);color:#fff;}
-.btn-g{background:var(--green-soft);color:var(--green);border:1px solid var(--green);}
-.btn-r{background:var(--red-soft);color:var(--red);border:1px solid var(--red);}
-.btn-o{background:transparent;border:1px solid var(--border);color:var(--muted);}
-.btn-sm{padding:6px 10px;font-size:13px;border-radius:8px;}
-.topbar{position:sticky;top:0;z-index:30;background:var(--surface);border-bottom:1px solid var(--border);padding:calc(10px + env(safe-area-inset-top)) 14px 10px;display:flex;justify-content:space-between;align-items:center;gap:8px;}
-.topbar-title{font-weight:700;font-size:18px;}
-.sub{font-size:12px;color:var(--muted);}
+.bp{background:var(--ac);color:#fff;}.bg{background:var(--gns);color:var(--gn);border:1px solid var(--gn);}.br{background:var(--rds);color:var(--rd);border:1px solid var(--rd);}.bo{background:transparent;border:1px solid var(--bd);color:var(--mu);}.bs{padding:6px 10px;font-size:13px;border-radius:8px;}
+.top{position:sticky;top:0;z-index:30;background:var(--sf);border-bottom:1px solid var(--bd);padding:calc(10px + env(safe-area-inset-top)) 14px 10px;display:flex;justify-content:space-between;align-items:center;gap:8px;}
+.tt{font-weight:700;font-size:18px;}.sub{font-size:12px;color:var(--mu);}
 .main{max-width:680px;margin:0 auto;padding:12px 12px calc(92px + env(safe-area-inset-bottom));}
-.card{background:var(--surface);border:1px solid var(--border);border-radius:var(--r);padding:14px;margin-bottom:11px;}
-.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap;}
-.sb{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;}
-.inp{width:100%;background:var(--surface2);border:1px solid var(--border);border-radius:10px;padding:10px 12px;outline:none;}
-.inp:focus{border-color:var(--accent);}
-.tabbar{position:fixed;bottom:0;left:0;right:0;z-index:40;background:var(--surface);border-top:1px solid var(--border);display:grid;grid-template-columns:repeat(5,1fr);padding:6px 4px calc(8px + env(safe-area-inset-bottom));}
-.tbtn{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;background:transparent;padding:4px 2px;font-size:11px;color:var(--muted);border-radius:8px;}
-.tbtn.active{color:var(--accent);font-weight:600;}
-.tbtn .ico{font-size:20px;line-height:1.1;}
-.tbadge{position:absolute;top:1px;right:14%;background:var(--accent);color:#fff;font-size:10px;font-weight:700;padding:1px 5px;border-radius:999px;min-width:16px;text-align:center;}
-.habits-row{display:flex;gap:8px;overflow-x:auto;padding-bottom:2px;-webkit-overflow-scrolling:touch;}
-.habit-chip{flex-shrink:0;display:flex;flex-direction:column;gap:4px;padding:9px 11px;border-radius:12px;background:var(--surface2);border:1px solid var(--border);min-width:110px;text-align:left;}
-.habit-chip.done{background:var(--green-soft);border-color:var(--green);}
-.habit-dots{display:flex;gap:3px;font-size:9px;color:var(--muted);}
-.habit-dots .on{color:var(--green);}
-.focus-card{border:1.5px solid var(--accent);background:linear-gradient(180deg,var(--accent-soft),var(--surface) 45%);}
-.focus-title{font-size:18px;font-weight:600;margin:8px 0 10px;word-break:break-word;}
-.timer-row{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;padding-top:10px;border-top:1px solid var(--border);margin-top:10px;}
-.timer-num{font-size:22px;font-weight:700;font-variant-numeric:tabular-nums;}
-.task{display:flex;align-items:flex-start;justify-content:space-between;gap:10px;padding:11px;background:var(--surface2);border-radius:11px;margin-bottom:8px;}
-.task-l{display:flex;gap:10px;align-items:flex-start;flex:1;min-width:0;}
-.chk{width:24px;height:24px;border-radius:7px;border:2px solid var(--muted);display:flex;align-items:center;justify-content:center;flex-shrink:0;background:transparent;padding:0;margin-top:1px;}
-.chk.done{background:var(--green);border-color:var(--green);color:#0b1410;font-weight:800;}
-.ttxt{font-size:15px;word-break:break-word;}
-.ttxt.done{text-decoration:line-through;color:var(--muted);}
-.tags{display:flex;gap:5px;flex-wrap:wrap;margin-top:4px;}
-.tag{font-size:11px;padding:2px 7px;border-radius:6px;background:var(--surface);color:var(--muted);border:1px solid var(--border);}
-.tag-a{color:var(--accent);background:var(--accent-soft);border-color:rgba(91,140,255,.35);}
-.tag-r{color:var(--red);background:var(--red-soft);border-color:rgba(248,113,113,.35);}
-.tag-y{color:var(--yellow);background:var(--yellow-soft);border-color:rgba(251,191,36,.35);}
-.pills{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:8px;}
-.pill{padding:5px 11px;border-radius:999px;font-size:13px;background:var(--surface2);color:var(--muted);border:1px solid var(--border);}
-.pill.active{background:var(--accent);color:#fff;border-color:var(--accent);}
-.menu-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:12px;}
-.menu-tile{display:flex;align-items:center;justify-content:space-between;padding:13px 12px;border-radius:12px;background:var(--surface);border:1px solid var(--border);font-size:14px;font-weight:600;text-align:left;}
-.sgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(42px,1fr));gap:6px;margin-top:8px;}
-.sbtn{height:40px;border-radius:9px;font-weight:600;font-size:14px;border:1px solid var(--border);background:var(--surface2);color:var(--muted);}
-.sbtn.s1{background:var(--yellow-soft);color:var(--yellow);border-color:var(--yellow);}
-.sbtn.s2{background:var(--green-soft);color:var(--green);border-color:var(--green);}
-.modal-bg{position:fixed;inset:0;background:rgba(0,0,0,.68);display:none;align-items:flex-end;justify-content:center;z-index:100;}
-.modal-bg.open{display:flex;}
-.modal{background:var(--surface);border-top:1px solid var(--border);border-radius:18px 18px 0 0;padding:18px 16px calc(22px + env(safe-area-inset-bottom));width:100%;max-width:600px;max-height:88vh;overflow-y:auto;}
+.card{background:var(--sf);border:1px solid var(--bd);border-radius:var(--r);padding:14px;margin-bottom:11px;}
+.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap;}.sb{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;}
+.inp{width:100%;background:var(--sf2);border:1px solid var(--bd);border-radius:10px;padding:10px 12px;outline:none;}.inps{padding:7px 9px;}.inp:focus{border-color:var(--ac);}
+.tabs{position:fixed;bottom:0;left:0;right:0;z-index:40;background:var(--sf);border-top:1px solid var(--bd);display:grid;grid-template-columns:repeat(5,1fr);padding:6px 4px calc(8px + env(safe-area-inset-bottom));}
+.tb{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;background:transparent;padding:4px 2px;font-size:11px;color:var(--mu);border-radius:8px;}
+.tb.on{color:var(--ac);font-weight:600;}.tb .ico{font-size:20px;line-height:1.1;}
+.tbg{position:absolute;top:1px;right:14%;background:var(--ac);color:#fff;font-size:10px;font-weight:700;padding:1px 5px;border-radius:999px;min-width:16px;text-align:center;}
+.hrow{display:flex;gap:8px;overflow-x:auto;padding-bottom:2px;-webkit-overflow-scrolling:touch;}
+.hchip{flex-shrink:0;display:flex;flex-direction:column;gap:4px;padding:9px 11px;border-radius:12px;background:var(--sf2);border:1px solid var(--bd);min-width:110px;text-align:left;}
+.hchip.on{background:var(--gns);border-color:var(--gn);}.hdots{display:flex;gap:3px;font-size:9px;color:var(--mu);}.hdots .on{color:var(--gn);}
+.fcard{border:1.5px solid var(--ac);background:linear-gradient(180deg,var(--acs),var(--sf) 45%);}.ftit{font-size:18px;font-weight:600;margin:8px 0 10px;word-break:break-word;}
+.trow{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;padding-top:10px;border-top:1px solid var(--bd);margin-top:10px;}.tnum{font-size:22px;font-weight:700;font-variant-numeric:tabular-nums;}
+.task{display:flex;align-items:flex-start;justify-content:space-between;gap:10px;padding:11px;background:var(--sf2);border-radius:11px;margin-bottom:8px;}
+.tl{display:flex;gap:10px;align-items:flex-start;flex:1;min-width:0;}
+.chk{width:24px;height:24px;border-radius:7px;border:2px solid var(--mu);display:flex;align-items:center;justify-content:center;flex-shrink:0;background:transparent;padding:0;margin-top:1px;}
+.chk.on{background:var(--gn);border-color:var(--gn);color:#0b1410;font-weight:800;}.tx{font-size:15px;word-break:break-word;}.tx.on{text-decoration:line-through;color:var(--mu);}
+.tags{display:flex;gap:5px;flex-wrap:wrap;margin-top:4px;}.tag{font-size:11px;padding:2px 7px;border-radius:6px;background:var(--sf);color:var(--mu);border:1px solid var(--bd);}
+.ta{color:var(--ac);background:var(--acs);border-color:rgba(91,140,255,.35);}.tr{color:var(--rd);background:var(--rds);border-color:rgba(248,113,113,.35);}.ty{color:var(--yl);background:var(--yls);border-color:rgba(251,191,36,.35);}
+.pills{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:8px;}.pill{padding:5px 11px;border-radius:999px;font-size:13px;background:var(--sf2);color:var(--mu);border:1px solid var(--bd);}.pill.on{background:var(--ac);color:#fff;border-color:var(--ac);}
+.mgrid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:12px;}.mtile{display:flex;align-items:center;justify-content:space-between;padding:13px 12px;border-radius:12px;background:var(--sf);border:1px solid var(--bd);font-size:14px;font-weight:600;text-align:left;}
+.sgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(42px,1fr));gap:6px;margin-top:8px;}.sbtn{height:40px;border-radius:9px;font-weight:600;font-size:14px;border:1px solid var(--bd);background:var(--sf2);color:var(--mu);}.sbtn.s1{background:var(--yls);color:var(--yl);border-color:var(--yl);}.sbtn.s2{background:var(--gns);color:var(--gn);border-color:var(--gn);}
+.mbg{position:fixed;inset:0;background:rgba(0,0,0,.68);display:none;align-items:flex-end;justify-content:center;z-index:100;}.mbg.open{display:flex;}
+.mod{background:var(--sf);border-top:1px solid var(--bd);border-radius:18px 18px 0 0;padding:18px 16px calc(22px + env(safe-area-inset-bottom));width:100%;max-width:600px;max-height:88vh;overflow-y:auto;}
 </style>
 </head>
 <body>
 
-<header class="topbar">
-  <div>
-    <span class="topbar-title" id="headerTitle">☀️ Сьогодні</span>
-    <span class="sub" id="netStatus" style="margin-left:6px">Локально</span>
-  </div>
-  <div class="row">
-    <button class="btn-sm btn-o" onclick="openQuickAdd()">+ Вхідні</button>
-    <button class="btn-sm btn-o" onclick="toggleTheme()">🌓</button>
-  </div>
+<header class="top">
+  <div><span class="tt" id="hdr">☀️ Сьогодні</span><span class="sub" id="net" style="margin-left:6px">Локально</span></div>
+  <div class="row"><button class="bs bo" onclick="openQuick()">+ Вхідні</button><button class="bs bo" onclick="toggleTheme()">🌓</button></div>
 </header>
 
-<main class="main" id="appMain"><div class="card sub">Завантаження...</div></main>
-<nav class="tabbar" id="tabbar"></nav>
+<main class="main" id="app"><div class="card sub">Завантаження...</div></main>
+<nav class="tabs" id="tabbar"></nav>
 
-<div class="modal-bg" id="clarifyModal" onclick="if(event.target===this)closeModal('clarifyModal')">
-  <div class="modal">
-    <div class="sb" style="margin-bottom:8px"><strong style="font-size:17px">Обробити думку</strong><button class="btn-sm btn-o" onclick="closeModal('clarifyModal')">✕</button></div>
-    <div id="clarifyTxt" style="background:var(--surface2);padding:10px 12px;border-radius:10px;margin-bottom:10px;font-size:15px;"></div>
-    <div class="row" style="margin-bottom:10px">
-      <button class="btn-sm btn-g" style="flex:1" onclick="clarifyQuickDone()">✓ Зробив (&lt;2 хв)</button>
-      <button class="btn-sm btn-o" style="flex:1" onclick="clarifyToAppleNotes()">📝 У Apple Notes</button>
+<div class="mbg" id="taskMod" onclick="if(event.target===this)closeMod('taskMod')">
+  <div class="mod">
+    <div class="sb" style="margin-bottom:8px"><strong id="mTit" style="font-size:17px">Задача</strong><button class="bs bo" onclick="closeMod('taskMod')">✕</button></div>
+    <div id="mQuickRow" class="row" style="margin-bottom:10px">
+      <button class="bs bg" style="flex:1" onclick="mQuickDone()">✓ Зробив (&lt;2 хв)</button>
+      <button class="bs bo" style="flex:1" onclick="mAppleNotes()">📝 У Apple Notes</button>
     </div>
+    <label class="sub">Текст</label>
+    <input id="mTxt" class="inp" style="margin:4px 0 10px">
     <label class="sub">Куди покласти?</label>
-    <select id="cDest" class="inp" style="margin:5px 0 10px" onchange="toggleClarifyBox()">
-      <option value="next">⚡ Наступна дія</option>
-      <option value="tickler">📆 Відкласти на дату (Майбутнє)</option>
-      <option value="waiting">⏳ Очікування (від когось)</option>
-      <option value="someday">💭 Колись / Можливо</option>
-    </select>
-    <div id="cActionBox">
+    <select id="mDest" class="inp" style="margin:4px 0 10px" onchange="syncModBox()"></select>
+    <div id="mActBox">
       <div class="row" style="margin-bottom:8px">
-        <div style="flex:1;min-width:130px"><label class="sub">Пріоритет</label><select id="cPrio" class="inp" style="margin-top:4px"><option value="3">🔴 Високий</option><option value="2" selected>🟡 Середній</option><option value="1">🟢 Низький</option></select></div>
-        <div style="flex:1;min-width:130px"><label class="sub">Енергія</label><select id="cEnergy" class="inp" style="margin-top:4px"><option value="high">🔋 Потрібен фокус</option><option value="low">🪫 На автопілоті</option></select></div>
+        <div style="flex:1;min-width:130px"><label class="sub">Пріоритет</label><select id="mPrio" class="inp" style="margin-top:4px"><option value="3">🔴 Високий</option><option value="2">🟡 Середній</option><option value="1">🟢 Низький</option></select></div>
+        <div style="flex:1;min-width:130px"><label class="sub">Енергія</label><select id="mEng" class="inp" style="margin-top:4px"><option value="high">🔋 Фокус</option><option value="low">🪫 Автопілот</option></select></div>
       </div>
       <div class="row" style="margin-bottom:8px">
-        <div style="flex:1;min-width:130px"><label class="sub">Контекст (де)</label><select id="cCtx" class="inp" style="margin-top:4px"></select></div>
-        <div style="flex:1;min-width:130px"><label class="sub">Проєкт (опц.)</label><select id="cProj" class="inp" style="margin-top:4px"></select></div>
+        <div style="flex:1;min-width:130px"><label class="sub">Контекст</label><select id="mCtx" class="inp" style="margin-top:4px"></select></div>
+        <div style="flex:1;min-width:130px"><label class="sub">Проєкт</label><select id="mProj" class="inp" style="margin-top:4px"></select></div>
       </div>
-      <div id="cStartBox" style="margin-bottom:8px"><label class="sub">Коли нагадати / з'явитися?</label><input id="cStart" type="date" class="inp" style="margin-top:4px"></div>
-      <div id="cDeadBox" style="margin-bottom:10px"><label class="sub">Дедлайн (опціонально)</label><input id="cDead" type="date" class="inp" style="margin-top:4px"></div>
+      <div id="mStartBox" style="margin-bottom:8px"><label class="sub">З'явиться з дати</label><input id="mStart" type="date" class="inp" style="margin-top:4px"></div>
+      <div style="margin-bottom:10px"><label class="sub">Дедлайн (опц.)</label><input id="mDead" type="date" class="inp" style="margin-top:4px"></div>
     </div>
-    <div id="cWaitBox" style="display:none;margin-bottom:10px"><label class="sub">Дата перевірки/нагадування (опц.)</label><input id="cRemind" type="date" class="inp" style="margin-top:4px"></div>
-    <div id="cSomeBox" style="display:none;margin-bottom:10px"><label class="sub">Категорія</label><select id="cCat" class="inp" style="margin-top:4px"><option value="Ідеї">💡 Ідеї</option><option value="Навички / Курси">🎓 Навички / Курси</option><option value="Покупки">🛒 Покупки</option><option value="Відпочинок">🎬 Відпочинок / Інше</option></select></div>
-    <div class="sb"><button class="btn-sm btn-r" onclick="clarifyDelete()">🗑 Видалити</button><button class="btn-p" onclick="confirmClarify()">Зберегти в GTD</button></div>
+    <div id="mProjBox" style="display:none;margin-bottom:10px">
+      <label class="sub">Сфера життя</label><select id="mPArea" class="inp" style="margin:4px 0 8px"></select>
+      <label class="row sub"><input id="mPSeq" type="checkbox" checked style="width:18px;height:18px"> Послідовний (показувати лише Крок 1)</label>
+    </div>
+    <div id="mWaitBox" style="display:none;margin-bottom:10px"><label class="sub">Дата перевірки (опц.)</label><input id="mRem" type="date" class="inp" style="margin-top:4px"></div>
+    <div id="mSomeBox" style="display:none;margin-bottom:10px"><label class="sub">Категорія</label><select id="mCat" class="inp" style="margin-top:4px"><option value="Ідеї">💡 Ідеї</option><option value="Навички / Курси">🎓 Навички / Курси</option><option value="Покупки">🛒 Покупки</option><option value="Відпочинок">🎬 Відпочинок / Інше</option></select></div>
+    <div class="sb"><button class="bs br" onclick="mDelete()">🗑 Видалити</button><button class="bp" onclick="mSave()">Зберегти</button></div>
   </div>
 </div>
 
-<div class="modal-bg" id="quickModal" onclick="if(event.target===this)closeModal('quickModal')">
-  <div class="modal">
-    <div class="sb" style="margin-bottom:10px"><strong style="font-size:17px">📥 Швидко у Вхідні</strong><button class="btn-sm btn-o" onclick="closeModal('quickModal')">✕</button></div>
-    <input id="quickInp" class="inp" placeholder="Запиши думку і забудь про неї..." onkeydown="if(event.key==='Enter')submitQuickAdd()">
-    <button class="btn-p" style="width:100%;margin-top:10px" onclick="submitQuickAdd()">Зберегти у Вхідні</button>
+<div class="mbg" id="qMod" onclick="if(event.target===this)closeMod('qMod')">
+  <div class="mod">
+    <div class="sb" style="margin-bottom:10px"><strong style="font-size:17px">📥 Швидко у Вхідні</strong><button class="bs bo" onclick="closeMod('qMod')">✕</button></div>
+    <input id="qInp" class="inp" placeholder="Запиши думку і забудь..." onkeydown="if(event.key==='Enter')subQuick()">
+    <button class="bp" style="width:100%;margin-top:10px" onclick="subQuick()">Зберегти у Вхідні</button>
   </div>
 </div>
 
 <script>
-const DB_NAME='GTD_Offline_OS', STORE_NAME='kv';
-function idbOpen(){
-  return new Promise((res,rej)=>{
-    if(!window.indexedDB) return rej('no-idb');
-    const req=indexedDB.open(DB_NAME,1);
-    req.onupgradeneeded=()=>{ if(!req.result.objectStoreNames.contains(STORE_NAME)) req.result.createObjectStore(STORE_NAME); };
-    req.onsuccess=()=>res(req.result);
-    req.onerror=()=>rej(req.error);
-  });
-}
-async function idbGet(k){
-  try{
-    const db=await idbOpen();
-    return await new Promise((res,rej)=>{
-      const r=db.transaction(STORE_NAME,'readonly').objectStore(STORE_NAME).get(k);
-      r.onsuccess=()=>res(r.result); r.onerror=()=>rej(r.error);
-    });
-  }catch(e){ try{return JSON.parse(localStorage.getItem(k)||'null');}catch(_){return null;} }
-}
-async function idbSet(k,v){
-  try{
-    const db=await idbOpen();
-    await new Promise((res,rej)=>{
-      const tx=db.transaction(STORE_NAME,'readwrite');
-      tx.objectStore(STORE_NAME).put(v,k);
-      tx.oncomplete=()=>res(); tx.onerror=()=>rej(tx.error);
-    });
-  }catch(e){}
-  try{ localStorage.setItem(k,JSON.stringify(v)); }catch(e){}
-}
+const DB='GTD_Offline_OS',ST='kv',KEY='gtd_os_state_v2',$=i=>document.getElementById(i);
+function idbOpen(){ return new Promise((res,rej)=>{ if(!window.indexedDB)return rej(); const r=indexedDB.open(DB,1); r.onupgradeneeded=()=>{if(!r.result.objectStoreNames.contains(ST))r.result.createObjectStore(ST);}; r.onsuccess=()=>res(r.result); r.onerror=()=>rej(); }); }
+async function idbGet(k){ try{ const db=await idbOpen(); return await new Promise((res,rej)=>{const r=db.transaction(ST,'readonly').objectStore(ST).get(k);r.onsuccess=()=>res(r.result);r.onerror=()=>rej();}); }catch(e){ try{return JSON.parse(localStorage.getItem(k)||'null');}catch(_){return null;} } }
+async function idbSet(k,v){ try{ const db=await idbOpen(); await new Promise((res,rej)=>{const tx=db.transaction(ST,'readwrite');tx.objectStore(ST).put(v,k);tx.oncomplete=()=>res();tx.onerror=()=>rej();}); }catch(e){} try{localStorage.setItem(k,JSON.stringify(v));}catch(e){} }
 
-function localDateStr(d=new Date()){ return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`; }
-function isoWeekKey(d=new Date()){
-  const c=new Date(d.getFullYear(),d.getMonth(),d.getDate()), day=(c.getDay()+6)%7;
-  c.setDate(c.getDate()-day+3);
-  const firstThu=new Date(c.getFullYear(),0,4);
-  return `${c.getFullYear()}-W${String(1+Math.floor(Math.round((c-firstThu)/86400000)/7)).padStart(2,'0')}`;
-}
-function fmtShortDate(iso){ if(!iso)return ''; const[,m,d]=iso.split('-'); return `${d}.${m}`; }
-function daysDiff(iso){
-  if(!iso)return 9999;
-  const[y,m,d]=iso.split('-').map(Number), t=new Date(y,m-1,d), n=new Date();
-  n.setHours(0,0,0,0); return Math.round((t-n)/86400000);
-}
+function lDate(d=new Date()){ return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`; }
+function wkKey(d=new Date()){ const c=new Date(d.getFullYear(),d.getMonth(),d.getDate()); c.setDate(c.getDate()-((c.getDay()+6)%7)+3); return `${c.getFullYear()}-W${String(1+Math.floor(Math.round((c-new Date(c.getFullYear(),0,4))/86400000)/7)).padStart(2,'0')}`; }
+function fDate(iso){ if(!iso)return ''; const[,m,d]=iso.split('-'); return `${d}.${m}`; }
+function dDiff(iso){ if(!iso)return 9999; const[y,m,d]=iso.split('-').map(Number), t=new Date(y,m-1,d), n=new Date(); n.setHours(0,0,0,0); return Math.round((t-n)/86400000); }
 function uid(){ return Math.random().toString(36).slice(2,10); }
 function esc(s){ return String(s||'').replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m])); }
+function mkTask(o){ return Object.assign({id:uid(),text:'',bucket:'inbox',priority:2,context:state.contexts[0]||'',energy:'high',projectId:null,order:0,startDate:'',deadline:'',remindDate:'',category:'',createdAt:lDate(),completedAt:''},o); }
 
 function defaultState(){
-  const today=localDateStr(), p1=uid();
+  const td=lDate(), p1=uid();
   return {
-    v:2, tab:'today', moreTab:'menu', theme:'dark', focusMode:'one', nextView:'list',
-    skipIndex:0, fCtx:'Всі', fEnergy:'Всі', searchQ:'',
+    v:2, tab:'today', moreTab:'menu', theme:'dark', focusMode:'one', nextView:'list', skipIndex:0, fCtx:'Всі', fEnergy:'Всі', searchQ:'',
     areas:['Навчання','Побут','Розвиток','Особисте'],
     contexts:['@Дім','@Магазин','@Універ','@Телефон','@Ноут/iPad'],
-    habits:[
-      {id:uid(),title:'Вода / Режим',type:'daily',target:1,history:{}},
-      {id:uid(),title:'Спорт / Прогулянка',type:'weekly',target:3,history:{}},
-      {id:uid(),title:'25 хв фокусу',type:'daily',target:1,history:{}}
-    ],
+    habits:[{id:uid(),title:'Вода / Режим',type:'daily',target:1,history:{}},{id:uid(),title:'Спорт / Прогулянка',type:'weekly',target:3,history:{}},{id:uid(),title:'25 хв фокусу',type:'daily',target:1,history:{}}],
     projects:[{id:p1,name:'Навести лад у справах (приклад)',area:'Особисте',sequential:true,done:false}],
     tasks:[
-      {id:uid(),text:'Розібрати Вхідні та перенести довгі списки в Apple Notes',bucket:'inbox',priority:2,context:'@Телефон',energy:'low',projectId:null,order:0,startDate:'',deadline:'',remindDate:'',category:'',createdAt:today,completedAt:''},
-      {id:uid(),text:'Додати події з точним часом у Google Календар',bucket:'next',priority:3,context:'@Телефон',energy:'low',projectId:p1,order:1,startDate:'',deadline:'',remindDate:'',category:'',createdAt:today,completedAt:''},
-      {id:uid(),text:'Створити свої сфери, проєкти та звички в Меню → Налаштування',bucket:'next',priority:2,context:'@Телефон',energy:'low',projectId:p1,order:2,startDate:'',deadline:'',remindDate:'',category:'',createdAt:today,completedAt:''},
-      {id:uid(),text:'Купити продукти на тиждень',bucket:'next',priority:2,context:'@Магазин',energy:'low',projectId:null,order:0,startDate:'',deadline:'',remindDate:'',category:'',createdAt:today,completedAt:''}
+      {id:uid(),text:'Розібрати Вхідні та перенести довгі списки в Apple Notes',bucket:'inbox',priority:2,context:'@Телефон',energy:'low',projectId:null,order:0,startDate:'',deadline:'',remindDate:'',category:'',createdAt:td,completedAt:''},
+      {id:uid(),text:'Додати події з точним часом у Google Календар',bucket:'next',priority:3,context:'@Телефон',energy:'low',projectId:p1,order:1,startDate:'',deadline:'',remindDate:'',category:'',createdAt:td,completedAt:''},
+      {id:uid(),text:'Створити свої сфери, проєкти та звички в Меню → Налаштування',bucket:'next',priority:2,context:'@Телефон',energy:'low',projectId:p1,order:2,startDate:'',deadline:'',remindDate:'',category:'',createdAt:td,completedAt:''},
+      {id:uid(),text:'Купити продукти на тиждень',bucket:'next',priority:2,context:'@Магазин',energy:'low',projectId:null,order:0,startDate:'',deadline:'',remindDate:'',category:'',createdAt:td,completedAt:''}
     ],
     trackers:[{id:uid(),name:'Приклад: Модулі / Листки (1–13)',kind:'grid',count:13,cells:Array(13).fill(0),items:[]}],
     reviewChecks:Array(7).fill(false)
@@ -200,359 +132,332 @@ function defaultState(){
 }
 
 let state=defaultState();
-function save(){ idbSet('gtd_os_state_v2',state); render(); }
+function save(){ idbSet(KEY,state); render(); }
 
-function getAvailableNextTasks(){
-  const today=localDateStr(), projMap={}, firstStepByProj={};
-  state.projects.forEach(p=>projMap[p.id]=p);
+function availNext(){
+  const td=lDate(), pm={}, first={};
+  state.projects.forEach(p=>pm[p.id]=p);
   state.projects.filter(p=>p.sequential&&!p.done).forEach(p=>{
-    const steps=state.tasks.filter(t=>t.projectId===p.id&&t.bucket==='next').sort((a,b)=>(a.order||0)-(b.order||0));
-    if(steps.length) firstStepByProj[p.id]=steps[0].id;
+    const st=state.tasks.filter(t=>t.projectId===p.id&&t.bucket==='next').sort((a,b)=>(a.order||0)-(b.order||0));
+    if(st.length) first[p.id]=st[0].id;
   });
   return state.tasks.filter(t=>{
-    if(t.bucket==='next'){
-      if(!t.projectId) return true;
-      const p=projMap[t.projectId];
-      if(!p) return true;
-      if(p.done) return false;
-      return !p.sequential || firstStepByProj[p.id]===t.id;
-    }
-    return t.bucket==='tickler' && t.startDate && t.startDate<=today;
+    if(t.bucket==='next'){ if(!t.projectId)return true; const p=pm[t.projectId]; return !p||(!p.done&&(!p.sequential||first[p.id]===t.id)); }
+    return t.bucket==='tickler'&&t.startDate&&t.startDate<=td;
   }).sort((a,b)=>{
-    const ad=a.deadline?daysDiff(a.deadline):9999, bd=b.deadline?daysDiff(b.deadline):9999;
+    const ad=a.deadline?dDiff(a.deadline):9999, bd=b.deadline?dDiff(b.deadline):9999;
     const au=ad<=1?1:0, bu=bd<=1?1:0;
     if(au!==bu) return bu-au;
     if((b.priority||2)!==(a.priority||2)) return (b.priority||2)-(a.priority||2);
     return ad-bd;
   });
 }
-function getFilteredNext(){
-  return getAvailableNextTasks().filter(t=>(state.fCtx==='Всі'||t.context===state.fCtx)&&(state.fEnergy==='Всі'||t.energy===state.fEnergy));
-}
+function filtNext(){ return availNext().filter(t=>(state.fCtx==='Всі'||t.context===state.fCtx)&&(state.fEnergy==='Всі'||t.energy===state.fEnergy)); }
 
-function habitDoneCountThisWeek(h){
-  const wk=isoWeekKey(); let c=0;
-  for(const [dt,val] of Object.entries(h.history||{})){
-    if(!val) continue;
-    const[y,m,d]=dt.split('-').map(Number);
-    if(isoWeekKey(new Date(y,m-1,d))===wk) c++;
-  }
-  return c;
-}
-function toggleHabitToday(id){
-  const h=state.habits.find(x=>x.id===id); if(!h)return;
-  if(!h.history) h.history={};
-  const k=localDateStr(); h.history[k]=!h.history[k]; save();
-}
-function last7Dots(h){
-  const dots=[];
-  for(let i=6;i>=0;i--){ const d=new Date(); d.setDate(d.getDate()-i); dots.push(`<span class="${h.history&&h.history[localDateStr(d)]?'on':''}">●</span>`); }
-  return dots.join('');
-}
+function hWkCnt(h){ const wk=wkKey(); let c=0; for(const[dt,v] of Object.entries(h.history||{})){ if(!v)continue; const[y,m,d]=dt.split('-').map(Number); if(wkKey(new Date(y,m-1,d))===wk)c++; } return c; }
+function togHab(id){ const h=state.habits.find(x=>x.id===id); if(!h)return; if(!h.history)h.history={}; const k=lDate(); h.history[k]=!h.history[k]; save(); }
+function hDots(h){ const a=[]; for(let i=6;i>=0;i--){ const d=new Date(); d.setDate(d.getDate()-i); a.push(`<span class="${h.history&&h.history[lDate(d)]?'on':''}">●</span>`); } return a.join(''); }
 
 let timer={running:false,endAt:0,remMs:25*60000,label:'Фокус'};
 try{ const st=JSON.parse(localStorage.getItem('gtd_timer_v2')||'null'); if(st)timer=st; }catch(e){}
-function saveTimer(){ try{localStorage.setItem('gtd_timer_v2',JSON.stringify(timer));}catch(e){} }
-function startTimer(m,l){ timer={running:true,endAt:Date.now()+m*60000,remMs:m*60000,label:l||'Фокус'}; saveTimer(); updateTimerDOM(); }
-function startTimerTask(id){ const t=state.tasks.find(x=>x.id===id); startTimer(25,t?t.text:'Фокус'); }
-function togglePauseTimer(){
-  if(timer.running){ timer.remMs=Math.max(0,timer.endAt-Date.now()); timer.running=false; }
-  else if(timer.remMs>0){ timer.endAt=Date.now()+timer.remMs; timer.running=true; }
-  saveTimer(); updateTimerDOM();
-}
+function svT(){ try{localStorage.setItem('gtd_timer_v2',JSON.stringify(timer));}catch(e){} }
+function startT(m,l){ timer={running:true,endAt:Date.now()+m*60000,remMs:m*60000,label:l||'Фокус'}; svT(); updT(); }
+function startTT(id){ const t=state.tasks.find(x=>x.id===id); startT(25,t?t.text:'Фокус'); }
+function pauseT(){ if(timer.running){timer.remMs=Math.max(0,timer.endAt-Date.now());timer.running=false;}else if(timer.remMs>0){timer.endAt=Date.now()+timer.remMs;timer.running=true;} svT(); updT(); }
 function beep(){ try{ const c=new(window.AudioContext||window.webkitAudioContext)(),o=c.createOscillator(); o.type='sine'; o.frequency.value=660; o.connect(c.destination); o.start(); setTimeout(()=>{o.stop();c.close();},350); }catch(e){} }
-function updateTimerDOM(){
-  const el=document.getElementById('timerNum'), lbl=document.getElementById('timerLbl');
-  if(!el||!lbl)return;
+function updT(){
+  const el=$('tNum'), lb=$('tLbl'); if(!el||!lb)return;
   let ms=timer.running?Math.max(0,timer.endAt-Date.now()):timer.remMs;
-  if(timer.running&&ms===0){ timer.running=false; timer.remMs=0; saveTimer(); beep(); alert(`⏰ Час вийшов! (${timer.label})`); }
-  const sec=Math.ceil(ms/1000);
-  el.textContent=`${String(Math.floor(sec/60)).padStart(2,'0')}:${String(sec%60).padStart(2,'0')}`;
-  lbl.textContent=timer.label;
+  if(timer.running&&ms===0){ timer.running=false; timer.remMs=0; svT(); beep(); alert(`⏰ Час вийшов! (${timer.label})`); }
+  const s=Math.ceil(ms/1000); el.textContent=`${String(Math.floor(s/60)).padStart(2,'0')}:${String(s%60).padStart(2,'0')}`; lb.textContent=timer.label;
 }
-setInterval(updateTimerDOM,500);
+setInterval(updT,500);
 
 function setTab(t){ state.tab=t; if(t==='more')state.moreTab='menu'; save(); }
-function setMoreTab(mt){ state.tab='more'; state.moreTab=mt; save(); }
+function setMore(mt){ state.tab='more'; state.moreTab=mt; save(); }
 function toggleTheme(){ state.theme=state.theme==='light'?'dark':'light'; save(); }
 
 function render(){
   document.body.classList.toggle('light',state.theme==='light');
-  const inboxCnt=state.tasks.filter(t=>t.bucket==='inbox').length, nextCnt=getAvailableNextTasks().length;
-  const titles={
-    today:'☀️ Сьогодні', inbox:'📥 Вхідні', next:'⚡ Наступні дії', projects:'🎯 Проєкти',
-    more:{menu:'☰ Списки та інструменти',tickler:'📆 Майбутнє (Tickler)',waiting:'⏳ Очікування',someday:'💭 Колись / Можливо',trackers:'✅ Трекери / Чеклисти',archive:'🏆 Архів перемог',review:'🔄 Тижневий огляд',settings:'⚙️ Налаштування і Бекап',search:'🔍 Пошук'}[state.moreTab]||'☰ Меню'
-  };
-  document.getElementById('headerTitle').textContent=titles[state.tab];
-  const tabs=[{id:'today',ico:'☀️',lbl:'Сьогодні',b:0},{id:'inbox',ico:'📥',lbl:'Вхідні',b:inboxCnt},{id:'next',ico:'⚡',lbl:'Дії',b:nextCnt},{id:'projects',ico:'🎯',lbl:'Проєкти',b:0},{id:'more',ico:'☰',lbl:'Ще',b:0}];
-  document.getElementById('tabbar').innerHTML=tabs.map(tb=>`<button class="tbtn ${state.tab===tb.id?'active':''}" onclick="setTab('${tb.id}')"><span class="ico">${tb.ico}</span><span>${tb.lbl}</span>${tb.b>0?`<span class="tbadge">${tb.b}</span>`:''}</button>`).join('');
-  const m=document.getElementById('appMain');
-  if(state.tab==='today') m.innerHTML=viewToday();
-  else if(state.tab==='inbox') m.innerHTML=viewInbox();
-  else if(state.tab==='next') m.innerHTML=viewNext();
-  else if(state.tab==='projects') m.innerHTML=viewProjects();
-  else m.innerHTML=viewMore();
-  updateTimerDOM();
+  const ic=state.tasks.filter(t=>t.bucket==='inbox').length, nc=availNext().length;
+  const titles={today:'☀️ Сьогодні',inbox:'📥 Вхідні',next:'⚡ Наступні дії',projects:'🎯 Проєкти',more:{menu:'☰ Списки та інструменти',tickler:'📆 Майбутнє (Tickler)',waiting:'⏳ Очікування',someday:'💭 Колись / Можливо',trackers:'✅ Трекери',archive:'🏆 Архів перемог',review:'🔄 Тижневий огляд',settings:'⚙️ Налаштування',search:'🔍 Пошук'}[state.moreTab]||'☰ Меню'};
+  $('hdr').textContent=titles[state.tab];
+  const tbs=[{id:'today',i:'☀️',l:'Сьогодні',b:0},{id:'inbox',i:'📥',l:'Вхідні',b:ic},{id:'next',i:'⚡',l:'Дії',b:nc},{id:'projects',i:'🎯',l:'Проєкти',b:0},{id:'more',i:'☰',l:'Ще',b:0}];
+  $('tabbar').innerHTML=tbs.map(x=>`<button class="tb ${state.tab===x.id?'on':''}" onclick="setTab('${x.id}')"><span class="ico">${x.i}</span><span>${x.l}</span>${x.b>0?`<span class="tbg">${x.b}</span>`:''}</button>`).join('');
+  const m=$('app');
+  m.innerHTML=state.tab==='today'?vToday():state.tab==='inbox'?vInbox():state.tab==='next'?vNext():state.tab==='projects'?vProjects():vMore();
+  updT();
 }
 
-function prioTag(p){ return p===3?`<span class="tag tag-r">🔴 Високий</span>`:p===1?`<span class="tag">🟢 Низький</span>`:`<span class="tag tag-y">🟡 Середній</span>`; }
-function taskTags(t){
-  const proj=state.projects.find(p=>p.id===t.projectId), dd=t.deadline?daysDiff(t.deadline):null;
-  const dt=t.deadline?(dd<0?`🔥 Прострочено ${fmtShortDate(t.deadline)}`:dd===0?'🔥 Дедлайн СЬОГОДНІ':`📅 до ${fmtShortDate(t.deadline)}`):'';
-  return `${prioTag(t.priority)}${t.context?`<span class="tag tag-a">${esc(t.context)}</span>`:''}<span class="tag">${t.energy==='low'?'🪫 Автопілот':'🔋 Фокус'}</span>${proj?`<span class="tag">🎯 ${esc(proj.name)}</span>`:''}${t.bucket==='tickler'?`<span class="tag tag-y">🌅 Прокинулась</span>`:''}${dt?`<span class="tag ${dd<=1?'tag-r':''}">${dt}</span>`:''}`;
+function pTag(p){ return p===3?`<span class="tag tr">🔴 Високий</span>`:p===1?`<span class="tag">🟢 Низький</span>`:`<span class="tag ty">🟡 Середній</span>`; }
+function tTags(t,hp){
+  const pr=state.projects.find(p=>p.id===t.projectId), dd=t.deadline?dDiff(t.deadline):null;
+  const dt=t.deadline?(dd<0?`🔥 Прострочено ${fDate(t.deadline)}`:dd===0?'🔥 Дедлайн СЬОГОДНІ':`📅 до ${fDate(t.deadline)}`):'';
+  return `${pTag(t.priority)}${t.context?`<span class="tag ta">${esc(t.context)}</span>`:''}<span class="tag">${t.energy==='low'?'🪫 Авто':'🔋 Фокус'}</span>${(!hp&&pr)?`<span class="tag">🎯 ${esc(pr.name)}</span>`:''}${t.bucket==='tickler'?`<span class="tag ty">🌅 Прокинулась</span>`:''}${dt?`<span class="tag ${dd<=1?'tr':''}">${dt}</span>`:''}`;
 }
-function renderTaskCard(t){
-  return `<div class="task"><div class="task-l"><button class="chk" onclick="completeTask('${t.id}')"></button><div><div class="ttxt">${esc(t.text)}</div><div class="tags">${taskTags(t)}</div></div></div><button class="btn-sm btn-g" onclick="startTimerTask('${t.id}')" title="Таймер 25 хв">▶</button></div>`;
+function tCard(t){
+  return `<div class="task"><div class="tl"><button class="chk" onclick="doneT('${t.id}')"></button><div><div class="tx">${esc(t.text)}</div><div class="tags">${tTags(t)}</div></div></div><div class="row"><button class="bs bo" onclick="openMod('edit','${t.id}')">✏️</button><button class="bs bg" onclick="startTT('${t.id}')">▶</button></div></div>`;
 }
 
-function viewToday(){
-  const today=localDateStr(), dueWaiting=state.tasks.filter(t=>t.bucket==='waiting'&&t.remindDate&&t.remindDate<=today);
-  const available=getFilteredNext(), idx=available.length?(state.skipIndex%available.length):0, cur=available[idx];
+function vToday(){
+  const td=lDate(), dw=state.tasks.filter(t=>t.bucket==='waiting'&&t.remindDate&&t.remindDate<=td);
+  const av=filtNext(), idx=av.length?(state.skipIndex%av.length):0, cur=av[idx];
   return `
-    ${state.habits.length?`<div class="card"><div class="sb" style="margin-bottom:8px"><strong style="font-size:14px">🔁 Звички</strong><button class="btn-sm btn-o" onclick="setMoreTab('settings')">Налаштувати</button></div><div class="habits-row">${state.habits.map(h=>{const done=!!(h.history&&h.history[today]),wk=habitDoneCountThisWeek(h);return `<button class="habit-chip ${done?'done':''}" onclick="toggleHabitToday('${h.id}')"><div style="font-size:13px;font-weight:600">${done?'✓ ':''}${esc(h.title)}</div><div class="sb"><span class="sub">${h.type==='weekly'?`${wk}/${h.target} тиж.`:'Щодня'}</span><span class="habit-dots">${last7Dots(h)}</span></div></button>`;}).join('')}</div></div>`:''}
-    ${dueWaiting.length?`<div class="card" style="border-color:var(--yellow)"><strong style="font-size:14px;color:var(--yellow)">⏳ Час перевірити очікування:</strong>${dueWaiting.map(w=>`<div class="sb" style="margin-top:8px;padding-top:8px;border-top:1px solid var(--border)"><span style="font-size:14px">${esc(w.text)} <span class="sub">(${fmtShortDate(w.remindDate)})</span></span><div class="row"><button class="btn-sm btn-g" onclick="completeTask('${w.id}')">✓ Закрити</button><button class="btn-sm btn-o" onclick="snoozeWaiting('${w.id}')">+3 дн</button></div></div>`).join('')}</div>`:''}
-    <div class="card focus-card">
-      <div class="sb"><strong style="font-size:15px">🎯 Зараз у фокусі</strong><div class="row"><button class="btn-sm ${state.focusMode==='one'?'btn-p':'btn-o'}" onclick="state.focusMode='one';save()">1 задача</button><button class="btn-sm ${state.focusMode==='top3'?'btn-p':'btn-o'}" onclick="state.focusMode='top3';save()">Топ-3</button></div></div>
-      <div class="pills" style="margin-top:10px">
-        <button class="pill ${state.fEnergy==='Всі'?'active':''}" onclick="state.fEnergy='Всі';state.skipIndex=0;save()">Вся енергія</button>
-        <button class="pill ${state.fEnergy==='high'?'active':''}" onclick="state.fEnergy='high';state.skipIndex=0;save()">🔋 Фокус</button>
-        <button class="pill ${state.fEnergy==='low'?'active':''}" onclick="state.fEnergy='low';state.skipIndex=0;save()">🪫 Автопілот</button>
-      </div>
-      <div class="pills">
-        <button class="pill ${state.fCtx==='Всі'?'active':''}" onclick="state.fCtx='Всі';state.skipIndex=0;save()">Усі місця</button>
-        ${state.contexts.map((cx,i)=>`<button class="pill ${state.fCtx===cx?'active':''}" onclick="state.fCtx=state.contexts[${i}];state.skipIndex=0;save()">${esc(cx)}</button>`).join('')}
-      </div>
-      ${available.length===0?`<div style="padding:12px 0;color:var(--muted)">Немає активних задач під цей фільтр. Перевір <b>Вхідні</b> або зніми фільтр!</div>`:
-      state.focusMode==='one'?`<div class="focus-title">${esc(cur.text)}</div><div class="tags" style="margin-bottom:12px">${taskTags(cur)}</div><div class="row"><button class="btn-g" style="flex:2" onclick="completeTask('${cur.id}')">✓ Готово (наступна)</button><button class="btn-o" style="flex:1" onclick="skipFocus()">⏭ Інша (${idx+1}/${available.length})</button></div>`:
-      available.slice(0,3).map(t=>renderTaskCard(t)).join('')}
-      <div class="timer-row"><div><div class="timer-num" id="timerNum">25:00</div><div class="sub" id="timerLbl">Фокус</div></div><div class="row"><button class="btn-sm" onclick="startTimer(25,'Фокус 25 хв')">25 хв</button><button class="btn-sm" onclick="startTimer(50,'Глибока робота')">50 хв</button><button class="btn-sm btn-r" onclick="startTimer(25,'🪫 Режим: Нуль сил')">🪫 25</button><button class="btn-sm btn-o" onclick="togglePauseTimer()">⏯</button></div></div>
+    ${state.habits.length?`<div class="card"><div class="sb" style="margin-bottom:8px"><strong style="font-size:14px">🔁 Звички</strong><button class="bs bo" onclick="setMore('settings')">Налаштувати</button></div><div class="hrow">${state.habits.map(h=>{const dn=!!(h.history&&h.history[td]),wk=hWkCnt(h);return `<button class="hchip ${dn?'on':''}" onclick="togHab('${h.id}')"><div style="font-size:13px;font-weight:600">${dn?'✓ ':''}${esc(h.title)}</div><div class="sb"><span class="sub">${h.type==='weekly'?`${wk}/${h.target} тиж.`:'Щодня'}</span><span class="hdots">${hDots(h)}</span></div></button>`;}).join('')}</div></div>`:''}
+    ${dw.length?`<div class="card" style="border-color:var(--yl)"><strong style="font-size:14px;color:var(--yl)">⏳ Час перевірити очікування:</strong>${dw.map(w=>`<div class="sb" style="margin-top:8px;padding-top:8px;border-top:1px solid var(--bd)"><span style="font-size:14px">${esc(w.text)} <span class="sub">(${fDate(w.remindDate)})</span></span><div class="row"><button class="bs bg" onclick="doneT('${w.id}')">✓</button><button class="bs bo" onclick="snoozeW('${w.id}')">+3д</button></div></div>`).join('')}</div>`:''}
+    <div class="card fcard">
+      <div class="sb"><strong style="font-size:15px">🎯 Зараз у фокусі</strong><div class="row"><button class="bs ${state.focusMode==='one'?'bp':'bo'}" onclick="state.focusMode='one';save()">1 задача</button><button class="bs ${state.focusMode==='top3'?'bp':'bo'}" onclick="state.focusMode='top3';save()">Топ-3</button></div></div>
+      <div class="pills" style="margin-top:10px"><button class="pill ${state.fEnergy==='Всі'?'on':''}" onclick="state.fEnergy='Всі';state.skipIndex=0;save()">Вся енергія</button><button class="pill ${state.fEnergy==='high'?'on':''}" onclick="state.fEnergy='high';state.skipIndex=0;save()">🔋 Фокус</button><button class="pill ${state.fEnergy==='low'?'on':''}" onclick="state.fEnergy='low';state.skipIndex=0;save()">🪫 Автопілот</button></div>
+      <div class="pills"><button class="pill ${state.fCtx==='Всі'?'on':''}" onclick="state.fCtx='Всі';state.skipIndex=0;save()">Усі місця</button>${state.contexts.map((c,i)=>`<button class="pill ${state.fCtx===c?'on':''}" onclick="state.fCtx=state.contexts[${i}];state.skipIndex=0;save()">${esc(c)}</button>`).join('')}</div>
+      ${av.length===0?`<div style="padding:12px 0;color:var(--mu)">Немає задач під цей фільтр. Перевір <b>Вхідні</b> або зніми фільтр!</div>`:
+      state.focusMode==='one'?`<div class="sb"><div class="ftit" style="flex:1">${esc(cur.text)}</div><button class="bs bo" onclick="openMod('edit','${cur.id}')">✏️</button></div><div class="tags" style="margin-bottom:12px">${tTags(cur)}</div><div class="row"><button class="bg" style="flex:2" onclick="doneT('${cur.id}')">✓ Готово (наступна)</button><button class="bo" style="flex:1" onclick="state.skipIndex++;save()">⏭ (${idx+1}/${av.length})</button></div>`:
+      av.slice(0,3).map(t=>tCard(t)).join('')}
+      <div class="trow"><div><div class="tnum" id="tNum">25:00</div><div class="sub" id="tLbl">Фокус</div></div><div class="row"><button class="bs" onclick="startT(25,'Фокус 25 хв')">25 хв</button><button class="bs" onclick="startT(50,'Глибоко 50 хв')">50 хв</button><button class="bs br" onclick="startT(25,'🪫 Нуль сил')">🪫 25</button><button class="bs bo" onclick="pauseT()">⏯</button></div></div>
     </div>`;
 }
 
-function viewInbox(){
-  const items=state.tasks.filter(t=>t.bucket==='inbox');
-  return `<div class="card"><div class="sb" style="margin-bottom:8px"><strong>📥 Скинути з голови</strong><span class="sub">${items.length} нерозібраних</span></div><div class="row"><input id="inboxInp" class="inp" style="flex:1" placeholder="Думка, справа, покупка..." onkeydown="if(event.key==='Enter')addInbox()"><button class="btn-p" onclick="addInbox()">+</button></div></div>
-  ${items.length===0?`<div class="card sub">Inbox порожній! Голова чиста 🎉</div>`:''}
-  ${items.map(t=>`<div class="task"><div class="ttxt" style="padding:3px 0">${esc(t.text)}</div><div class="row"><button class="btn-sm btn-p" onclick="openClarify('${t.id}')">Обробити →</button><button class="btn-sm btn-o" onclick="deleteTask('${t.id}')">✕</button></div></div>`).join('')}`;
+function vInbox(){
+  const its=state.tasks.filter(t=>t.bucket==='inbox');
+  return `<div class="card"><div class="sb" style="margin-bottom:8px"><strong>📥 Скинути з голови</strong><span class="sub">${its.length} нерозібраних</span></div><div class="row"><input id="inInp" class="inp" style="flex:1" placeholder="Думка, справа, покупка..." onkeydown="if(event.key==='Enter')addIn()"><button class="bp" onclick="addIn()">+</button></div></div>
+  ${its.length===0?`<div class="card sub">Inbox порожній! Голова чиста 🎉</div>`:''}
+  ${its.map(t=>`<div class="task"><div class="tx" style="padding:3px 0">${esc(t.text)}</div><div class="row"><button class="bs bp" onclick="openMod('clarify','${t.id}')">Обробити →</button><button class="bs bo" onclick="delT('${t.id}')">✕</button></div></div>`).join('')}`;
 }
 
-function viewNext(){
-  const items=getFilteredNext();
+function vNext(){
+  const its=filtNext();
   return `<div class="card">
-    <div class="sb" style="margin-bottom:8px"><strong>⚡ Наступні дії (${items.length})</strong><div class="row"><button class="btn-sm ${state.nextView==='list'?'btn-p':'btn-o'}" onclick="state.nextView='list';save()">Список</button><button class="btn-sm ${state.nextView==='one'?'btn-p':'btn-o'}" onclick="state.nextView='one';save()">По одній</button></div></div>
+    <div class="sb" style="margin-bottom:8px"><strong>⚡ Наступні дії (${its.length})</strong><div class="row"><button class="bs ${state.nextView==='list'?'bp':'bo'}" onclick="state.nextView='list';save()">Список</button><button class="bs ${state.nextView==='one'?'bp':'bo'}" onclick="state.nextView='one';save()">По одній</button></div></div>
+    <input id="nInp" class="inp" style="margin-bottom:6px" placeholder="Нова конкретна дія..." onkeydown="if(event.key==='Enter')addNext()">
     <div class="row" style="margin-bottom:8px">
-      <input id="nextInp" class="inp" style="flex:2;min-width:160px" placeholder="Нова конкретна дія..." onkeydown="if(event.key==='Enter')addNextDirect()">
-      <select id="nextPrio" class="inp" style="flex:1;min-width:110px"><option value="3">🔴 Високий</option><option value="2" selected>🟡 Середній</option><option value="1">🟢 Низький</option></select>
-      <select id="nextCtx" class="inp" style="flex:1;min-width:110px">${state.contexts.map(c=>`<option value="${esc(c)}" ${c===state.fCtx?'selected':''}>${esc(c)}</option>`).join('')}</select>
-      <button class="btn-p" onclick="addNextDirect()">+</button>
+      <select id="nPrio" class="inp inps" style="flex:1;min-width:95px"><option value="3">🔴 Високий</option><option value="2" selected>🟡 Середній</option><option value="1">🟢 Низький</option></select>
+      <select id="nCtx" class="inp inps" style="flex:1;min-width:95px">${state.contexts.map(c=>`<option value="${esc(c)}" ${c===state.fCtx?'selected':''}>${esc(c)}</option>`).join('')}</select>
+      <select id="nEng" class="inp inps" style="flex:1;min-width:95px"><option value="high">🔋 Фокус</option><option value="low" ${state.fEnergy==='low'?'selected':''}>🪫 Авто</option></select>
+      <button class="bp bs" onclick="addNext()">+</button>
     </div>
-    <div class="pills"><button class="pill ${state.fCtx==='Всі'?'active':''}" onclick="state.fCtx='Всі';save()">Усі місця</button>${state.contexts.map((c,i)=>`<button class="pill ${state.fCtx===c?'active':''}" onclick="state.fCtx=state.contexts[${i}];save()">${esc(c)}</button>`).join('')}</div>
-    <div class="pills"><button class="pill ${state.fEnergy==='Всі'?'active':''}" onclick="state.fEnergy='Всі';save()">Вся енергія</button><button class="pill ${state.fEnergy==='high'?'active':''}" onclick="state.fEnergy='high';save()">🔋 Фокус</button><button class="pill ${state.fEnergy==='low'?'active':''}" onclick="state.fEnergy='low';save()">🪫 Автопілот</button></div>
+    <div class="pills"><button class="pill ${state.fCtx==='Всі'?'on':''}" onclick="state.fCtx='Всі';save()">Усі місця</button>${state.contexts.map((c,i)=>`<button class="pill ${state.fCtx===c?'on':''}" onclick="state.fCtx=state.contexts[${i}];save()">${esc(c)}</button>`).join('')}</div>
+    <div class="pills"><button class="pill ${state.fEnergy==='Всі'?'on':''}" onclick="state.fEnergy='Всі';save()">Вся енергія</button><button class="pill ${state.fEnergy==='high'?'on':''}" onclick="state.fEnergy='high';save()">🔋 Фокус</button><button class="pill ${state.fEnergy==='low'?'on':''}" onclick="state.fEnergy='low';save()">🪫 Автопілот</button></div>
   </div>
-  ${items.length===0?`<div class="card sub">Немає дій за цим фільтром.</div>`:state.nextView==='one'?renderTaskCard(items[0])+`<div class="sub" style="text-align:center">Показано 1 з ${items.length} (за пріоритетом)</div>`:items.map(t=>renderTaskCard(t)).join('')}`;
+  ${its.length===0?`<div class="card sub">Немає дій за цим фільтром.</div>`:state.nextView==='one'?tCard(its[0])+`<div class="sub" style="text-align:center">1 з ${its.length} (за пріоритетом)</div>`:its.map(t=>tCard(t)).join('')}`;
 }
 
-function viewProjects(){
-  const activeProjs=state.projects.filter(p=>!p.done);
+function vProjects(){
+  const ps=state.projects.filter(p=>!p.done);
   return `<div class="card"><strong style="display:block;margin-bottom:8px">🎯 Новий проєкт</strong>
-    <div class="row" style="margin-bottom:8px"><input id="projName" class="inp" style="flex:2;min-width:170px" placeholder="Назва проєкту (>1 кроку)..."><select id="projArea" class="inp" style="flex:1;min-width:120px">${state.areas.map(a=>`<option value="${esc(a)}">${esc(a)}</option>`).join('')}</select></div>
-    <div class="sb"><label class="row sub"><input id="projSeq" type="checkbox" checked style="width:18px;height:18px"> Послідовний (показувати лише Крок 1)</label><button class="btn-p btn-sm" onclick="addProject()">Створити</button></div>
+    <div class="row" style="margin-bottom:8px"><input id="pName" class="inp" style="flex:2;min-width:160px" placeholder="Назва проєкту (>1 кроку)..."><select id="pArea" class="inp" style="flex:1;min-width:110px">${state.areas.map(a=>`<option value="${esc(a)}">${esc(a)}</option>`).join('')}</select></div>
+    <div class="sb"><label class="row sub"><input id="pSeq" type="checkbox" checked style="width:18px;height:18px"> Послідовний (лише Крок 1)</label><button class="bp bs" onclick="addProj()">Створити</button></div>
   </div>
-  ${activeProjs.map(p=>{
-    const steps=state.tasks.filter(t=>t.projectId===p.id&&t.bucket==='next').sort((a,b)=>(a.order||0)-(b.order||0));
+  ${ps.map(p=>{
+    const st=state.tasks.filter(t=>t.projectId===p.id&&t.bucket==='next').sort((a,b)=>(a.order||0)-(b.order||0));
     return `<div class="card">
-      <div class="sb" style="margin-bottom:8px"><div><strong>${esc(p.name)}</strong><div class="tags"><span class="tag tag-a">${esc(p.area)}</span><span class="tag">${p.sequential?'🔗 Послідовний':'🔀 Паралельний'}</span></div></div><div class="row"><button class="btn-sm btn-o" onclick="toggleProjSeq('${p.id}')" title="Змінити режим">${p.sequential?'🔗':'🔀'}</button><button class="btn-sm btn-g" onclick="completeProject('${p.id}')">✓</button><button class="btn-sm btn-o" onclick="deleteProject('${p.id}')">✕</button></div></div>
-      ${steps.length===0?`<div class="sub" style="color:var(--yellow);margin-bottom:8px">⚠️ Немає активних кроків — додай хоча б 1 крок!</div>`:''}
-      ${steps.map((st,idx)=>`<div class="task" style="padding:8px 10px"><div class="task-l"><button class="chk" onclick="completeTask('${st.id}')"></button><div><div class="ttxt" style="font-size:14px">${p.sequential?`<b>${idx+1}.</b> `:''}${esc(st.text)}</div>${p.sequential&&idx===0?`<span class="tag tag-a">⚡ Зараз активний</span>`:p.sequential?`<span class="tag">⏳ Чекає черги</span>`:''}</div></div><div class="row">${p.sequential&&idx>0?`<button class="btn-sm btn-o" onclick="moveStep('${p.id}','${st.id}',-1)">↑</button>`:''}${p.sequential&&idx<steps.length-1?`<button class="btn-sm btn-o" onclick="moveStep('${p.id}','${st.id}',1)">↓</button>`:''}<button class="btn-sm btn-o" onclick="deleteTask('${st.id}')">✕</button></div></div>`).join('')}
-      <div class="row" style="margin-top:6px"><input id="step_${p.id}" class="inp" style="flex:1;padding:8px 10px" placeholder="Додати крок..." onkeydown="if(event.key==='Enter')addProjectStep('${p.id}')"><button class="btn-sm btn-p" onclick="addProjectStep('${p.id}')">+</button></div>
+      <div class="sb" style="margin-bottom:8px"><div><strong>${esc(p.name)}</strong><div class="tags"><span class="tag ta">${esc(p.area)}</span><span class="tag">${p.sequential?'🔗 Послідовний':'🔀 Паралельний'}</span></div></div><div class="row"><button class="bs bo" onclick="togPSeq('${p.id}')">${p.sequential?'🔗':'🔀'}</button><button class="bs bg" onclick="doneProj('${p.id}')">✓</button><button class="bs bo" onclick="delProj('${p.id}')">✕</button></div></div>
+      ${st.length===0?`<div class="sub" style="color:var(--yl);margin-bottom:8px">⚠️ Немає кроків — додай Крок 1!</div>`:''}
+      ${st.map((s,i)=>`<div class="task" style="padding:8px 10px"><div class="tl"><button class="chk" onclick="doneT('${s.id}')"></button><div><div class="tx" style="font-size:14px">${p.sequential?`<b>${i+1}.</b> `:''}${esc(s.text)}</div><div class="tags">${p.sequential&&i===0?`<span class="tag ta">⚡ Активний</span>`:p.sequential?`<span class="tag">⏳ Черга</span>`:''}${tTags(s,true)}</div></div></div><div class="row">${p.sequential&&i>0?`<button class="bs bo" onclick="mvStep('${p.id}','${s.id}',-1)">↑</button>`:''}${p.sequential&&i<st.length-1?`<button class="bs bo" onclick="mvStep('${p.id}','${s.id}',1)">↓</button>`:''}<button class="bs bo" onclick="openMod('edit','${s.id}')">✏️</button></div></div>`).join('')}
+      <div style="margin-top:8px;padding-top:8px;border-top:1px solid var(--bd)">
+        <input id="stp_${p.id}" class="inp inps" style="margin-bottom:6px" placeholder="Новий крок..." onkeydown="if(event.key==='Enter')addStep('${p.id}')">
+        <div class="row" style="margin-bottom:6px">
+          <select id="sp_${p.id}" class="inp inps" style="flex:1;min-width:90px"><option value="3">🔴 Високий</option><option value="2" selected>🟡 Середній</option><option value="1">🟢 Низький</option></select>
+          <select id="sc_${p.id}" class="inp inps" style="flex:1;min-width:90px">${state.contexts.map(c=>`<option value="${esc(c)}">${esc(c)}</option>`).join('')}</select>
+          <select id="se_${p.id}" class="inp inps" style="flex:1;min-width:90px"><option value="high">🔋 Фокус</option><option value="low">🪫 Авто</option></select>
+        </div>
+        <div class="row"><span class="sub">Дедлайн:</span><input id="sd_${p.id}" type="date" class="inp inps" style="flex:1"><button class="bs bp" onclick="addStep('${p.id}')">+ Крок</button></div>
+      </div>
     </div>`;
   }).join('')}`;
 }
 
-function viewMore(){
-  const mt=state.moreTab;
-  if(mt==='menu') return viewMenu();
-  const back=`<button class="btn-sm btn-o" style="margin-bottom:10px" onclick="setMoreTab('menu')">← Назад у Меню</button>`;
-  if(mt==='search') return back+viewSearch();
-  if(mt==='tickler') return back+viewTickler();
-  if(mt==='waiting') return back+viewWaiting();
-  if(mt==='someday') return back+viewSomeday();
-  if(mt==='trackers') return back+viewTrackers();
-  if(mt==='archive') return back+viewArchive();
-  if(mt==='review') return back+viewReview();
-  if(mt==='settings') return back+viewSettings();
-  return back+viewMenu();
+function vMore(){
+  const mt=state.moreTab; if(mt==='menu')return vMenu();
+  const bk=`<button class="bs bo" style="margin-bottom:10px" onclick="setMore('menu')">← Назад у Меню</button>`;
+  if(mt==='search')return bk+vSearch(); if(mt==='tickler')return bk+vTickler(); if(mt==='waiting')return bk+vWaiting();
+  if(mt==='someday')return bk+vSomeday(); if(mt==='trackers')return bk+vTrackers(); if(mt==='archive')return bk+vArchive();
+  if(mt==='review')return bk+vReview(); if(mt==='settings')return bk+vSettings(); return bk+vMenu();
 }
 
-function viewMenu(){
-  const cnt=b=>state.tasks.filter(t=>t.bucket===b).length;
-  const tiles=[{id:'tickler',lbl:`📆 Майбутнє (${cnt('tickler')})`},{id:'waiting',lbl:`⏳ Очікування (${cnt('waiting')})`},{id:'someday',lbl:`💭 Колись (${cnt('someday')})`},{id:'trackers',lbl:`✅ Трекери (${state.trackers.length})`},{id:'archive',lbl:`🏆 Архів (${cnt('done')})`},{id:'review',lbl:'🔄 Тижневий огляд'},{id:'search',lbl:'🔍 Пошук'},{id:'settings',lbl:'⚙️ Налаштування'}];
-  return `<div class="menu-grid">${tiles.map(t=>`<button class="menu-tile" onclick="setMoreTab('${t.id}')"><span>${t.lbl}</span><span class="sub">→</span></button>`).join('')}</div><div class="card sub">💡 <b>Порада:</b> події з точним часом тримай у <b>Google Календарі</b>, а довгі довідники (фільми, дні народження, конспекти) — в <b>Apple Notes</b>.</div>`;
+function vMenu(){
+  const c=b=>state.tasks.filter(t=>t.bucket===b).length;
+  const tl=[['tickler',`📆 Майбутнє (${c('tickler')})`],['waiting',`⏳ Очікування (${c('waiting')})`],['someday',`💭 Колись (${c('someday')})`],['trackers',`✅ Трекери (${state.trackers.length})`],['archive',`🏆 Архів (${c('done')})`],['review','🔄 Тижневий огляд'],['search','🔍 Пошук'],['settings','⚙️ Налаштування']];
+  return `<div class="mgrid">${tl.map(([id,l])=>`<button class="mtile" onclick="setMore('${id}')"><span>${l}</span><span class="sub">→</span></button>`).join('')}</div><div class="card sub">💡 Події з часом тримай у <b>Google Календарі</b>, а довідники (фільми, дні народження, конспекти) — в <b>Apple Notes</b>.</div>`;
 }
 
-function viewSearch(){
-  return `<div class="card"><input id="searchInp" class="inp" value="${esc(state.searchQ)}" placeholder="Пошук по всіх задачах..." oninput="state.searchQ=this.value;renderSearchOnly()"></div><div id="searchResults"></div>`+(setTimeout(renderSearchOnly,0),'');
-}
-function renderSearchOnly(){
-  const q=state.searchQ.trim().toLowerCase(), box=document.getElementById('searchResults');
-  if(!box)return;
-  if(!q){ box.innerHTML=`<div class="card sub">Введи слово для пошуку.</div>`; return; }
+function vSearch(){ return `<div class="card"><input id="sInp" class="inp" value="${esc(state.searchQ)}" placeholder="Пошук..." oninput="state.searchQ=this.value;rSearch()"></div><div id="sRes"></div>`+(setTimeout(rSearch,0),''); }
+function rSearch(){
+  const q=state.searchQ.trim().toLowerCase(), box=$('sRes'); if(!box)return;
+  if(!q){box.innerHTML=`<div class="card sub">Введи слово для пошуку.</div>`;return;}
   const res=state.tasks.filter(t=>t.text.toLowerCase().includes(q));
-  box.innerHTML=res.length?res.map(t=>`<div class="task"><div><div class="ttxt">${esc(t.text)}</div><span class="tag">${t.bucket}</span></div><button class="btn-sm btn-o" onclick="deleteTask('${t.id}')">✕</button></div>`).join(''):`<div class="card sub">Нічого не знайдено.</div>`;
+  box.innerHTML=res.length?res.map(t=>`<div class="task"><div><div class="tx">${esc(t.text)}</div><span class="tag">${t.bucket}</span></div><div class="row"><button class="bs bo" onclick="openMod('edit','${t.id}')">✏️</button><button class="bs bo" onclick="delT('${t.id}')">✕</button></div></div>`).join(''):`<div class="card sub">Нічого не знайдено.</div>`;
 }
 
-function viewTickler(){
-  const items=state.tasks.filter(t=>t.bucket==='tickler').sort((a,b)=>(a.startDate||'9').localeCompare(b.startDate||'9'));
-  return `<div class="card"><div class="sub" style="margin-bottom:8px">Задачі сховані до вказаної дати. Коли настане день — вони з'являться у «Сьогодні».</div><div class="row"><input id="tickTxt" class="inp" style="flex:2;min-width:160px" placeholder="Відкласти задачу..."><input id="tickDate" type="date" class="inp" style="flex:1;min-width:130px" value="${localDateStr()}"><button class="btn-p" onclick="addTickler()">+</button></div></div>
-  ${items.length===0?`<div class="card sub">Немає відкладених задач.</div>`:''}
-  ${items.map(t=>`<div class="task"><div><div class="ttxt">${esc(t.text)}</div><div class="tags"><span class="tag tag-y">📆 З'явиться: ${fmtShortDate(t.startDate)}</span></div></div><div class="row"><button class="btn-sm btn-p" onclick="wakeTickler('${t.id}')">Зараз</button><button class="btn-sm btn-o" onclick="deleteTask('${t.id}')">✕</button></div></div>`).join('')}`;
+function vTickler(){
+  const its=state.tasks.filter(t=>t.bucket==='tickler').sort((a,b)=>(a.startDate||'9').localeCompare(b.startDate||'9'));
+  return `<div class="card"><div class="sub" style="margin-bottom:8px">Сховані до вказаної дати. У потрібний день з'являться у «Сьогодні».</div><div class="row"><input id="tkTxt" class="inp" style="flex:2;min-width:150px" placeholder="Відкласти задачу..."><input id="tkDt" type="date" class="inp" style="flex:1;min-width:130px" value="${lDate()}"><button class="bp" onclick="addTick()">+</button></div></div>
+  ${its.length===0?`<div class="card sub">Немає відкладених задач.</div>`:''}
+  ${its.map(t=>`<div class="task"><div><div class="tx">${esc(t.text)}</div><div class="tags"><span class="tag ty">📆 З ${fDate(t.startDate)}</span>${pTag(t.priority)}</div></div><div class="row"><button class="bs bp" onclick="wakeTick('${t.id}')">Зараз</button><button class="bs bo" onclick="openMod('edit','${t.id}')">✏️</button></div></div>`).join('')}`;
 }
 
-function viewWaiting(){
-  const items=state.tasks.filter(t=>t.bucket==='waiting');
-  return `<div class="card"><div class="row" style="margin-bottom:8px"><input id="waitTxt" class="inp" style="flex:2;min-width:160px" placeholder="Від кого і що чекаєш?"><input id="waitRem" type="date" class="inp" style="flex:1;min-width:130px"><button class="btn-p" onclick="addWaiting()">+</button></div><div class="sub">Дату ставити необов'язково — без дати ти переглядаєш це раз на тиждень в Огляді.</div></div>
-  ${items.length===0?`<div class="card sub">Список порожній.</div>`:''}
-  ${items.map(t=>`<div class="task"><div class="task-l"><button class="chk" onclick="completeTask('${t.id}')"></button><div><div class="ttxt">${esc(t.text)}</div><div class="tags"><span class="tag">Додано ${fmtShortDate(t.createdAt)}</span>${t.remindDate?`<span class="tag tag-y">🔔 Перевірити: ${fmtShortDate(t.remindDate)}</span>`:''}</div></div></div><button class="btn-sm btn-o" onclick="deleteTask('${t.id}')">✕</button></div>`).join('')}`;
+function vWaiting(){
+  const its=state.tasks.filter(t=>t.bucket==='waiting');
+  return `<div class="card"><div class="row" style="margin-bottom:8px"><input id="wtTxt" class="inp" style="flex:2;min-width:150px" placeholder="Від кого і що чекаєш?"><input id="wtRem" type="date" class="inp" style="flex:1;min-width:130px"><button class="bp" onclick="addWait()">+</button></div><div class="sub">Дату ставити необов'язково — без дати переглядаєш у Тижневому огляді.</div></div>
+  ${its.length===0?`<div class="card sub">Порожньо.</div>`:''}
+  ${its.map(t=>`<div class="task"><div class="tl"><button class="chk" onclick="doneT('${t.id}')"></button><div><div class="tx">${esc(t.text)}</div><div class="tags"><span class="tag">З ${fDate(t.createdAt)}</span>${t.remindDate?`<span class="tag ty">🔔 ${fDate(t.remindDate)}</span>`:''}</div></div></div><div class="row"><button class="bs bo" onclick="openMod('edit','${t.id}')">✏️</button><button class="bs bo" onclick="delT('${t.id}')">✕</button></div></div>`).join('')}`;
 }
 
-function viewSomeday(){
-  const items=state.tasks.filter(t=>t.bucket==='someday');
-  return `<div class="card"><div class="row"><input id="someTxt" class="inp" style="flex:2;min-width:160px" placeholder="Ідея на потім..."><select id="someCat" class="inp" style="flex:1;min-width:120px"><option value="Ідеї">💡 Ідеї</option><option value="Навички / Курси">🎓 Навички / Курси</option><option value="Покупки">🛒 Покупки</option><option value="Відпочинок">🎬 Відпочинок</option></select><button class="btn-p" onclick="addSomeday()">+</button></div></div>
-  ${items.length===0?`<div class="card sub">Тут порожньо.</div>`:''}
-  ${items.map(t=>`<div class="task"><div><div class="ttxt">${esc(t.text)}</div><span class="tag">${esc(t.category||'Ідеї')}</span></div><div class="row"><button class="btn-sm btn-p" onclick="moveToNext('${t.id}')">У Дії</button><button class="btn-sm btn-o" onclick="deleteTask('${t.id}')">✕</button></div></div>`).join('')}`;
+function vSomeday(){
+  const its=state.tasks.filter(t=>t.bucket==='someday');
+  return `<div class="card"><div class="row"><input id="smTxt" class="inp" style="flex:2;min-width:150px" placeholder="Ідея на потім..."><select id="smCat" class="inp" style="flex:1;min-width:115px"><option value="Ідеї">💡 Ідеї</option><option value="Навички / Курси">🎓 Навички</option><option value="Покупки">🛒 Покупки</option><option value="Відпочинок">🎬 Відпочинок</option></select><button class="bp" onclick="addSome()">+</button></div></div>
+  ${its.length===0?`<div class="card sub">Порожньо.</div>`:''}
+  ${its.map(t=>`<div class="task"><div><div class="tx">${esc(t.text)}</div><span class="tag">${esc(t.category||'Ідеї')}</span></div><div class="row"><button class="bs bp" onclick="toNext('${t.id}')">У Дії</button><button class="bs bo" onclick="openMod('edit','${t.id}')">✏️</button></div></div>`).join('')}`;
 }
 
-function viewTrackers(){
-  return `<div class="card"><strong style="display:block;margin-bottom:8px">Створити трекер / чеклист</strong><div class="row" style="margin-bottom:8px"><input id="trName" class="inp" style="flex:2;min-width:160px" placeholder="Напр: Збори в дорогу або Курс..."><select id="trKind" class="inp" style="flex:1;min-width:120px" onchange="document.getElementById('trCountBox').style.display=this.value==='grid'?'block':'none'"><option value="grid">Сітка чисел (1..N)</option><option value="list">Багаторазовий чеклист</option></select></div><div id="trCountBox" style="margin-bottom:8px"><input id="trCount" type="number" class="inp" value="13" min="1" max="50"></div><button class="btn-p btn-sm" onclick="addTracker()">Створити трекер</button></div>
-  ${state.trackers.map(tr=>`<div class="card"><div class="sb" style="margin-bottom:6px"><strong>${esc(tr.name)}</strong><div class="row">${tr.kind==='list'?`<button class="btn-sm btn-o" onclick="resetTrackerList('${tr.id}')">Скинути ✓</button>`:''}<button class="btn-sm btn-o" onclick="deleteTracker('${tr.id}')">✕</button></div></div>
-  ${tr.kind==='grid'?`<div class="sgrid">${tr.cells.map((v,idx)=>`<button class="sbtn ${v===1?'s1':v===2?'s2':''}" onclick="cycleTrackerCell('${tr.id}',${idx})">${idx+1}</button>`).join('')}</div>`:`${tr.items.map((it,idx)=>`<div class="task" style="padding:7px 10px"><div class="task-l"><button class="chk ${it.done?'done':''}" onclick="toggleTrackerItem('${tr.id}',${idx})">${it.done?'✓':''}</button><div class="ttxt ${it.done?'done':''}">${esc(it.text)}</div></div><button class="btn-sm btn-o" onclick="delTrackerItem('${tr.id}',${idx})">✕</button></div>`).join('')}<div class="row" style="margin-top:6px"><input id="tri_${tr.id}" class="inp" style="flex:1;padding:8px" placeholder="Додати пункт..." onkeydown="if(event.key==='Enter')addTrackerItem('${tr.id}')"><button class="btn-sm btn-p" onclick="addTrackerItem('${tr.id}')">+</button></div>`}</div>`).join('')}`;
+function vTrackers(){
+  return `<div class="card"><strong style="display:block;margin-bottom:8px">Створити трекер / чеклист</strong><div class="row" style="margin-bottom:8px"><input id="trN" class="inp" style="flex:2;min-width:150px" placeholder="Назва..."><select id="trK" class="inp" style="flex:1;min-width:115px" onchange="$('trCB').style.display=this.value==='grid'?'block':'none'"><option value="grid">Сітка (1..N)</option><option value="list">Чеклист</option></select></div><div id="trCB" style="margin-bottom:8px"><input id="trC" type="number" class="inp" value="13" min="1" max="50"></div><button class="bp bs" onclick="addTr()">Створити</button></div>
+  ${state.trackers.map(tr=>`<div class="card"><div class="sb" style="margin-bottom:6px"><strong>${esc(tr.name)}</strong><div class="row">${tr.kind==='list'?`<button class="bs bo" onclick="rstTr('${tr.id}')">Скинути ✓</button>`:''}<button class="bs bo" onclick="delTr('${tr.id}')">✕</button></div></div>
+  ${tr.kind==='grid'?`<div class="sgrid">${tr.cells.map((v,i)=>`<button class="sbtn ${v===1?'s1':v===2?'s2':''}" onclick="cycTr('${tr.id}',${i})">${i+1}</button>`).join('')}</div>`:`${tr.items.map((it,i)=>`<div class="task" style="padding:7px 10px"><div class="tl"><button class="chk ${it.done?'on':''}" onclick="togTrI('${tr.id}',${i})">${it.done?'✓':''}</button><div class="tx ${it.done?'on':''}">${esc(it.text)}</div></div><button class="bs bo" onclick="delTrI('${tr.id}',${i})">✕</button></div>`).join('')}<div class="row" style="margin-top:6px"><input id="tri_${tr.id}" class="inp inps" style="flex:1" placeholder="Пункт..." onkeydown="if(event.key==='Enter')addTrI('${tr.id}')"><button class="bs bp" onclick="addTrI('${tr.id}')">+</button></div>`}</div>`).join('')}`;
 }
 
-function viewArchive(){
-  const done=state.tasks.filter(t=>t.bucket==='done').sort((a,b)=>(b.completedAt||'').localeCompare(a.completedAt||''));
-  const weekDone=done.filter(t=>t.completedAt&&daysDiff(t.completedAt)>=-7).length;
-  return `<div class="card sb"><div><strong>🏆 Виконано за 7 днів: ${weekDone}</strong><div class="sub">Усього в архіві: ${done.length}</div></div><button class="btn-sm btn-r" onclick="clearArchive()">Очистити</button></div>
-  ${done.slice(0,60).map(t=>`<div class="task"><div><div class="ttxt">${esc(t.text)}</div><span class="sub">✓ ${fmtShortDate(t.completedAt)}</span></div><button class="btn-sm btn-o" onclick="restoreTask('${t.id}')" title="Повернути в Дії">↩</button></div>`).join('')}`;
+function vArchive(){
+  const dn=state.tasks.filter(t=>t.bucket==='done').sort((a,b)=>(b.completedAt||'').localeCompare(a.completedAt||''));
+  const wk=dn.filter(t=>t.completedAt&&dDiff(t.completedAt)>=-7).length;
+  return `<div class="card sb"><div><strong>🏆 За 7 днів: ${wk}</strong><div class="sub">Всього: ${dn.length}</div></div><button class="bs br" onclick="clrArch()">Очистити</button></div>
+  ${dn.slice(0,60).map(t=>`<div class="task"><div><div class="tx">${esc(t.text)}</div><span class="sub">✓ ${fDate(t.completedAt)}</span></div><button class="bs bo" onclick="restT('${t.id}')">↩</button></div>`).join('')}`;
 }
 
-function viewReview(){
-  const steps=['1. Зібрати все: виписати думки та розібрати вхідні з голови/нотаток у Вхідні.','2. Очистити Вхідні до нуля (Дії / Майбутнє / Очікування / Колись / Apple Notes).','3. Переглянути Очікування: чи не пора комусь нагадати?','4. Перевірити Проєкти: чи є в кожного активного проєкту хоча б 1 Крок?','5. Пробігти очима Колись / Можливо: чи не пора щось перенести в Дії?','6. Переглянути Google Календар на минулий і наступний тиждень.','7. Подивитися на Архів перемог і зробити резервний .json-бекап.'];
-  return `<div class="card sb"><div><strong>🔄 Щотижневий техогляд (10 хв)</strong><div class="sub">Роби раз на тиждень, щоб система завжди працювала.</div></div><button class="btn-sm btn-o" onclick="state.reviewChecks=Array(7).fill(false);save()">Скинути</button></div>
-  ${steps.map((s,i)=>`<div class="task"><div class="task-l"><button class="chk ${state.reviewChecks[i]?'done':''}" onclick="state.reviewChecks[${i}]=!state.reviewChecks[${i}];save()">${state.reviewChecks[i]?'✓':''}</button><div class="ttxt ${state.reviewChecks[i]?'done':''}">${s}</div></div></div>`).join('')}`;
+function vReview(){
+  const st=['1. Зібрати все з голови/нотаток у Вхідні.','2. Розібрати Вхідні до нуля.','3. Переглянути Очікування.','4. Перевірити Проєкти (чи є Крок 1?).','5. Переглянути Колись / Можливо.','6. Переглянути Google Календар.','7. Перевірити Архів перемог і зробити .json-бекап.'];
+  return `<div class="card sb"><div><strong>🔄 Тижневий огляд (10 хв)</strong><div class="sub">Роби раз на тиждень, щоб система жила.</div></div><button class="bs bo" onclick="state.reviewChecks=Array(7).fill(false);save()">Скинути</button></div>
+  ${st.map((s,i)=>`<div class="task"><div class="tl"><button class="chk ${state.reviewChecks[i]?'on':''}" onclick="state.reviewChecks[${i}]=!state.reviewChecks[${i}];save()">${state.reviewChecks[i]?'✓':''}</button><div class="tx ${state.reviewChecks[i]?'on':''}">${s}</div></div></div>`).join('')}`;
 }
 
-function viewSettings(){
-  return `<div class="card"><strong>📍 Контексти (місця / інструменти)</strong><div class="pills" style="margin-top:8px">${state.contexts.map((c,i)=>`<span class="pill">${esc(c)} <button class="btn-sm btn-o" style="padding:0 5px;border:none" onclick="delCtx(${i})">✕</button></span>`).join('')}</div><div class="row"><input id="newCtx" class="inp" style="flex:1" placeholder="@НовеМісце"><button class="btn-p btn-sm" onclick="addCtx()">Додати</button></div></div>
-  <div class="card"><strong>🗂 Сфери життя</strong><div class="pills" style="margin-top:8px">${state.areas.map((a,i)=>`<span class="pill">${esc(a)} <button class="btn-sm btn-o" style="padding:0 5px;border:none" onclick="delArea(${i})">✕</button></span>`).join('')}</div><div class="row"><input id="newArea" class="inp" style="flex:1" placeholder="Нова сфера..."><button class="btn-p btn-sm" onclick="addArea()">Додати</button></div></div>
-  <div class="card"><strong>🔁 Звички</strong><div style="margin:8px 0">${state.habits.map(h=>`<div class="sb" style="padding:6px 0;border-bottom:1px solid var(--border)"><span>${esc(h.title)} <span class="sub">(${h.type==='weekly'?`${h.target} р/тиж`:'Щодня'})</span></span><button class="btn-sm btn-o" onclick="delHabit('${h.id}')">✕</button></div>`).join('')}</div><div class="row"><input id="newHabTxt" class="inp" style="flex:2;min-width:140px" placeholder="Назва звички..."><select id="newHabType" class="inp" style="flex:1;min-width:110px" onchange="document.getElementById('newHabTgt').style.display=this.value==='weekly'?'block':'none'"><option value="daily">Щодня</option><option value="weekly">N разів/тиж</option></select><input id="newHabTgt" type="number" class="inp" value="3" min="1" max="7" style="width:70px;display:none"><button class="btn-p btn-sm" onclick="addHabit()">+</button></div></div>
-  <div class="card"><strong>💾 Резервна копія (.json)</strong><p class="sub">Зберігай файл у «Файли» / iCloud Drive на iPhone, щоб ніколи не втратити дані.</p><div class="row" style="margin-bottom:8px"><button class="btn-p btn-sm" onclick="exportFile()">⬇ Експорт у файл / Поділитись</button><label class="btn-sm btn-g" style="cursor:pointer">⬆ Імпорт з файлу<input type="file" accept=".json,application/json" style="display:none" onchange="importFile(event)"></label></div><textarea id="jsonBox" class="inp" rows="3" placeholder="Або встав JSON сюди вручну..."></textarea><div class="sb" style="margin-top:8px"><button class="btn-sm btn-r" onclick="factoryReset()">Скинути все</button><button class="btn-sm btn-o" onclick="importText()">Імпортувати текст</button></div></div>`;
+function vSettings(){
+  return `<div class="card"><strong>📍 Контексти</strong><div class="pills" style="margin-top:8px">${state.contexts.map((c,i)=>`<span class="pill">${esc(c)} <button class="bs bo" style="padding:0 5px;border:none" onclick="delCtx(${i})">✕</button></span>`).join('')}</div><div class="row"><input id="nCtxI" class="inp" style="flex:1" placeholder="@Місце"><button class="bp bs" onclick="addCtx()">+</button></div></div>
+  <div class="card"><strong>🗂 Сфери</strong><div class="pills" style="margin-top:8px">${state.areas.map((a,i)=>`<span class="pill">${esc(a)} <button class="bs bo" style="padding:0 5px;border:none" onclick="delArea(${i})">✕</button></span>`).join('')}</div><div class="row"><input id="nAreaI" class="inp" style="flex:1" placeholder="Сфера..."><button class="bp bs" onclick="addArea()">+</button></div></div>
+  <div class="card"><strong>🔁 Звички</strong><div style="margin:8px 0">${state.habits.map(h=>`<div class="sb" style="padding:6px 0;border-bottom:1px solid var(--bd)"><span>${esc(h.title)} <span class="sub">(${h.type==='weekly'?`${h.target}/тиж`:'Щодня'})</span></span><button class="bs bo" onclick="delHab('${h.id}')">✕</button></div>`).join('')}</div><div class="row"><input id="hTxt" class="inp" style="flex:2;min-width:130px" placeholder="Звичка..."><select id="hTp" class="inp" style="flex:1;min-width:105px" onchange="$('hTg').style.display=this.value==='weekly'?'block':'none'"><option value="daily">Щодня</option><option value="weekly">N р/тиж</option></select><input id="hTg" type="number" class="inp" value="3" min="1" max="7" style="width:65px;display:none"><button class="bp bs" onclick="addHab()">+</button></div></div>
+  <div class="card"><strong>💾 Бекап (.json)</strong><div class="row" style="margin:8px 0"><button class="bp bs" onclick="expFile()">⬇ Експорт у файл</button><label class="bs bg" style="cursor:pointer">⬆ Імпорт файлу<input type="file" accept=".json,application/json" style="display:none" onchange="impFile(event)"></label></div><textarea id="jBox" class="inp" rows="3" placeholder="Або встав JSON..."></textarea><div class="sb" style="margin-top:8px"><button class="bs br" onclick="fReset()">Скинути все</button><button class="bs bo" onclick="impText()">Імпорт тексту</button></div></div>`;
 }
 
-function openQuickAdd(){ document.getElementById('quickModal').classList.add('open'); setTimeout(()=>document.getElementById('quickInp').focus(),80); }
-function submitQuickAdd(){ const i=document.getElementById('quickInp'),t=i.value.trim(); if(!t)return; state.tasks.unshift({id:uid(),text:t,bucket:'inbox',priority:2,context:state.contexts[0]||'',energy:'high',projectId:null,order:0,startDate:'',deadline:'',remindDate:'',category:'',createdAt:localDateStr(),completedAt:''}); i.value=''; closeModal('quickModal'); save(); }
-function addInbox(){ const i=document.getElementById('inboxInp'),t=i.value.trim(); if(!t)return; state.tasks.unshift({id:uid(),text:t,bucket:'inbox',priority:2,context:state.contexts[0]||'',energy:'high',projectId:null,order:0,startDate:'',deadline:'',remindDate:'',category:'',createdAt:localDateStr(),completedAt:''}); i.value=''; save(); }
-function addNextDirect(){ const i=document.getElementById('nextInp'),t=i.value.trim(); if(!t)return; state.tasks.unshift({id:uid(),text:t,bucket:'next',priority:Number(document.getElementById('nextPrio').value),context:document.getElementById('nextCtx').value,energy:state.fEnergy==='low'?'low':'high',projectId:null,order:0,startDate:'',deadline:'',remindDate:'',category:'',createdAt:localDateStr(),completedAt:''}); i.value=''; save(); }
-function completeTask(id){ const t=state.tasks.find(x=>x.id===id); if(!t)return; t.bucket='done'; t.completedAt=localDateStr(); save(); }
-function deleteTask(id){ state.tasks=state.tasks.filter(x=>x.id!==id); save(); }
-function restoreTask(id){ const t=state.tasks.find(x=>x.id===id); if(t){t.bucket='next';t.completedAt='';} save(); }
-function skipFocus(){ state.skipIndex++; save(); }
-function snoozeWaiting(id){ const t=state.tasks.find(x=>x.id===id); if(!t)return; const d=new Date(); d.setDate(d.getDate()+3); t.remindDate=localDateStr(d); save(); }
+function openQuick(){ $('qMod').classList.add('open'); setTimeout(()=>$('qInp').focus(),80); }
+function subQuick(){ const i=$('qInp'),t=i.value.trim(); if(!t)return; state.tasks.unshift(mkTask({text:t})); i.value=''; closeMod('qMod'); save(); }
+function addIn(){ const i=$('inInp'),t=i.value.trim(); if(!t)return; state.tasks.unshift(mkTask({text:t})); i.value=''; save(); }
+function addNext(){ const i=$('nInp'),t=i.value.trim(); if(!t)return; state.tasks.unshift(mkTask({text:t,bucket:'next',priority:Number($('nPrio').value),context:$('nCtx').value,energy:$('nEng').value})); i.value=''; save(); }
+function doneT(id){ const t=state.tasks.find(x=>x.id===id); if(t){t.bucket='done';t.completedAt=lDate();} save(); }
+function delT(id){ state.tasks=state.tasks.filter(x=>x.id!==id); save(); }
+function restT(id){ const t=state.tasks.find(x=>x.id===id); if(t){t.bucket='next';t.completedAt='';if(t.projectId&&!state.projects.some(p=>p.id===t.projectId&&!p.done))t.projectId=null;} save(); }
+function snoozeW(id){ const t=state.tasks.find(x=>x.id===id); if(!t)return; const d=new Date(); d.setDate(d.getDate()+3); t.remindDate=lDate(d); save(); }
 
-let clarifyId=null;
-function openClarify(id){
+let modMode='clarify', modId=null;
+function openMod(mode, id){
   const t=state.tasks.find(x=>x.id===id); if(!t)return;
-  clarifyId=id;
-  document.getElementById('clarifyTxt').textContent=t.text;
-  document.getElementById('cCtx').innerHTML=state.contexts.map(c=>`<option value="${esc(c)}">${esc(c)}</option>`).join('');
-  document.getElementById('cProj').innerHTML=`<option value="">— Без проєкту —</option>`+state.projects.filter(p=>!p.done).map(p=>`<option value="${p.id}">${esc(p.name)}</option>`).join('');
-  document.getElementById('cDest').value='next';
-  const tom=new Date(); tom.setDate(tom.getDate()+1); document.getElementById('cStart').value=localDateStr(tom);
-  document.getElementById('cDead').value=''; document.getElementById('cRemind').value='';
-  toggleClarifyBox(); document.getElementById('clarifyModal').classList.add('open');
+  modMode=mode; modId=id;
+  $('mTit').textContent=mode==='clarify'?'Обробити думку':'✏️ Редагувати задачу';
+  $('mQuickRow').style.display=mode==='clarify'?'flex':'none';
+  $('mTxt').value=t.text;
+  const opts=mode==='clarify'
+    ?[['next','⚡ Наступна дія (1 крок)'],['project','🎯 Створити Проєкт (кілька кроків)'],['tickler','📆 Відкласти на дату'],['waiting','⏳ Очікування'],['someday','💭 Колись / Можливо']]
+    :[['next','⚡ Наступна дія'],['tickler','📆 Майбутнє (на дату)'],['waiting','⏳ Очікування'],['someday','💭 Колись / Можливо'],['inbox','📥 Вхідні']];
+  $('mDest').innerHTML=opts.map(([v,l])=>`<option value="${v}">${l}</option>`).join('');
+  $('mDest').value=mode==='clarify'?'next':(t.bucket==='done'?'next':t.bucket);
+  $('mPrio').value=String(t.priority||2);
+  $('mEng').value=t.energy||'high';
+  const cOpts=state.contexts.includes(t.context)?state.contexts:(t.context?[t.context,...state.contexts]:state.contexts);
+  $('mCtx').innerHTML=cOpts.map(c=>`<option value="${esc(c)}">${esc(c)}</option>`).join('');
+  $('mCtx').value=t.context||(state.contexts[0]||'');
+  $('mProj').innerHTML=`<option value="">— Без проєкту —</option>`+state.projects.filter(p=>!p.done).map(p=>`<option value="${p.id}">${esc(p.name)}</option>`).join('');
+  $('mProj').value=t.projectId||'';
+  $('mPArea').innerHTML=state.areas.map(a=>`<option value="${esc(a)}">${esc(a)}</option>`).join('');
+  $('mPSeq').checked=true;
+  const tom=new Date(); tom.setDate(tom.getDate()+1);
+  $('mStart').value=t.startDate||lDate(tom);
+  $('mDead').value=t.deadline||'';
+  $('mRem').value=t.remindDate||'';
+  $('mCat').value=t.category||'Ідеї';
+  syncModBox(); $('taskMod').classList.add('open');
 }
-function toggleClarifyBox(){
-  const d=document.getElementById('cDest').value;
-  document.getElementById('cActionBox').style.display=(d==='next'||d==='tickler')?'block':'none';
-  document.getElementById('cStartBox').style.display=d==='tickler'?'block':'none';
-  document.getElementById('cDeadBox').style.display=(d==='next'||d==='tickler')?'block':'none';
-  document.getElementById('cWaitBox').style.display=d==='waiting'?'block':'none';
-  document.getElementById('cSomeBox').style.display=d==='someday'?'block':'none';
+function syncModBox(){
+  const d=$('mDest').value;
+  $('mActBox').style.display=(d==='next'||d==='tickler')?'block':'none';
+  $('mStartBox').style.display=d==='tickler'?'block':'none';
+  $('mProjBox').style.display=d==='project'?'block':'none';
+  $('mWaitBox').style.display=d==='waiting'?'block':'none';
+  $('mSomeBox').style.display=d==='someday'?'block':'none';
 }
-function clarifyQuickDone(){ if(clarifyId)completeTask(clarifyId); closeModal('clarifyModal'); }
-function clarifyToAppleNotes(){ if(clarifyId)deleteTask(clarifyId); closeModal('clarifyModal'); }
-function clarifyDelete(){ if(clarifyId)deleteTask(clarifyId); closeModal('clarifyModal'); }
-function confirmClarify(){
-  const t=state.tasks.find(x=>x.id===clarifyId); if(!t)return;
-  const d=document.getElementById('cDest').value; t.bucket=d;
+function mQuickDone(){ if(modId)doneT(modId); closeMod('taskMod'); }
+function mAppleNotes(){ if(modId)delT(modId); closeMod('taskMod'); }
+function mDelete(){ if(modId)delT(modId); closeMod('taskMod'); }
+function mSave(){
+  const t=state.tasks.find(x=>x.id===modId); if(!t)return;
+  const txt=$('mTxt').value.trim(); if(!txt)return;
+  const d=$('mDest').value;
+  if(d==='project'){
+    state.projects.unshift({id:uid(),name:txt,area:$('mPArea').value,sequential:$('mPSeq').checked,done:false});
+    state.tasks=state.tasks.filter(x=>x.id!==modId); state.tab='projects';
+    closeMod('taskMod'); save(); return;
+  }
+  t.text=txt; t.bucket=d;
   if(d==='next'||d==='tickler'){
-    t.priority=Number(document.getElementById('cPrio').value); t.energy=document.getElementById('cEnergy').value; t.context=document.getElementById('cCtx').value;
-    const pid=document.getElementById('cProj').value||null; t.projectId=pid;
-    if(pid){ const ex=state.tasks.filter(x=>x.projectId===pid&&x.bucket==='next'); t.order=ex.length?Math.max(...ex.map(x=>x.order||0))+1:1; }
-    t.startDate=d==='tickler'?document.getElementById('cStart').value:''; t.deadline=document.getElementById('cDead').value;
-  }else if(d==='waiting') t.remindDate=document.getElementById('cRemind').value;
-  else if(d==='someday') t.category=document.getElementById('cCat').value;
-  closeModal('clarifyModal'); save();
+    t.priority=Number($('mPrio').value); t.energy=$('mEng').value; t.context=$('mCtx').value;
+    const np=$('mProj').value||null;
+    if(np&&np!==t.projectId){ const ex=state.tasks.filter(x=>x.projectId===np&&x.bucket==='next'); t.order=ex.length?Math.max(...ex.map(x=>x.order||0))+1:1; }
+    t.projectId=np; t.startDate=d==='tickler'?$('mStart').value:''; t.deadline=$('mDead').value;
+  }else if(d==='waiting'){ t.remindDate=$('mRem').value; t.projectId=null; }
+  else if(d==='someday'){ t.category=$('mCat').value; t.projectId=null; }
+  else{ t.projectId=null; }
+  closeMod('taskMod'); save();
 }
-function closeModal(id){ document.getElementById(id).classList.remove('open'); }
+function closeMod(id){ $(id).classList.remove('open'); }
 
-function addProject(){ const n=document.getElementById('projName').value.trim(); if(!n)return; state.projects.unshift({id:uid(),name:n,area:document.getElementById('projArea').value,sequential:document.getElementById('projSeq').checked,done:false}); save(); }
-function toggleProjSeq(id){ const p=state.projects.find(x=>x.id===id); if(p)p.sequential=!p.sequential; save(); }
-function completeProject(id){ const p=state.projects.find(x=>x.id===id); if(p&&confirm(`Завершити проєкт "${p.name}"?`)){p.done=true;save();} }
-function deleteProject(id){ if(!confirm('Видалити проєкт і його незавершені кроки?'))return; state.projects=state.projects.filter(x=>x.id!==id); state.tasks=state.tasks.filter(t=>t.projectId!==id||t.bucket==='done'); save(); }
-function addProjectStep(pid){ const inp=document.getElementById('step_'+pid),txt=inp.value.trim(); if(!txt)return; const ex=state.tasks.filter(t=>t.projectId===pid&&t.bucket==='next'); state.tasks.push({id:uid(),text:txt,bucket:'next',priority:2,context:state.contexts[0]||'',energy:'high',projectId:pid,order:ex.length?Math.max(...ex.map(x=>x.order||0))+1:1,startDate:'',deadline:'',remindDate:'',category:'',createdAt:localDateStr(),completedAt:''}); save(); }
-function moveStep(pid,tid,dir){
-  const steps=state.tasks.filter(t=>t.projectId===pid&&t.bucket==='next').sort((a,b)=>(a.order||0)-(b.order||0)), i=steps.findIndex(x=>x.id===tid), j=i+dir;
-  if(i<0||j<0||j>=steps.length)return;
-  steps.forEach((s,idx)=>s.order=idx); const tmp=steps[i].order; steps[i].order=steps[j].order; steps[j].order=tmp; save();
+function addProj(){ const n=$('pName').value.trim(); if(!n)return; state.projects.unshift({id:uid(),name:n,area:$('pArea').value,sequential:$('pSeq').checked,done:false}); save(); }
+function togPSeq(id){ const p=state.projects.find(x=>x.id===id); if(p)p.sequential=!p.sequential; save(); }
+function doneProj(id){ const p=state.projects.find(x=>x.id===id); if(p&&confirm(`Завершити "${p.name}"?`)){p.done=true;save();} }
+function delProj(id){ if(!confirm('Видалити проєкт?'))return; state.projects=state.projects.filter(x=>x.id!==id); state.tasks=state.tasks.filter(t=>t.projectId!==id||t.bucket==='done'); save(); }
+function addStep(pid){
+  const i=$('stp_'+pid), txt=i.value.trim(); if(!txt)return;
+  const ex=state.tasks.filter(t=>t.projectId===pid&&t.bucket==='next');
+  state.tasks.push(mkTask({text:txt,bucket:'next',priority:Number($('sp_'+pid).value),context:$('sc_'+pid).value,energy:$('se_'+pid).value,projectId:pid,order:ex.length?Math.max(...ex.map(x=>x.order||0))+1:1,deadline:$('sd_'+pid).value}));
+  save();
+}
+function mvStep(pid,tid,dir){
+  const st=state.tasks.filter(t=>t.projectId===pid&&t.bucket==='next').sort((a,b)=>(a.order||0)-(b.order||0)), i=st.findIndex(x=>x.id===tid), j=i+dir;
+  if(i<0||j<0||j>=st.length)return;
+  st.forEach((s,x)=>s.order=x); const tmp=st[i].order; st[i].order=st[j].order; st[j].order=tmp; save();
 }
 
-function addTickler(){ const txt=document.getElementById('tickTxt').value.trim(),dt=document.getElementById('tickDate').value; if(!txt||!dt)return; state.tasks.unshift({id:uid(),text:txt,bucket:'tickler',priority:2,context:state.contexts[0]||'',energy:'high',projectId:null,order:0,startDate:dt,deadline:'',remindDate:'',category:'',createdAt:localDateStr(),completedAt:''}); save(); }
-function wakeTickler(id){ const t=state.tasks.find(x=>x.id===id); if(t){t.bucket='next';t.startDate='';} save(); }
-function addWaiting(){ const txt=document.getElementById('waitTxt').value.trim(),rem=document.getElementById('waitRem').value; if(!txt)return; state.tasks.unshift({id:uid(),text:txt,bucket:'waiting',priority:2,context:'',energy:'low',projectId:null,order:0,startDate:'',deadline:'',remindDate:rem,category:'',createdAt:localDateStr(),completedAt:''}); save(); }
-function addSomeday(){ const txt=document.getElementById('someTxt').value.trim(),cat=document.getElementById('someCat').value; if(!txt)return; state.tasks.unshift({id:uid(),text:txt,bucket:'someday',priority:1,context:'',energy:'low',projectId:null,order:0,startDate:'',deadline:'',remindDate:'',category:cat,createdAt:localDateStr(),completedAt:''}); save(); }
-function moveToNext(id){ const t=state.tasks.find(x=>x.id===id); if(t){t.bucket='next';t.priority=2;} save(); }
+function addTick(){ const t=$('tkTxt').value.trim(),d=$('tkDt').value; if(!t||!d)return; state.tasks.unshift(mkTask({text:t,bucket:'tickler',startDate:d})); save(); }
+function wakeTick(id){ const t=state.tasks.find(x=>x.id===id); if(t){t.bucket='next';t.startDate='';} save(); }
+function addWait(){ const t=$('wtTxt').value.trim(),r=$('wtRem').value; if(!t)return; state.tasks.unshift(mkTask({text:t,bucket:'waiting',context:'',energy:'low',remindDate:r})); save(); }
+function addSome(){ const t=$('smTxt').value.trim(),c=$('smCat').value; if(!t)return; state.tasks.unshift(mkTask({text:t,bucket:'someday',priority:1,context:'',energy:'low',category:c})); save(); }
+function toNext(id){ const t=state.tasks.find(x=>x.id===id); if(t){t.bucket='next';t.priority=2;} save(); }
 
-function addTracker(){ const name=document.getElementById('trName').value.trim(),kind=document.getElementById('trKind').value,cnt=Math.max(1,Math.min(50,Number(document.getElementById('trCount').value)||13)); if(!name)return; state.trackers.unshift({id:uid(),name,kind,count:cnt,cells:kind==='grid'?Array(cnt).fill(0):[],items:[]}); save(); }
-function deleteTracker(id){ if(!confirm('Видалити трекер?'))return; state.trackers=state.trackers.filter(x=>x.id!==id); save(); }
-function cycleTrackerCell(id,idx){ const tr=state.trackers.find(x=>x.id===id); if(tr)tr.cells[idx]=(tr.cells[idx]+1)%3; save(); }
-function addTrackerItem(id){ const inp=document.getElementById('tri_'+id),txt=inp.value.trim(),tr=state.trackers.find(x=>x.id===id); if(tr&&txt)tr.items.push({text:txt,done:false}); save(); }
-function toggleTrackerItem(id,idx){ const tr=state.trackers.find(x=>x.id===id); if(tr)tr.items[idx].done=!tr.items[idx].done; save(); }
-function delTrackerItem(id,idx){ const tr=state.trackers.find(x=>x.id===id); if(tr)tr.items.splice(idx,1); save(); }
-function resetTrackerList(id){ const tr=state.trackers.find(x=>x.id===id); if(tr)tr.items.forEach(it=>it.done=false); save(); }
-function clearArchive(){ if(confirm('Очистити архів?')){state.tasks=state.tasks.filter(t=>t.bucket!=='done');save();} }
+function addTr(){ const n=$('trN').value.trim(),k=$('trK').value,c=Math.max(1,Math.min(50,Number($('trC').value)||13)); if(!n)return; state.trackers.unshift({id:uid(),name:n,kind:k,count:c,cells:k==='grid'?Array(c).fill(0):[],items:[]}); save(); }
+function delTr(id){ if(!confirm('Видалити трекер?'))return; state.trackers=state.trackers.filter(x=>x.id!==id); save(); }
+function cycTr(id,i){ const tr=state.trackers.find(x=>x.id===id); if(tr)tr.cells[i]=(tr.cells[i]+1)%3; save(); }
+function addTrI(id){ const inp=$('tri_'+id),t=inp.value.trim(),tr=state.trackers.find(x=>x.id===id); if(tr&&t)tr.items.push({text:t,done:false}); save(); }
+function togTrI(id,i){ const tr=state.trackers.find(x=>x.id===id); if(tr)tr.items[i].done=!tr.items[i].done; save(); }
+function delTrI(id,i){ const tr=state.trackers.find(x=>x.id===id); if(tr)tr.items.splice(i,1); save(); }
+function rstTr(id){ const tr=state.trackers.find(x=>x.id===id); if(tr)tr.items.forEach(x=>x.done=false); save(); }
+function clrArch(){ if(confirm('Очистити архів?')){state.tasks=state.tasks.filter(t=>t.bucket!=='done');save();} }
 
-function addCtx(){ let v=document.getElementById('newCtx').value.trim(); if(!v)return; if(!v.startsWith('@'))v='@'+v; if(!state.contexts.includes(v))state.contexts.push(v); save(); }
+function addCtx(){ let v=$('nCtxI').value.trim(); if(!v)return; if(!v.startsWith('@'))v='@'+v; if(!state.contexts.includes(v))state.contexts.push(v); save(); }
 function delCtx(i){ state.contexts.splice(i,1); if(state.fCtx!=='Всі'&&!state.contexts.includes(state.fCtx))state.fCtx='Всі'; save(); }
-function addArea(){ const v=document.getElementById('newArea').value.trim(); if(v&&!state.areas.includes(v))state.areas.push(v); save(); }
+function addArea(){ const v=$('nAreaI').value.trim(); if(v&&!state.areas.includes(v))state.areas.push(v); save(); }
 function delArea(i){ state.areas.splice(i,1); save(); }
-function addHabit(){ const txt=document.getElementById('newHabTxt').value.trim(),tp=document.getElementById('newHabType').value,tgt=Number(document.getElementById('newHabTgt').value)||3; if(!txt)return; state.habits.push({id:uid(),title:txt,type:tp,target:tp==='weekly'?tgt:1,history:{}}); save(); }
-function delHabit(id){ state.habits=state.habits.filter(h=>h.id!==id); save(); }
+function addHab(){ const t=$('hTxt').value.trim(),tp=$('hTp').value,tg=Number($('hTg').value)||3; if(!t)return; state.habits.push({id:uid(),title:t,type:tp,target:tp==='weekly'?tg:1,history:{}}); save(); }
+function delHab(id){ state.habits=state.habits.filter(h=>h.id!==id); save(); }
 
-async function exportFile(){
-  const json=JSON.stringify(state,null,2), fname=`gtd-backup-${localDateStr()}.json`, box=document.getElementById('jsonBox');
-  if(box) box.value=json;
-  try{
-    const file=new File([json],fname,{type:'application/json'});
-    if(navigator.canShare&&navigator.canShare({files:[file]})){ await navigator.share({files:[file],title:'GTD Backup'}); return; }
-  }catch(e){ if(e&&e.name==='AbortError') return; }
-  const a=document.createElement('a'); a.href=URL.createObjectURL(new Blob([json],{type:'application/json'})); a.download=fname; a.click();
-  if(navigator.clipboard) navigator.clipboard.writeText(json).catch(()=>{});
+async function expFile(){
+  const j=JSON.stringify(state,null,2), fn=`gtd-backup-${lDate()}.json`, b=$('jBox'); if(b)b.value=j;
+  try{ const f=new File([j],fn,{type:'application/json'}); if(navigator.canShare&&navigator.canShare({files:[f]})){ await navigator.share({files:[f],title:'GTD Backup'}); return; } }catch(e){ if(e&&e.name==='AbortError')return; }
+  const a=document.createElement('a'); a.href=URL.createObjectURL(new Blob([j],{type:'application/json'})); a.download=fn; a.click();
+  if(navigator.clipboard) navigator.clipboard.writeText(j).catch(()=>{});
 }
-function importFile(ev){ const f=ev.target.files[0]; if(!f)return; const r=new FileReader(); r.onload=()=>applyBackupJson(r.result); r.readAsText(f); }
-function importText(){ applyBackupJson(document.getElementById('jsonBox').value); }
-function applyBackupJson(raw){ try{ state=Object.assign(defaultState(),JSON.parse(String(raw).trim())); save(); alert('Дані успішно відновлено!'); }catch(e){ alert('Невірний формат JSON'); } }
-function factoryReset(){ if(!confirm('Точно скинути всі задачі й налаштування?'))return; state=defaultState(); save(); }
+function impFile(ev){ const f=ev.target.files[0]; if(!f)return; const r=new FileReader(); r.onload=()=>appJson(r.result); r.readAsText(f); }
+function impText(){ appJson($('jBox').value); }
+function appJson(raw){ try{ state=Object.assign(defaultState(),JSON.parse(String(raw).trim())); save(); alert('Відновлено!'); }catch(e){ alert('Невірний JSON'); }}
+function fReset(){ if(!confirm('Скинути все?'))return; state=defaultState(); save(); }
 
 let swOk=false;
-function updateNet(){ const el=document.getElementById('netStatus'); if(el)el.textContent=!navigator.onLine?'✈️ Офлайн':(swOk?'🟢 Офлайн готовий':'Локально'); }
-if('serviceWorker' in navigator){ navigator.serviceWorker.register('./sw.js').then(()=>navigator.serviceWorker.ready).then(()=>{swOk=true;updateNet();}).catch(()=>updateNet()); }
-window.addEventListener('online',updateNet); window.addEventListener('offline',updateNet);
-
-(async function init(){
-  const saved=await idbGet('gtd_os_state_v2');
-  if(saved) state=Object.assign(defaultState(),saved);
-  render(); updateNet();
-})();
+function updNet(){ const e=$('net'); if(e)e.textContent=!navigator.onLine?'✈️ Офлайн':(swOk?'🟢 Офлайн готовий':'Локально'); }
+if('serviceWorker' in navigator){ navigator.serviceWorker.register('./sw.js').then(()=>navigator.serviceWorker.ready).then(()=>{swOk=true;updNet();}).catch(()=>updNet()); }
+window.addEventListener('online',updNet); window.addEventListener('offline',updNet);
+(async function(){ const s=await idbGet(KEY); if(s)state=Object.assign(defaultState(),s); render(); updNet(); })();
 </script>
 </body>
 </html>
