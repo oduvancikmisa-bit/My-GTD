@@ -21,7 +21,7 @@ button:active{transform:scale(.96);}
 .bp{background:var(--sec,var(--ac));color:var(--onsec,#fff);font-weight:600;box-shadow:0 4px 14px color-mix(in srgb,var(--sec,var(--ac)) 32%,transparent);}.bg{background:var(--gns);color:var(--gn);border:1px solid rgba(52,211,153,.35);}.br{background:var(--rds);color:var(--rd);border:1px solid rgba(255,94,102,.35);}.bo{background:transparent;border:1px solid var(--bd);color:var(--mu);}.bs{padding:6px 11px;font-size:13px;border-radius:10px;}
 .top{position:sticky;top:0;z-index:30;background:var(--glt);backdrop-filter:blur(22px) saturate(180%);-webkit-backdrop-filter:blur(22px) saturate(180%);border-bottom:1px solid var(--bd);padding:calc(8px + env(safe-area-inset-top)) 16px 9px;display:flex;justify-content:space-between;align-items:center;}
 .npill{display:inline-flex;align-items:center;gap:6px;font-size:12px;color:var(--mu);font-weight:500;}.dok{width:7px;height:7px;border-radius:50%;background:var(--gn);box-shadow:0 0 8px var(--gn);}.doff{width:7px;height:7px;border-radius:50%;background:var(--yl);}
-.lt{font-size:29px;font-weight:800;letter-spacing:-.6px;margin:4px 2px 12px;display:flex;align-items:center;justify-content:space-between;gap:8px;}
+.lt{font-size:29px;font-weight:800;letter-spacing:-.6px;margin:4px 2px 12px;display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;}
 .lt>span:first-child{display:flex;align-items:center;gap:10px;}.lt>span:first-child::before{content:"";width:5px;height:26px;border-radius:3px;background:var(--sec,var(--ac));}
 .main{max-width:640px;margin:0 auto;padding:8px 14px calc(114px + env(safe-area-inset-bottom));}
 .card{background:var(--sf);border:1px solid var(--bd);border-radius:var(--r);padding:14px 15px;margin-bottom:12px;box-shadow:0 2px 10px rgba(0,0,0,.04);}
@@ -33,23 +33,31 @@ button:active{transform:scale(.96);}
 .fab{pointer-events:auto;width:56px;height:56px;border-radius:50%;flex-shrink:0;padding:0;background:linear-gradient(145deg,#6ea0ff,#3f73ff);color:#fff;border:1px solid rgba(255,255,255,.35);box-shadow:0 8px 24px rgba(63,115,255,.45);}
 .hrow{display:flex;gap:8px;overflow-x:auto;padding-bottom:2px;-webkit-overflow-scrolling:touch;scrollbar-width:none;}.hrow::-webkit-scrollbar{display:none;}
 .hchip{flex-shrink:0;display:flex;flex-direction:column;align-items:stretch;gap:5px;padding:10px 12px;border-radius:14px;background:var(--sf2);border:1px solid var(--bd);min-width:120px;text-align:left;}.hchip.on{background:var(--gns);border-color:rgba(52,211,153,.45);}.hdots{display:flex;gap:4px;align-items:center;}.hd{width:5px;height:5px;border-radius:50%;background:var(--bdh);display:inline-block;}.hd.on{background:var(--gn);}
-.ti{display:flex;align-items:flex-start;gap:12px;padding:11px 4px;border-bottom:1px solid var(--bd);cursor:pointer;transition:opacity .2s,transform .2s;}.ti:last-child{border-bottom:none;padding-bottom:4px;}.ti.fade{opacity:0;transform:translateX(12px);}
+.sww{position:relative;overflow:hidden;border-bottom:1px solid var(--bd);}.sww:last-child{border-bottom:none;}
+.swb{position:absolute;inset:0;display:flex;align-items:center;justify-content:space-between;padding:0 16px;pointer-events:none;opacity:0;font-size:12px;font-weight:700;border-radius:12px;}
+.swc{position:relative;background:var(--sfs);z-index:1;}
+.ti{display:flex;align-items:flex-start;gap:12px;padding:11px 4px;cursor:pointer;transition:opacity .2s,transform .2s;}.sww .ti{padding:11px 4px;}.card>.ti{border-bottom:1px solid var(--bd);}.card>.ti:last-child{border-bottom:none;padding-bottom:4px;}.ti.fade{opacity:0;transform:translateX(12px);}
 .tc{width:23px;height:23px;border-radius:50%;flex-shrink:0;padding:0;margin-top:1px;background:transparent;border:2px solid var(--mu);display:flex;align-items:center;justify-content:center;}
 .tc.h-fire{border-color:var(--rd);background:var(--rds);}.tc.h-today{border-color:var(--yl);background:var(--yls);}.tc.h-week{border-color:var(--ac);background:var(--acs);}.tc.h-later{border-color:rgba(140,150,171,.5);}.tc.ok{border-color:var(--gn);background:var(--gn);color:#09140f;}
 .tbdy{flex:1;min-width:0;}.ttx{font-size:15.5px;font-weight:500;word-break:break-word;}.tnote{font-size:12.5px;color:var(--mu);margin-top:3px;white-space:pre-wrap;word-break:break-word;}.tmeta{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:4px;font-size:12px;color:var(--mu);}
+.ntlnk{color:var(--ac);text-decoration:underline;word-break:break-all;}
 .mp{display:inline-flex;align-items:center;gap:4px;padding:1px 7px;border-radius:6px;background:var(--sf2);font-size:11px;font-weight:500;}.mp.urg{background:var(--rds);color:var(--rd);}.mp.wk{background:var(--yls);color:var(--yl);}.mp.qk{background:var(--gns);color:var(--gn);}
 .pills{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:8px;}.pill{padding:5px 11px;border-radius:999px;font-size:13px;background:var(--sf2);color:var(--mu);border:1px solid var(--bd);}.pill.on{background:var(--sec,var(--ac));color:var(--onsec,#fff);border-color:var(--sec,var(--ac));}
 .dot{width:8px;height:8px;border-radius:50%;display:inline-block;flex-shrink:0;}.d-fire{background:var(--rd);}.d-today{background:var(--yl);}.d-week{background:var(--ac);}.d-later{background:var(--mu);}
 .pill.on .dot{box-shadow:0 0 0 1.5px rgba(255,255,255,.75);}
-.wy{background:var(--yls);border:1px solid rgba(251,191,36,.35);color:var(--yl);padding:9px 12px;border-radius:12px;font-size:13px;margin-bottom:10px;}.wr{background:var(--rds);border:1px solid rgba(255,94,102,.35);color:var(--rd);padding:9px 12px;border-radius:12px;font-size:13px;margin-bottom:10px;}
 .mg{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-bottom:12px;}.mt{display:flex;flex-direction:row;align-items:center;justify-content:flex-start;gap:10px;padding:11px 12px;border-radius:16px;background:var(--sf);border:1px solid var(--bd);font-size:14px;font-weight:600;text-align:left;}
 .mic{width:32px;height:32px;border-radius:10px;background:color-mix(in srgb,var(--c,var(--ac)) 18%,transparent);color:var(--c,var(--ac));display:flex;align-items:center;justify-content:center;flex-shrink:0;}.mic.big{width:40px;height:40px;border-radius:13px;}
 .mr{width:100%;display:flex;align-items:center;justify-content:flex-start;gap:13px;padding:14px;margin-bottom:9px;border-radius:18px;text-align:left;border:1px solid var(--bd);background:linear-gradient(90deg,color-mix(in srgb,var(--c) 15%,var(--sfs)),var(--sfs) 65%);}.mrt{font-size:16.5px;font-weight:700;}
 .bdg{background:var(--sec,var(--ac));color:var(--onsec,#fff);font-size:12px;font-weight:700;padding:1px 9px;border-radius:999px;}
-.seg{display:inline-flex;background:var(--sf2);border-radius:11px;padding:2px;}.seg button{background:transparent;padding:4px 12px;font-size:13px;border-radius:9px;color:var(--mu);}.seg button.on{background:var(--sec,var(--ac));color:var(--onsec,#fff);font-weight:600;}
 .sh{display:flex;align-items:center;gap:7px;font-size:13px;font-weight:700;color:var(--mu);margin:16px 4px 7px;}
-.ib{display:flex;align-items:center;gap:10px;padding:13px 14px;margin-bottom:8px;border-radius:16px;background:var(--sf);border:1px solid var(--bd);border-left:4px solid var(--sec);cursor:pointer;}
+.ibw{margin-bottom:8px;border-radius:16px;overflow:hidden;border:1px solid var(--bd);}.ib{display:flex;align-items:center;gap:10px;padding:13px 14px;background:var(--sfs);border-left:4px solid var(--sec);cursor:pointer;}
 .db{width:46px;height:50px;border-radius:12px;background:var(--sf2);border:1px solid var(--bd);display:flex;flex-direction:column;align-items:center;justify-content:center;flex-shrink:0;}.db b{font-size:19px;line-height:1.05;color:var(--sec);}.db span{font-size:10px;font-weight:700;color:var(--mu);}
+.pbar{height:4px;border-radius:99px;background:var(--sf2);overflow:hidden;margin-top:6px;}.pfill{height:100%;border-radius:99px;background:var(--sec,var(--ac));transition:width .25s;}
+.subps{margin:8px 0 6px;padding-left:10px;border-left:2px solid color-mix(in srgb,var(--sec) 45%,transparent);}
+.subps .card{margin-bottom:8px;padding:11px 12px;background:var(--sf2);}
+.pnote{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:7px 10px;background:var(--sf2);border-radius:10px;margin-bottom:5px;font-size:13.5px;}
+.abar{height:10px;border-radius:99px;overflow:hidden;display:flex;background:var(--sf2);margin:8px 0;}
+.plrow{display:flex;align-items:center;gap:10px;padding:9px 8px;border-radius:12px;cursor:pointer;border:1px solid transparent;margin-bottom:4px;}.plrow.on{background:color-mix(in srgb,var(--yl) 13%,transparent);border-color:rgba(251,191,36,.35);}
 .mbg{position:fixed;inset:0;background:rgba(0,0,0,.55);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);display:none;align-items:flex-end;justify-content:center;z-index:100;}.mbg.open{display:flex;}
 .mod{background:var(--sfs);border-top:1px solid var(--bdh);border-radius:24px 24px 0 0;padding:10px 16px calc(22px + env(safe-area-inset-bottom));width:100%;max-width:600px;max-height:90vh;overflow-y:auto;animation:up .2s cubic-bezier(.2,.9,.3,1);box-shadow:0 -10px 40px rgba(0,0,0,.35);}
 .gr{width:38px;height:4.5px;border-radius:99px;background:var(--bdh);margin:0 auto 12px;}
@@ -78,20 +86,20 @@ svg.ics{width:13px;height:13px;stroke:currentColor;fill:none;stroke-width:2;stro
 </div>
 <div id="mSB" class="mb8"><label class="sub">З'явиться з дати</label><input id="mSt" type="date" class="inp mt4"></div>
 <div class="mb8"><label class="sub">Дедлайн</label><input id="mDl" type="date" class="inp mt4"></div>
-<div class="mb10"><label class="sub">Нотатка (опц.)</label><textarea id="mNt" class="inp mt4" rows="2" placeholder="Тел., адреса..."></textarea></div>
+<div class="mb10"><label class="sub">Нотатка (опц.)</label><textarea id="mNt" class="inp mt4" rows="2" placeholder="Посилання, тел., деталі..."></textarea></div>
 </div>
 <div id="mPB" style="display:none;margin-bottom:10px">
 <div class="row mb8"><div class="fx1"><label class="sub">Ділянка</label><select id="mPA" class="inp mt4"></select></div><label class="row sub" style="margin-top:18px"><input id="mPS" type="checkbox" checked class="cb18"> Послідовний</label></div>
+<div class="mb8"><label class="sub">Батьківський проєкт (опц.)</label><select id="mPP" class="inp mt4"></select></div>
 <div style="padding-top:8px;border-top:1px solid var(--bd)">
-<label class="sub">Крок 1 (перша дія)</label><input id="mS1" class="inp" style="margin:4px 0 8px" placeholder="Що зробити першим?">
-<label class="sub">Горизонт Кроку 1</label><div id="m1HP" class="pills mt4"></div>
-<label class="sub">Режим Кроку 1</label><div id="m1MP" class="pills mt4"></div>
-<label class="sub">Контексти Кроку 1</label><div id="mS1C" class="pills mt4"></div>
+<label class="sub">Думки / кроки у Вхідні (опц.)</label>
+<div class="row mt4 mb6"><input id="mS1" class="inp inps fx1" placeholder="Додати нотатку у Вхідні..." onkeydown="if(event.key==='Enter'){event.preventDefault();addPN();}"><button class="bp bs" type="button" onclick="addPN()">+</button></div>
+<div id="mPNL"></div>
 </div>
 </div>
 <div id="mWB" style="display:none;margin-bottom:10px"><label class="sub">Дата перевірки (опц.)</label><input id="mRm" type="date" class="inp mt4"></div>
 <div id="mSmB" style="display:none;margin-bottom:10px"><label class="sub">Категорія</label><select id="mCt" class="inp mt4"></select></div>
-<div class="sb"><button id="mDelB" class="bs br" onclick="mDel()"></button><button class="bp" id="mSvB" onclick="mSv()">Зберегти</button></div>
+<div class="sb"><button id="mDelB" class="bs br" onclick="mDel()"></button><div class="row"><button id="mFocB" class="bs bo" onclick="mToFoc()" title="Лише одна справа"></button><button class="bp" id="mSvB" onclick="mSv()">Зберегти</button></div></div>
 </div></div>
 
 <div class="mbg" id="qMod" onclick="if(event.target===this)cls('qMod')"><div class="mod"><div class="gr"></div>
@@ -133,6 +141,7 @@ und:'<polyline points="9 14 4 9 9 4"/><path d="M20 20v-7a4 4 0 0 0-4-4H4"/>'
 };
 const svg=(k,sm=0)=>`<svg class="${sm?'ics':'ic'}" viewBox="0 0 24 24">${IC[k]}</svg>`;
 const SEC={def:['#5b8cff','#2f6bff','#fff'],today:['#fbbf24','#d97706','#2b1c00'],inbox:['#38bdf8','#0284c7','#032033'],next:['#7b8cff','#3b4be0','#fff'],projects:['#a78bfa','#7c3aed','#1d0f40'],tickler:['#ff7a6b','#e5483a','#3a0b06'],waiting:['#2dd4bf','#0d9488','#04302b'],someday:['#a9acd8','#7a7fb0','#1a1c38']};
+const A_COL=['#5b8cff','#34d399','#fbbf24','#a78bfa','#fb7185','#2dd4bf','#f97316','#94a3b8'];
 const sc=k=>(SEC[k]||SEC.def)[state.theme==='light'?1:0];
 const VM=['menu','inbox','next','projects','areas','search','tickler','waiting','someday','archive','review','settings'];
 const MN=['СІЧ','ЛЮТ','БЕР','КВІ','ТРА','ЧЕР','ЛИП','СЕР','ВЕР','ЖОВ','ЛИС','ГРУ'];
@@ -155,13 +164,26 @@ const fD=s=>s?`${s.slice(8,10)}.${s.slice(5,7)}`:'';
 const dDf=s=>{if(!s)return 9999;const t=pD(s),n=new Date();n.setHours(0,0,0,0);return Math.round((t-n)/864e5);};
 const uid=()=>Math.random().toString(36).slice(2,10);
 const esc=s=>String(s||'').replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+function lnkTxt(s){
+if(!s)return '';
+const rx=/(https?:\/\/[^\s<>"']+|(?:\+\d[\d\s()-]{7,}\d|\b0\d{2}[\s-]?\d{3}[\s-]?\d{2}[\s-]?\d{2}\b))/g;
+let out='',last=0,m;
+while((m=rx.exec(s))!==null){
+out+=esc(s.slice(last,m.index));
+let tok=m[0],tr='';
+if(tok.startsWith('http')){const pm=tok.match(/[.,;:!?)]+$/);if(pm){tr=pm[0];tok=tok.slice(0,-tr.length);}out+=`<a class="ntlnk" href="${esc(tok)}" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">${esc(tok)}</a>${esc(tr)}`;}
+else{const ph=tok.replace(/[^\d+]/g,'');out+=`<a class="ntlnk" href="tel:${ph}" onclick="event.stopPropagation()">${esc(tok)}</a>`;}
+last=rx.lastIndex;
+}
+return out+esc(s.slice(last));
+}
 const mkT=o=>Object.assign({id:uid(),text:'',bucket:'inbox',horizon:'week',contexts:[state.contexts[0]||'@Дім'],mode:'focus',area:'',note:'',projectId:null,order:0,startDate:'',deadline:'',remindDate:'',category:'',createdAt:lD(),lastCheckedAt:lD(),completedAt:''},o);
 function defSt(){
 const td=lD(),p1=uid();
-return{v:4,tab:'today',mt:'menu',theme:'dark',fC:'Всі',fM:'Всі',fH:'Всі',pA:'Усі',pG:false,sQ:'',lRev:'',rSt:td,sDone:false,tTop:true,smF:'Усі',lastBackup:'',somedayCats:[...DEFCATS],
+return{v:5,tab:'today',mt:'menu',theme:'dark',fC:'Всі',fM:'Всі',fH:'Всі',pA:'Усі',pG:false,sQ:'',lRev:'',rSt:td,sDone:false,smF:'Усі',lastBackup:'',somedayCats:[...DEFCATS],
 areas:['Навчання','Побут','Розвиток','Особисте'],contexts:['@Дім','@Магазин','@Універ','@Телефон','@Ноут'],
 habits:[{id:uid(),title:'Вода / Режим',type:'daily',target:1,area:'Особисте',createdAt:td,skipResetAt:td,history:{}},{id:uid(),title:'Спорт / Прогулянка',type:'weekly',target:3,area:'Особисте',createdAt:td,skipResetAt:td,history:{}}],
-projects:[{id:p1,name:'Порядок у справах',area:'Особисте',sequential:true,done:false,note:'',doneAt:''}],
+projects:[{id:p1,name:'Порядок у справах',area:'Особисте',sequential:true,done:false,note:'',doneAt:'',parentId:null}],
 tasks:[{text:'Розібрати Вхідні (довгі нотатки в Apple Notes)',bucket:'inbox',contexts:['@Телефон'],mode:'quick',area:'Особисте'},{text:'Додати події з точним часом у Google Календар',bucket:'next',horizon:'today',contexts:['@Телефон'],mode:'quick',area:'Особисте',projectId:p1,order:1},{text:'Створити свої ділянки, контексти та звички в Меню',bucket:'next',contexts:['@Телефон','@Дім'],mode:'low',area:'Особисте',projectId:p1,order:2},{text:'Купити продукти на тиждень',bucket:'next',contexts:['@Магазин'],mode:'low',area:'Побут'}].map(x=>Object.assign({id:uid(),horizon:'week',note:'',projectId:null,order:0,startDate:'',deadline:'',remindDate:'',category:'',createdAt:td,lastCheckedAt:td,completedAt:''},x)),revC:Array(7).fill(false)};
 }
 function mig(raw){
@@ -175,7 +197,7 @@ if(!Array.isArray(s.contexts)||!s.contexts.length)s.contexts=['@Дім'];
 if(!Array.isArray(s.areas)||!s.areas.length)s.areas=['Особисте'];
 if(!Array.isArray(s.somedayCats)||!s.somedayCats.length)s.somedayCats=[...DEFCATS];
 if(!Array.isArray(s.revC)||s.revC.length!==7)s.revC=Array(7).fill(false);
-if(typeof s.tTop!=='boolean')s.tTop=true; if(!s.smF)s.smF='Усі'; if(!s.lastBackup)s.lastBackup='';
+if(!s.smF)s.smF='Усі'; if(!s.lastBackup)s.lastBackup=''; delete s.tTop;
 const td=lD(),cats=s.somedayCats; if(!s.rSt)s.rSt=td;
 s.tasks=(s.tasks||[]).map(t=>{
 const n=Object.assign({id:uid(),text:'',bucket:'inbox',horizon:'week',contexts:[s.contexts[0]],mode:'focus',area:'',note:'',projectId:null,order:0,startDate:'',deadline:'',remindDate:'',category:'',createdAt:td,lastCheckedAt:td,completedAt:''},t);
@@ -189,11 +211,18 @@ if(n.bucket==='someday'){if(!n.category)n.category=cats[0];else if(!cats.include
 if(!n.lastCheckedAt)n.lastCheckedAt=n.createdAt||td; return n;
 });
 s.habits=(s.habits||[]).map(h=>Object.assign({id:uid(),title:'',type:'daily',target:1,area:'',createdAt:td,skipResetAt:td,history:{}},h));
-s.projects=(s.projects||[]).map(p=>Object.assign({id:uid(),name:'',area:s.areas[0],sequential:true,done:false,note:'',doneAt:''},p));
-delete s.trackers; s.v=4; return s;
+s.projects=(s.projects||[]).map(p=>Object.assign({id:uid(),name:'',area:s.areas[0],sequential:true,done:false,note:'',doneAt:'',parentId:null},p));
+const pids=new Set(s.projects.map(p=>p.id));
+s.projects.forEach(p=>{if(p.parentId&&(!pids.has(p.parentId)||p.parentId===p.id))p.parentId=null;});
+s.v=5; delete s.trackers; return s;
 }
-let state=defSt(), opP=new Set(), smO=new Set(), selA='', shF=false, arT='t', eFn=null;
+let state=defSt(), opP=new Set(), smO=new Set(), selA='', shF=false, arT='t', eFn=null, swWas=false;
 const save=()=>{idbS(KEY,state);render();};
+const actSub=pid=>state.projects.filter(x=>x.parentId===pid&&!x.done);
+function allSubIds(pid,vis=new Set()){
+const res=[];if(vis.has(pid))return res;vis.add(pid);
+state.projects.filter(x=>x.parentId===pid).forEach(c=>{res.push(c.id,...allSubIds(c.id,vis));});return res;
+}
 function avN(){
 const td=lD(),pm={},fst={}; state.projects.forEach(p=>pm[p.id]=p);
 state.projects.filter(p=>p.sequential&&!p.done).forEach(p=>{const st=state.tasks.filter(t=>t.projectId===p.id&&t.bucket==='next').sort((a,b)=>(a.order||0)-(b.order||0));if(st.length)fst[p.id]=st[0].id;});
@@ -239,8 +268,10 @@ if(t.deadline)p.push(`<span class="mp ${dd<=1?'urg':''}">${svg('cal',1)}${dd<0?`
 if(age>=10)p.push(`${age}д`);
 return p.join(' · ');
 }
-function tItem(t,hp=false){
-return `<div class="ti" onclick="openM('edit','${t.id}')"><button class="tc h-${t.horizon||'week'}" onclick="event.stopPropagation();dAn(this,'${t.id}')" aria-label="Виконати"></button><div class="tbdy"><div class="ttx">${esc(t.text)}</div>${t.note?`<div class="tnote">${esc(t.note)}</div>`:''}<div class="tmeta">${tMeta(t,hp)}</div></div></div>`;
+function tItem(t,hp=false,lAct=''){
+const swl=lAct||(state.tab==='today'||t.horizon==='today'||t.horizon==='fire'?'week':'');
+const lH=swl==='week'?`<span>${svg('und',1)} У Тиждень</span>`:'';
+return `<div class="sww" data-tid="${t.id}" data-r="done" data-l="${swl}"><div class="swb"><span style="color:var(--gn)" class="ifx">${svg('chk',1)} Зроблено</span><span style="color:var(--yl)" class="ifx">${lH}</span></div><div class="swc"><div class="ti" onclick="if(!swWas)openM('edit','${t.id}')"><button class="tc h-${t.horizon||'week'}" onclick="event.stopPropagation();dAn(this,'${t.id}')" aria-label="Виконати"></button><div class="tbdy"><div class="ttx">${esc(t.text)}</div>${t.note?`<div class="tnote">${lnkTxt(t.note)}</div>`:''}<div class="tmeta">${tMeta(t,hp)}</div></div></div></div></div>`;
 }
 function dAn(b,id){b.classList.add('ok');b.innerHTML=svg('chk');const r=b.closest('.ti');if(r)r.classList.add('fade');setTimeout(()=>dnT(id),190);}
 function fltDr(sH=false){
@@ -260,9 +291,15 @@ const dw=state.tasks.filter(t=>t.bucket==='waiting'&&t.remindDate&&t.remindDate<
 const sH=state.habits.find(h=>hSk(h)>=7), av=avN(), sT=av.find(t=>t.bucket==='next'&&dDf(t.lastCheckedAt||t.createdAt)<=-14);
 const hAF=state.fC!=='Всі'||state.fM!=='Всі';
 const dayP=av.filter(t=>t.horizon==='fire'||t.horizon==='today'||t.bucket==='tickler'||(t.deadline&&dDf(t.deadline)<=1));
-const pool=fltT(hAF?av:dayP), sh=state.tTop?pool.slice(0,3):pool, rest=pool.length-sh.length;
-const tC=dayP.filter(t=>t.horizon==='today'||t.horizon==='fire').length, hTH=dayP.some(t=>t.horizon==='today');
+const pool=fltT(hAF?av:dayP), hTH=dayP.some(t=>t.horizon==='today');
 const dTd=state.tasks.filter(t=>t.bucket==='done'&&t.completedAt===td);
+let restHtml='';
+if(pool.length===0&&!hAF&&dTd.length>0){
+const rCat=state.somedayCats.find(c=>c.toLowerCase().includes('відпоч'));
+const rIts=rCat?state.tasks.filter(t=>t.bucket==='someday'&&t.category===rCat):[];
+const rPick=rIts.length?rIts[Math.floor(Math.random()*rIts.length)]:null;
+restHtml=`<div style="padding:10px 0"><div class="ifx" style="color:var(--gn);font-weight:600;font-size:15px">${svg('chk',1)} План на сьогодні виконано — можна відпочивати</div>${rPick?`<div class="sub mt8">Ідея для відпочинку: <b>${esc(rPick.text)}</b></div>`:''}<div class="row mt8"><button class="bs bo" onclick="setM('next')">Добрати з Тижня</button></div></div>`;
+}
 return `<div class="lt"><span>Сьогодні</span><button class="bs ${shF||hAF?'bp':'bo'}" onclick="shF=!shF;render()">${svg('flt',1)} Фільтр</button></div>
 ${ni?`<button class="bp" style="width:100%;margin-bottom:12px;padding:12px" onclick="setM('inbox')">${svg('inb',1)} Розібрати Вхідні (${ni})</button>`:''}
 ${nR?`<div class="card sb" style="border-color:rgba(91,140,255,.45)"><span class="f14 ifx">${svg('rfr',1)} Пора зробити <b>Тижневий огляд</b> (${state.lRev?`${rD} дн. тому`:'ще не робив'})</span><button class="bs bp" onclick="setM('review')">Відкрити</button></div>`:''}
@@ -270,18 +307,20 @@ ${state.habits.length?`<div class="card"><div class="sb mb8"><strong class="f14"
 ${sH?`<div class="card cw"><div class="f14 mb8">Звичку <b>«${esc(sH.title)}»</b> пропущено ${hSk(sH)} разів. Залишаємо?</div><div class="row"><button class="bs bo" onclick="rstHS('${sH.id}')">Залишити</button><button class="bs br" onclick="delH('${sH.id}')">Видалити</button></div></div>`:''}
 ${sT?`<div class="card cw"><div class="f14 mb8">Задача висить ${-dDf(sT.lastCheckedAt||sT.createdAt)} дн.: <b>«${esc(sT.text)}»</b></div><div class="row"><button class="bs bp" onclick="openM('toProj','${sT.id}')">У Проєкт</button><button class="bs bo" onclick="mvSm('${sT.id}')">Колись</button><button class="bs br" onclick="delT('${sT.id}')">Видалити</button><button class="bs bg" onclick="kpSt('${sT.id}')">Зроблю</button></div></div>`:''}
 ${dw.length?`<div class="card cw"><strong class="f14" style="color:var(--yl)">Очікування до перевірки:</strong>${dw.map(w=>`<div class="sb bt"><span class="f14">${esc(w.text)} <span class="sub">(${fD(w.remindDate)})</span></span><div class="row"><button class="bs bg" onclick="dnT('${w.id}')">${svg('chk',1)}</button><button class="bs bo" onclick="snzW('${w.id}')">+3д</button></div></div>`).join('')}</div>`:''}
-<div class="card"><div class="sb mb8"><strong style="font-size:15px">${hAF?'За фільтром':'У фокусі'}</strong><div class="row"><div class="seg"><button class="${state.tTop?'on':''}" onclick="state.tTop=true;save()">Топ-3</button><button class="${state.tTop?'':'on'}" onclick="state.tTop=false;save()">Усі</button></div>${hTH?`<button class="bs bo" onclick="rollT()">${svg('und',1)} У Тиждень</button>`:''}</div></div>
-${tC>=6?`<div class="wr">Вже ${tC} задач на сьогодні — ризик перевантаження. Може частину на Тиждень?</div>`:tC>=4?`<div class="wy">Вже ${tC} справи у фокусі — оптимально тримати до 3.</div>`:''}
+<div class="card"><div class="sb mb8"><strong style="font-size:15px">${hAF?'За фільтром':`У фокусі (${pool.length})`}</strong><div class="row" style="gap:5px"><button class="bs bo" onclick="randEasy()" title="Підкинути легку справу">${svg('blt',1)} Легка</button>${pool.length?`<button class="bs bo" onclick="openFocus('${pool[0].id}')" title="Лише одна справа">${svg('trg',1)} Фокус</button>`:''}${hTH?`<button class="bs bo" onclick="rollT()">${svg('und',1)} У Тиждень</button>`:''}</div></div>
 ${fltDr(false)}
-${sh.length===0?`<div class="sub" style="padding:10px 0">${hAF?'Нічого не підходить під цей фільтр.':'На сьогодні чисто. Обери задачі в <b>Наступних діях</b> або розбери <b>Вхідні</b>.'}</div>`:sh.map(t=>tItem(t)).join('')}
-${rest>0?`<div class="sub bt">Ще ${rest} у черзі</div>`:''}
+${pool.length===0?(restHtml||`<div class="sub" style="padding:10px 0">${hAF?'Нічого не підходить під цей фільтр.':'На сьогодні чисто. Сплануй день через «Завершити день» або розбери <b>Вхідні</b>.'}</div>`):pool.map(t=>tItem(t,false,'week')).join('')}
 </div>
-${dTd.length?`<div class="card"><div onclick="state.sDone=!state.sDone;save()" class="sb cp"><span class="sub ifx">${svg('chk',1)} Сьогодні зроблено: <b>${dTd.length}</b></span><span class="sub">${state.sDone?'▴':'▾'}</span></div>${state.sDone?`<div class="mt8">${dTd.map(t=>`<div class="sb" style="padding:6px 0;border-top:1px solid var(--bd)"><span class="sub" style="text-decoration:line-through">${esc(t.text)}</span><button class="bs bo" onclick="rstT('${t.id}')">${svg('und',1)}</button></div>`).join('')}</div>`:''}</div>`:''}`;
+${dTd.length?`<div class="card"><div onclick="state.sDone=!state.sDone;save()" class="sb cp"><span class="sub ifx">${svg('chk',1)} Сьогодні зроблено: <b>${dTd.length}</b></span><span class="sub">${state.sDone?'▴':'▾'}</span></div>${state.sDone?`<div class="mt8">${dTd.map(t=>`<div class="sb" style="padding:6px 0;border-top:1px solid var(--bd)"><span class="sub" style="text-decoration:line-through">${esc(t.text)}</span><button class="bs bo" onclick="rstT('${t.id}')">${svg('und',1)}</button></div>`).join('')}</div>`:''}</div>`:''}
+<button class="bo" style="width:100%;padding:12px;border-color:var(--bdh);color:var(--tx)" onclick="openEOD()">${svg('moon',1)} Завершити день</button>`;
 }
 function vI(){
 const its=state.tasks.filter(t=>t.bucket==='inbox');
 return `<div class="lt"><span>Вхідні</span>${its.length?`<button class="bs bp" onclick="openM('flow','${its[0].id}')">Розібрати все (${its.length})</button>`:''}</div>
-${its.length===0?`<div class="card sub">Вхідні порожні. Нову думку додай кнопкою + внизу праворуч.</div>`:its.map(t=>`<div class="ib" onclick="openM('flow','${t.id}')"><div class="tbdy"><div class="ttx">${esc(t.text)}</div><div class="sub mt4">${fD(t.createdAt)}</div></div><button class="bs bo" onclick="event.stopPropagation();delT('${t.id}')">✕</button></div>`).join('')}`;
+${its.length===0?`<div class="card sub">Вхідні порожні. Нову думку додай кнопкою + внизу.</div>`:its.map(t=>{
+const pr=t.projectId?state.projects.find(p=>p.id===t.projectId):null;
+return `<div class="ibw sww" data-tid="${t.id}" data-r="flow" data-l="del"><div class="swb"><span style="color:var(--sec)" class="ifx">${svg('inb',1)} Розібрати</span><span style="color:var(--rd)" class="ifx">${svg('trsh',1)} Видалити</span></div><div class="swc"><div class="ib" onclick="if(!swWas)openM('flow','${t.id}')"><div class="tbdy"><div class="ttx">${esc(t.text)}</div><div class="tmeta">${fD(t.createdAt)}${pr?` · <span class="mp">↳ ${esc(pr.name)}</span>`:''}</div></div><button class="bs bo" onclick="event.stopPropagation();delT('${t.id}')">✕</button></div></div></div>`;
+}).join('')}`;
 }
 let qC=[], nH='week', nM='focus';
 const gQC=()=>{qC=qC.filter(c=>state.contexts.includes(c));if(!qC.length)qC=[state.fC!=='Всі'?state.fC:(state.contexts[0]||'@Дім')];return qC;};
@@ -291,7 +330,7 @@ const tQC=i=>{const c=state.contexts[i],u=gQC();if(u.includes(c)){if(u.length>1)
 function vN(){
 const av=avN(),qc=gQC(),its=fltT(av).filter(t=>state.fH==='Всі'||t.horizon===state.fH),hA=state.fC!=='Всі'||state.fM!=='Всі'||state.fH!=='Всі';
 const gs=HORS.map(([k])=>{const g=its.filter(t=>t.horizon===k);return g.length?`<div class="sh"><span class="dot d-${k}"></span>${HL[k]}</div><div class="card">${g.map(t=>tItem(t)).join('')}</div>`:'';}).join('');
-return `<div class="lt"><span>Наступні дії</span><button class="bs ${shF||hA?'bp':'bo'}" onclick="shF=!shF;render()">${svg('flt',1)} Фільтр</button></div>
+return `<div class="lt"><span>Наступні дії</span><div class="row"><button class="bs bo" onclick="randEasy()">${svg('blt',1)} Легка</button><button class="bs ${shF||hA?'bp':'bo'}" onclick="shF=!shF;render()">${svg('flt',1)} Фільтр</button></div></div>
 <div class="card"><div class="row mb8"><input id="nIn" placeholder="Нова конкретна дія..." onkeydown="if(event.key==='Enter')addN()" class="inp fx1"><button class="bp" onclick="addN()">+</button></div>
 <div id="nHP" class="pills mb6">${hPills(nH,'sNH')}</div>
 <div id="nMP" class="pills mb6">${mPills(nM,'sNM')}</div>
@@ -305,13 +344,23 @@ const sSH=(id,v)=>{sH[id]=v;$('sHP_'+id).innerHTML=HORS.map(([k,l])=>`<button cl
 const sSM=(id,v)=>{sM[id]=v;$('sMP_'+id).innerHTML=MODS.map(([k,l,ic])=>`<button class="pill ${v===k?'on':''}" onclick="sSM('${id}','${k}')">${svg(ic,1)}${l}</button>`).join('');};
 const tSC=(id,i)=>{const c=state.contexts[i],u=gSC(id);if(u.includes(c)){if(u.length>1)sC[id]=u.filter(x=>x!==c);}else sC[id]=[...u,c];$('sCP_'+id).innerHTML=state.contexts.map((x,k)=>`<button class="pill ${sC[id].includes(x)?'on':''}" onclick="tSC('${id}',${k})">${esc(x)}</button>`).join('');};
 const tPO=id=>{if(opP.has(id))opP.delete(id);else opP.add(id);render();};
+function pAreaMatch(p,a){
+if(a==='Усі'||p.area===a)return true;
+return actSub(p.id).some(s=>pAreaMatch(s,a));
+}
 function vP(){
-const all=state.projects.filter(p=>!p.done),ps=all.filter(p=>state.pA==='Усі'||p.area===state.pA);
-const rC=p=>{
-const st=state.tasks.filter(t=>t.projectId===p.id&&t.bucket==='next').sort((a,b)=>(a.order||0)-(b.order||0)),op=opP.has(p.id),sc=gSC(p.id),ch=sH[p.id]||'week',cm=sM[p.id]||'focus';
-return `<div class="card"><div onclick="tPO('${p.id}')" class="sb cp"><div style="flex:1;min-width:0"><div style="font-size:15.5px;font-weight:600">${op?'▾':'▸'} ${esc(p.name)}</div><div class="tmeta" style="margin-top:3px"><span class="mp">${esc(p.area)}</span><span>${p.sequential?'Послідовний':'Паралельний'} · ${st.length} кр.</span>${st.length===0?`<span class="mp wk">Без кроків</span>`:''}</div>${p.note?`<div class="tnote">${esc(p.note)}</div>`:''}${!op&&st.length?`<div class="sub" style="margin-top:4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">Далі: ${esc(st[0].text)}</div>`:''}</div><div class="row" onclick="event.stopPropagation()">${!state.pG?`<button class="bs bo" onclick="mvP('${p.id}',-1)">↑</button><button class="bs bo" onclick="mvP('${p.id}',1)">↓</button>`:''}<button class="bs bg" onclick="dnP('${p.id}')">${svg('chk',1)}</button><button class="bs bo" onclick="dlP('${p.id}')">✕</button></div></div>
-${op?`<div class="bt"><div class="row mb8"><button class="bs bo" onclick="tPS('${p.id}')">${svg(p.sequential?'lnk':'shf',1)} ${p.sequential?'Послідовний (змінити)':'Паралельний (змінити)'}</button><button class="bs bo" onclick="editP('${p.id}')">✎ Змінити проєкт</button></div>
-${st.map((s,i)=>`<div class="ti" onclick="openM('edit','${s.id}')"><button class="tc h-${s.horizon||'week'}" onclick="event.stopPropagation();dAn(this,'${s.id}')"></button><div class="tbdy"><div class="ttx" style="font-size:14.5px">${p.sequential?`<b>${i+1}.</b> `:''}${esc(s.text)}</div>${s.note?`<div class="tnote">${esc(s.note)}</div>`:''}<div class="tmeta">${p.sequential&&i===0?'<span class="mp" style="color:var(--ac);background:var(--acs)">Активний</span>':p.sequential?'У черзі':''}${tMeta(s,true)?` · ${tMeta(s,true)}`:''}</div></div><div class="row" onclick="event.stopPropagation()">${p.sequential&&i>0?`<button class="bs bo" onclick="mvS('${p.id}','${s.id}',-1)">↑</button>`:''}${p.sequential&&i<st.length-1?`<button class="bs bo" onclick="mvS('${p.id}','${s.id}',1)">↓</button>`:''}</div></div>`).join('')}
+const all=state.projects.filter(p=>!p.done),roots=all.filter(p=>(!p.parentId||!all.some(x=>x.id===p.parentId))&&pAreaMatch(p,state.pA));
+const rC=(p,dp=0)=>{
+const st=state.tasks.filter(t=>t.projectId===p.id&&t.bucket==='next').sort((a,b)=>(a.order||0)-(b.order||0));
+const subs=actSub(p.id).filter(s=>pAreaMatch(s,state.pA));
+const op=opP.has(p.id),sc=gSC(p.id),ch=sH[p.id]||'week',cm=sM[p.id]||'focus';
+const ids=new Set([p.id,...allSubIds(p.id)]);
+const dc=state.tasks.filter(t=>ids.has(t.projectId)&&t.bucket==='done').length,ac=state.tasks.filter(t=>ids.has(t.projectId)&&t.bucket!=='done').length,tc=dc+ac;
+const pct=tc?Math.round(dc*100/tc):0;
+return `<div class="card"><div onclick="tPO('${p.id}')" class="sb cp"><div style="flex:1;min-width:0"><div style="font-size:${dp?'14.5':'15.5'}px;font-weight:600">${op?'▾':'▸'} ${esc(p.name)}</div><div class="tmeta" style="margin-top:3px">${dp?'':`<span class="mp">${esc(p.area)}</span>`}<span>${p.sequential?'Послідовний':'Паралельний'}</span>${st.length?`<span>· ${st.length} кр.</span>`:''}${subs.length?`<span>· ${subs.length} підпр.</span>`:''}${!st.length&&!subs.length?`<span class="mp wk">Без кроків</span>`:''}</div>${tc?`<div class="sb mt4"><span class="sub">виконано ${dc} з ${tc}</span></div><div class="pbar"><div class="pfill" style="width:${pct}%"></div></div>`:''}${p.note?`<div class="tnote">${lnkTxt(p.note)}</div>`:''}${!op&&st.length?`<div class="sub" style="margin-top:4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">Далі: ${esc(st[0].text)}</div>`:''}</div><div class="row" onclick="event.stopPropagation()">${!state.pG?`<button class="bs bo" onclick="mvP('${p.id}',-1)">↑</button><button class="bs bo" onclick="mvP('${p.id}',1)">↓</button>`:''}<button class="bs bg" onclick="dnP('${p.id}')">${svg('chk',1)}</button><button class="bs bo" onclick="dlP('${p.id}')">✕</button></div></div>
+${op?`<div class="bt"><div class="row mb8"><button class="bs bo" onclick="tPS('${p.id}')">${svg(p.sequential?'lnk':'shf',1)} ${p.sequential?'Послідовний':'Паралельний'}</button><button class="bs bo" onclick="editP('${p.id}')">✎ Змінити</button><button class="bs bo" onclick="addSubP('${p.id}')">+ Підпроєкт</button></div>
+${subs.length?`<div class="subps">${subs.map(sp=>rC(sp,dp+1)).join('')}</div>`:''}
+${st.map((s,i)=>`<div class="ti" onclick="if(!swWas)openM('edit','${s.id}')"><button class="tc h-${s.horizon||'week'}" onclick="event.stopPropagation();dAn(this,'${s.id}')"></button><div class="tbdy"><div class="ttx" style="font-size:14.5px">${p.sequential?`<b>${i+1}.</b> `:''}${esc(s.text)}</div>${s.note?`<div class="tnote">${lnkTxt(s.note)}</div>`:''}<div class="tmeta">${p.sequential&&i===0?'<span class="mp" style="color:var(--ac);background:var(--acs)">Активний</span>':p.sequential?'У черзі':''}${tMeta(s,true)?` · ${tMeta(s,true)}`:''}</div></div><div class="row" onclick="event.stopPropagation()">${p.sequential&&i>0?`<button class="bs bo" onclick="mvS('${p.id}','${s.id}',-1)">↑</button>`:''}${p.sequential&&i<st.length-1?`<button class="bs bo" onclick="mvS('${p.id}','${s.id}',1)">↓</button>`:''}</div></div>`).join('')}
 <div class="bt"><input id="stp_${p.id}" class="inp inps mb6" placeholder="Новий крок..." onkeydown="if(event.key==='Enter')addS('${p.id}')">
 <div id="sHP_${p.id}" class="pills mb6">${HORS.map(([k,l])=>`<button class="pill ${ch===k?'on':''}" onclick="sSH('${p.id}','${k}')"><span class="dot d-${k}"></span>${l}</button>`).join('')}</div>
 <div id="sMP_${p.id}" class="pills mb6">${MODS.map(([k,l,ic])=>`<button class="pill ${cm===k?'on':''}" onclick="sSM('${p.id}','${k}')">${svg(ic,1)}${l}</button>`).join('')}</div>
@@ -319,8 +368,8 @@ ${st.map((s,i)=>`<div class="ti" onclick="openM('edit','${s.id}')"><button class
 <div class="row"><span class="sub">Дедлайн:</span><input id="sd_${p.id}" type="date" class="inp inps fx1"><button class="bs bp" onclick="addS('${p.id}')">+ Крок</button></div></div></div>`:''}</div>`;
 };
 let lH='';
-if(state.pG) state.areas.forEach(a=>{const sb=ps.filter(p=>p.area===a);if(sb.length)lH+=`<div class="sh">${esc(a)}</div>`+sb.map(rC).join('');});
-else lH=ps.map(rC).join('');
+if(state.pG) state.areas.forEach(a=>{const sb=roots.filter(p=>p.area===a);if(sb.length)lH+=`<div class="sh">${esc(a)}</div>`+sb.map(p=>rC(p)).join('');});
+else lH=roots.map(p=>rC(p)).join('');
 return `<div class="lt"><span>Проєкти</span><div class="row">${opP.size?`<button class="bs bo" onclick="opP.clear();render()">Згорнути всі</button>`:''}<button class="bs ${state.pG?'bp':'bo'}" onclick="state.pG=!state.pG;save()">${state.pG?'По ділянках':'Групувати'}</button></div></div>
 <div class="card"><div class="row mb8"><input id="pN" placeholder="Назва нового проєкту..." class="inp f2"><select id="pA" class="inp f1">${aOpt('')}</select></div><div class="sb"><label class="row sub"><input id="pSq" type="checkbox" checked class="cb18"> Послідовний</label><button class="bp bs" onclick="addP()">Створити</button></div></div>
 <div class="pills" style="margin-bottom:12px"><button class="pill ${state.pA==='Усі'?'on':''}" onclick="state.pA='Усі';save()">Усі</button>${state.areas.map((a,i)=>`<button class="pill ${state.pA===a?'on':''}" onclick="state.pA=state.areas[${i}];save()">${esc(a)}</button>`).join('')}</div>
@@ -334,7 +383,7 @@ return bk+(f?f():'');
 }
 function vMenu(){
 const c=b=>state.tasks.filter(t=>t.bucket===b).length,ni=c('inbox');
-const big=[['inbox','inb','Вхідні','Розібрати думки',ni],['next','blt','Наступні дії','Що робити далі',0],['projects','prj','Проєкти','Цілі з кількох кроків',0]];
+const big=[['inbox','inb','Вхідні','Розібрати думки',ni],['next','blt','Наступні дії','Що робити далі',0],['projects','prj','Проєкти','Цілі й підпроєкти',0]];
 const tl=[['tickler','cal','Майбутнє','tickler',`${c('tickler')} відкл.`],['waiting','clk','Очікування','waiting',`${c('waiting')} справ`],['someday','cld','Колись','someday',`${c('someday')} ідей`],['areas','lay','Ділянки','',`${state.areas.length} сфер`],['review','rfr','Огляд тижня','','Чеклист'],['archive','trp','Архів','',`${c('done')} викон.`],['search','src','Пошук','','Усі задачі'],['settings','cog','Налаштування','','Бекап і поля']];
 return `<div class="lt"><span>Ще</span></div>${big.map(([k,ic,l,s,b])=>`<button class="mr" style="--c:${sc(k)}" onclick="setM('${k}')"><div class="mic big">${svg(ic)}</div><div class="fx1"><div class="mrt">${l}</div><div class="sub">${s}</div></div>${b>0?`<span class="bdg" style="--sec:${sc(k)};--onsec:${state.theme==='light'?'#fff':SEC[k][2]}">${b}</span>`:''}</button>`).join('')}
 <div class="mg mt8">${tl.map(([id,ic,l,k,s])=>`<button class="mt" style="--c:${k?sc(k):'var(--mu)'}" onclick="setM('${id}')"><div class="mic">${svg(ic)}</div><div><div>${l}</div><span class="sub">${s}</span></div></button>`).join('')}</div><div class="card sub">Події з часом тримай у <b>Google Календарі</b>, а довгі списки й довідники — в <b>Apple Notes</b>.</div>`;
@@ -356,7 +405,7 @@ return `<div class="lt"><span>Майбутнє</span></div><div class="card"><di
 }
 function vWt(){
 const td=lD(),its=state.tasks.filter(t=>t.bucket==='waiting'),due=its.filter(t=>t.remindDate&&t.remindDate<=td),oth=its.filter(t=>!due.includes(t));
-const row=(t,sn)=>`<div class="ti" onclick="openM('edit','${t.id}')"><button class="tc" onclick="event.stopPropagation();dAn(this,'${t.id}')"></button><div class="tbdy"><div class="ttx">${esc(t.text)}</div><div class="tmeta"><span class="mp wk">Чекає ${-dDf(t.waitSince||t.createdAt)} дн.</span>${t.remindDate?`Перевірити ${fD(t.remindDate)}`:''}</div></div>${sn?`<button class="bs bo" onclick="event.stopPropagation();snzW('${t.id}')">+3д</button>`:''}</div>`;
+const row=(t,sn)=>`<div class="sww" data-tid="${t.id}" data-r="done" data-l=""><div class="swb"><span style="color:var(--gn)" class="ifx">${svg('chk',1)} Зроблено</span><span></span></div><div class="swc"><div class="ti" onclick="if(!swWas)openM('edit','${t.id}')"><button class="tc" onclick="event.stopPropagation();dAn(this,'${t.id}')"></button><div class="tbdy"><div class="ttx">${esc(t.text)}</div><div class="tmeta"><span class="mp wk">Чекає ${-dDf(t.waitSince||t.createdAt)} дн.</span>${t.remindDate?`Перевірити ${fD(t.remindDate)}`:''}</div></div>${sn?`<button class="bs bo" onclick="event.stopPropagation();snzW('${t.id}')">+3д</button>`:''}</div></div></div>`;
 const g=(h,a,sn)=>a.length?`<div class="sh">${h} · ${a.length}</div><div class="card">${a.map(t=>row(t,sn)).join('')}</div>`:'';
 return `<div class="lt"><span>Очікування</span></div><div class="card"><div class="row mb8"><input id="wtT" placeholder="Від кого і що чекаєш?" class="inp f2"><input id="wtR" type="date" class="inp f1"><button class="bp" onclick="addWt()">+</button></div><div class="sub">Дата необов'язкова — без дати перевіряєш в Огляді.</div></div>${its.length===0?`<div class="card sub">Порожньо.</div>`:g('Пора перевірити',due,1)+g('Чекаємо',oth,0)}`;
 }
@@ -365,7 +414,7 @@ const tSO=i=>{const c=state.somedayCats[i];if(smO.has(c))smO.delete(c);else smO.
 function vSm(){
 const cats=state.somedayCats,its=state.tasks.filter(t=>t.bucket==='someday'),f=cats.includes(state.smF)?state.smF:'Усі',sel=f==='Усі'?cats:[f];
 const sv=sel.map(c=>{const g=its.filter(t=>(t.category||cats[0])===c);if(!g.length&&f==='Усі')return '';const i=cats.indexOf(c),op=f!=='Усі'||smO.has(c);
-return `<div class="card"><div class="sb cp" onclick="tSO(${i})"><strong>${esc(c)} <span class="sub">(${g.length})</span></strong><span class="sub">${op?'▾':'▸'}</span></div>${op?(g.length?g.map(t=>`<div class="ti" onclick="openM('edit','${t.id}')"><div class="tbdy"><div class="ttx">${esc(t.text)}</div>${t.note?`<div class="tnote">${esc(t.note)}</div>`:''}</div><button class="bs bp" onclick="event.stopPropagation();toN('${t.id}')">У Дії</button></div>`).join(''):'<div class="sub mt8">Порожньо</div>'):''}</div>`;}).join('');
+return `<div class="card"><div class="sb cp" onclick="tSO(${i})"><strong>${esc(c)} <span class="sub">(${g.length})</span></strong><span class="sub">${op?'▾':'▸'}</span></div>${op?(g.length?g.map(t=>`<div class="ti" onclick="openM('edit','${t.id}')"><div class="tbdy"><div class="ttx">${esc(t.text)}</div>${t.note?`<div class="tnote">${lnkTxt(t.note)}</div>`:''}</div><button class="bs bp" onclick="event.stopPropagation();toN('${t.id}')">У Дії</button></div>`).join(''):'<div class="sub mt8">Порожньо</div>'):''}</div>`;}).join('');
 return `<div class="lt"><span>Колись</span></div><div class="card"><div class="row"><input id="smT" placeholder="Ідея на потім..." class="inp f2"><select id="smC" class="inp f1">${cOpt(f==='Усі'?cats[0]:f)}</select><button class="bp" onclick="addSm()">+</button></div></div>
 <div class="pills"><button class="pill ${f==='Усі'?'on':''}" onclick="state.smF='Усі';save()">Усі (${its.length})</button>${cats.map((c,i)=>`<button class="pill ${f===c?'on':''}" onclick="state.smF=state.somedayCats[${i}];save()">${esc(c)}</button>`).join('')}</div>
 ${its.length===0&&f==='Усі'?`<div class="card sub">Порожньо.</div>`:sv}`;
@@ -373,29 +422,102 @@ ${its.length===0&&f==='Усі'?`<div class="card sub">Порожньо.</div>`:s
 function vAr(){
 const dn=state.tasks.filter(t=>t.bucket==='done').sort((a,b)=>(b.completedAt||'').localeCompare(a.completedAt||'')),wk=dn.filter(t=>t.completedAt&&dDf(t.completedAt)>=-7).length,dp=state.projects.filter(p=>p.done).sort((a,b)=>(b.doneAt||'').localeCompare(a.doneAt||''));
 const pl=`<div class="pills"><button class="pill ${arT==='t'?'on':''}" onclick="arT='t';render()">Задачі</button><button class="pill ${arT==='p'?'on':''}" onclick="arT='p';render()">Завершені проєкти (${dp.length})</button></div>`;
-if(arT==='p')return `<div class="lt"><span>Архів</span></div>${pl}${dp.length?`<div class="card">${dp.map(p=>`<div class="ti" style="cursor:default"><div class="tbdy"><div class="ttx">${esc(p.name)}</div>${p.note?`<div class="tnote">${esc(p.note)}</div>`:''}<div class="tmeta">${esc(p.area)}${p.doneAt?` · ${fD(p.doneAt)}`:''} · кроків: ${state.tasks.filter(t=>t.projectId===p.id&&t.bucket==='done').length}</div></div><div class="row"><button class="bs bo" onclick="rstP('${p.id}')" aria-label="Повернути">${svg('und',1)}</button><button class="bs bo" onclick="dlP('${p.id}')">✕</button></div></div>`).join('')}</div>`:`<div class="card sub">Завершених проєктів ще немає.</div>`}`;
+if(arT==='p')return `<div class="lt"><span>Архів</span></div>${pl}${dp.length?`<div class="card">${dp.map(p=>`<div class="ti" style="cursor:default"><div class="tbdy"><div class="ttx">${esc(p.name)}</div>${p.note?`<div class="tnote">${lnkTxt(p.note)}</div>`:''}<div class="tmeta">${esc(p.area)}${p.doneAt?` · ${fD(p.doneAt)}`:''} · кроків: ${state.tasks.filter(t=>t.projectId===p.id&&t.bucket==='done').length}</div></div><div class="row"><button class="bs bo" onclick="rstP('${p.id}')" aria-label="Повернути">${svg('und',1)}</button><button class="bs bo" onclick="dlP('${p.id}')">✕</button></div></div>`).join('')}</div>`:`<div class="card sub">Завершених проєктів ще немає.</div>`}`;
 return `<div class="lt"><span>Архів</span><button class="bs br" onclick="clrAr()">Очистити</button></div>${pl}<div class="card sb"><strong>За 7 днів: ${wk}</strong><span class="sub">Всього: ${dn.length}</span></div>${dn.length?`<div class="card">${dn.slice(0,60).map(t=>`<div class="ti"><div class="tbdy"><div class="ttx">${esc(t.text)}</div><div class="tmeta">${fD(t.completedAt)}</div></div><button class="bs bo" onclick="rstT('${t.id}')">${svg('und',1)}</button></div>`).join('')}</div>`:''}`;
 }
-function vRv(){const st=['1. Зібрати все з голови та Apple Notes у Вхідні.','2. Розібрати Вхідні до нуля.','3. Переглянути Очікування.','4. Перевірити Проєкти та Ділянки (чи всюди є Крок 1?).','5. Переглянути Колись / Можливо.','6. Переглянути Google Календар.','7. Зробити .json-бекап і завершити огляд нижче.'],lr=state.lRev?`Останній огляд: ${fD(state.lRev)} (${-dDf(state.lRev)} дн. тому)`:'Огляд ще не проводився';return `<div class="lt"><span>Огляд тижня</span></div><div class="card"><div class="sub mb8">${lr}</div>${st.map((s,i)=>`<div class="ti" onclick="state.revC[${i}]=!state.revC[${i}];save()"><button class="tc ${state.revC[i]?'ok':''}">${state.revC[i]?svg('chk'):''}</button><div class="tbdy"><div class="ttx" style="${state.revC[i]?'text-decoration:line-through;color:var(--mu)':''}">${s}</div></div></div>`).join('')}</div><button class="bg" style="width:100%" onclick="finR()">${svg('chk',1)} Завершити огляд тижня</button>`;}
+function vRv(){
+const td=lD();
+const ni=state.tasks.filter(t=>t.bucket==='inbox').length;
+const wt=state.tasks.filter(t=>t.bucket==='waiting'&&(!t.remindDate||t.remindDate<=td)).length;
+const np=state.projects.filter(p=>!p.done&&!state.tasks.some(t=>t.projectId===p.id&&t.bucket==='next')&&!actSub(p.id).length).length;
+const ns=state.tasks.filter(t=>t.bucket==='someday').length;
+const bd=state.lastBackup?-dDf(state.lastBackup):-1,bt=!state.lastBackup?'ще не було':bd===0?'сьогодні':`${bd} дн. тому`;
+const hints=[
+null,
+[ni?`Залишилось ${ni}`:'Чисто',ni?'Вхідні':'','inbox',ni?'var(--yl)':'var(--gn)'],
+[wt?`До перевірки / без дати: ${wt}`:'Все під контролем',wt?'Очікування':'','waiting',wt?'var(--yl)':'var(--gn)'],
+[np?`Без кроків: ${np}`:'Усі проєкти в роботі',np?'Проєкти':'','projects',np?'var(--yl)':'var(--gn)'],
+[`Записів: ${ns}`,ns?'Колись':'','someday','var(--mu)'],
+null,
+[`Останній бекап: ${bt}`,'Налаштування','','settings',(!state.lastBackup||bd>=7)?'var(--yl)':'var(--gn)']
+];
+const st=['1. Зібрати все з голови та Apple Notes у Вхідні.','2. Розібрати Вхідні до нуля.','3. Переглянути Очікування.','4. Перевірити Проєкти та Ділянки.','5. Переглянути Колись / Можливо.','6. Переглянути Google Календар.','7. Зробити .json-бекап і завершити огляд нижче.'];
+const lr=state.lRev?`Останній огляд: ${fD(state.lRev)} (${-dDf(state.lRev)} дн. тому)`:'Огляд ще не проводився';
+const pm={};state.projects.forEach(p=>pm[p.id]=p);
+const d7=state.tasks.filter(t=>t.bucket==='done'&&t.completedAt&&dDf(t.completedAt)>=-7);
+const cnt={};d7.forEach(t=>{const a=t.area||(t.projectId&&pm[t.projectId]?pm[t.projectId].area:'')||'Без ділянки';cnt[a]=(cnt[a]||0)+1;});
+const ent=Object.entries(cnt).sort((a,b)=>b[1]-a[1]),tot=d7.length;
+const bal=tot?`<div class="card"><div class="sb mb6"><strong class="f14">Баланс ділянок за 7 днів</strong><span class="sub">${tot} викон.</span></div><div class="abar">${ent.map(([a,n],i)=>`<div style="width:${n*100/tot}%;background:${A_COL[i%A_COL.length]}"></div>`).join('')}</div><div class="tmeta" style="gap:10px">${ent.map(([a,n],i)=>`<span class="ifx"><i class="dot" style="background:${A_COL[i%A_COL.length]}"></i>${esc(a)}: <b>${Math.round(n*100/tot)}%</b> (${n})</span>`).join('')}</div></div>`:'';
+return `<div class="lt"><span>Огляд тижня</span></div>${bal}<div class="card"><div class="sub mb8">${lr}</div>${st.map((s,i)=>{
+const h=hints[i];
+return `<div class="ti" onclick="state.revC[${i}]=!state.revC[${i}];save()"><button class="tc ${state.revC[i]?'ok':''}">${state.revC[i]?svg('chk'):''}</button><div class="tbdy"><div class="ttx" style="${state.revC[i]?'text-decoration:line-through;color:var(--mu)':''}">${s}</div>${h?`<div class="sb mt4"><span class="sub" style="color:${h[4]}">${h[0]}</span>${h[1]?`<button class="bs bo" style="padding:3px 9px;font-size:12px" onclick="event.stopPropagation();setM('${h[2]||h[3]}')">${h[1]}</button>`:''}</div>`:''}</div></div>`;
+}).join('')}</div><button class="bg" style="width:100%" onclick="finR()">${svg('chk',1)} Завершити огляд тижня</button>`;
+}
 function vSt(){
 const bd=state.lastBackup?-dDf(state.lastBackup):-1,bt=state.lastBackup?`Останній бекап: ${bd===0?'сьогодні':bd+' дн. тому'}`:'Бекапу ще не було';
 return `<div class="lt"><span>Налаштування</span></div>${[['Контексти',state.contexts,'rC','dC','nCI','@Місце','aC'],['Ділянки',state.areas,'rA','dA','nAI','Ділянка...','aA'],['Категорії «Колись»',state.somedayCats,'rK','dK','nKI','Категорія...','aK']].map(([tt,ar,rf,df,id,ph,af])=>`<div class="card"><strong>${tt}</strong><div class="pills mt8">${ar.map((x,i)=>`<span class="pill">${esc(x)} <button onclick="${rf}(${i})" class="bs bo xbt">✎</button><button onclick="${df}(${i})" class="bs bo xbt">✕</button></span>`).join('')}</div><div class="row"><input id="${id}" placeholder="${ph}" class="inp fx1"><button class="bp bs" onclick="${af}()">+</button></div></div>`).join('')}<div class="card"><strong>Звички</strong><div style="margin:8px 0">${state.habits.map(h=>`<div class="sb" style="padding:7px 0;border-bottom:1px solid var(--bd)"><span>${esc(h.title)} <span class="sub">(${h.type==='weekly'?`${h.target}/тиж`:'Щодня'}${h.area?` · ${esc(h.area)}`:''})</span></span><span class="row" style="gap:4px"><button class="bs bo" onclick="editH('${h.id}')">✎</button><button class="bs bo" onclick="delH('${h.id}')">✕</button></span></div>`).join('')}</div><input id="hT" class="inp mb6" placeholder="Нова звичка..."><div class="row"><select id="hTp" onchange="$('hTg').style.display=this.value==='weekly'?'block':'none'" class="inp inps fx1"><option value="daily">Щодня</option><option value="weekly">N р/тиж</option></select><input id="hTg" type="number" class="inp inps" value="3" min="1" max="7" style="width:65px;display:none"><select id="hAr" class="inp inps fx1">${aOpt('',1)}</select><button class="bp bs" onclick="addH()">+</button></div></div><div class="card"><strong>Бекап (.json)</strong><div class="sub mt4">${bt}</div><div class="row" style="margin:8px 0"><button class="bp bs" onclick="expF()">↓ Експорт</button><label class="bs bg cp">↑ Імпорт файлу<input type="file" accept=".json,application/json" style="display:none" onchange="impF(event)"></label></div><textarea id="jBx" class="inp" rows="3" placeholder="Або встав JSON..."></textarea><div class="sb mt8"><button class="bs br" onclick="fRst()">Скинути все</button><button class="bs bo" onclick="impT()">Імпорт тексту</button></div></div>`;
 }
 const aOpt=(s,e)=>(e?'<option value="">— Без ділянки —</option>':'')+state.areas.map(a=>`<option value="${esc(a)}"${a===s?' selected':''}>${esc(a)}</option>`).join('');
+const pOpt=(s,exId='')=>{const bad=exId?new Set([exId,...allSubIds(exId)]):new Set();return '<option value="">— Немає (окремий проєкт) —</option>'+state.projects.filter(p=>!p.done&&!bad.has(p.id)).map(p=>`<option value="${p.id}"${p.id===s?' selected':''}>${esc(p.name)}</option>`).join('');};
 const SV=`<div class="sb"><span></span><button class="bp" onclick="eFn&&eFn()">Зберегти</button></div>`;
 const openE=(t,h,f,fn)=>{$('eT').textContent=t;$('eB').innerHTML=h;$('eF').innerHTML=f;eFn=fn||null;$('eMod').classList.add('open');};
-const editP=id=>{const p=state.projects.find(x=>x.id===id);if(!p)return;openE('Проєкт',`<label class="sub">Назва</label><input id="eN" class="inp mt4 mb8" value="${esc(p.name)}"><label class="sub">Ділянка</label><select id="eA" class="inp mt4 mb8">${aOpt(p.area)}</select><label class="sub">Нотатка (опц.)</label><textarea id="eNt" class="inp mt4 mb10" rows="2">${esc(p.note||'')}</textarea>`,SV,()=>{const n=$('eN').value.trim();if(!n)return;p.name=n;p.area=$('eA').value;p.note=$('eNt').value.trim();cls('eMod');state.tasks.forEach(t=>{if(t.projectId===id)t.area=p.area;});save();});};
+const editP=id=>{const p=state.projects.find(x=>x.id===id);if(!p)return;openE('Проєкт',`<label class="sub">Назва</label><input id="eN" class="inp mt4 mb8" value="${esc(p.name)}"><label class="sub">Ділянка</label><select id="eA" class="inp mt4 mb8">${aOpt(p.area)}</select><label class="sub">Батьківський проєкт</label><select id="ePr" class="inp mt4 mb8">${pOpt(p.parentId||'',p.id)}</select><label class="sub">Нотатка (опц.)</label><textarea id="eNt" class="inp mt4 mb10" rows="2">${esc(p.note||'')}</textarea>`,SV,()=>{const n=$('eN').value.trim();if(!n)return;p.name=n;p.area=$('eA').value;p.parentId=$('ePr').value||null;p.note=$('eNt').value.trim();cls('eMod');state.tasks.forEach(t=>{if(t.projectId===id)t.area=p.area;});save();});};
+const addSubP=pid=>{const p=state.projects.find(x=>x.id===pid);if(!p)return;openE('Новий підпроєкт',`<div class="sub mb8">Всередині: <b>${esc(p.name)}</b></div><label class="sub">Назва</label><input id="eN" class="inp mt4 mb8" placeholder="Назва підпроєкту..."><label class="row sub mb10"><input id="eSq" type="checkbox" checked class="cb18"> Послідовний</label>`,SV,()=>{const n=$('eN').value.trim();if(!n)return;const sid=uid();state.projects.unshift({id:sid,name:n,area:p.area,sequential:$('eSq').checked,done:false,note:'',doneAt:'',parentId:pid});opP.add(pid);opP.add(sid);cls('eMod');save();});setTimeout(()=>$('eN').focus(),80);};
 const editH=id=>{const h=state.habits.find(x=>x.id===id);if(!h)return;openE('Звичка',`<label class="sub">Назва</label><input id="eN" class="inp mt4 mb8" value="${esc(h.title)}"><div class="row mb10"><select id="eTp" onchange="$('eTg').style.display=this.value==='weekly'?'block':'none'" class="inp fx1"><option value="daily"${h.type==='daily'?' selected':''}>Щодня</option><option value="weekly"${h.type==='weekly'?' selected':''}>N р/тиж</option></select><input id="eTg" type="number" min="1" max="7" value="${h.target||3}" class="inp" style="width:70px;display:${h.type==='weekly'?'block':'none'}"></div><label class="sub">Ділянка</label><select id="eA" class="inp mt4 mb10">${aOpt(h.area,1)}</select>`,SV,()=>{const n=$('eN').value.trim();if(!n)return;const tp=$('eTp').value;h.title=n;h.type=tp;h.target=tp==='weekly'?(Number($('eTg').value)||3):1;h.area=$('eA').value;cls('eMod');save();});};
 function chkLast(pid){
-const p=state.projects.find(x=>x.id===pid);if(!p||p.done||state.tasks.some(t=>t.projectId===pid&&t.bucket!=='done'))return;
+const p=state.projects.find(x=>x.id===pid);
+if(!p||p.done||state.tasks.some(t=>t.projectId===pid&&t.bucket!=='done')||actSub(pid).length)return false;
 openE('Проєкт майже готовий',`<div class="f14 mb10">Це був останній крок проєкту <b>«${esc(p.name)}»</b>. Завершити проєкт чи додати ще крок?</div>`,`<div class="row" style="justify-content:flex-end"><button class="bs bo" onclick="cls('eMod')">Лишити поки так</button><button class="bs bo" onclick="lsAdd('${pid}')">Додати крок</button><button class="bp bs" onclick="lsDone('${pid}')">Завершити проєкт</button></div>`);
+return true;
 }
-const lsDone=id=>{const p=state.projects.find(x=>x.id===id);if(p){p.done=true;p.doneAt=lD();}cls('eMod');save();};
+const lsDone=id=>{const p=state.projects.find(x=>x.id===id);if(p){p.done=true;p.doneAt=lD();}cls('eMod');save();if(p&&p.parentId)chkLast(p.parentId);};
 const lsAdd=id=>{cls('eMod');opP.add(id);state.pA='Усі';state.tab='more';state.mt='projects';save();setTimeout(()=>{const e=$('stp_'+id);if(e){e.scrollIntoView({block:'center'});e.focus();}},60);};
+function openEOD(){rEOD();$('eMod').classList.add('open');}
+function rEOD(){
+const td=lD(),tm=aD(td,1),dTd=state.tasks.filter(t=>t.bucket==='done'&&t.completedAt===td).length;
+const hDn=state.habits.filter(h=>h.history&&h.history[td]).length;
+const rem=state.tasks.filter(t=>t.bucket==='next'&&(t.horizon==='today'||t.horizon==='fire'));
+const cands=avN().filter(t=>t.bucket==='next'&&(t.horizon==='fire'||t.horizon==='today'||t.horizon==='week'));
+const tmr=cands.filter(t=>t.horizon==='fire'||t.horizon==='today').length;
+const wake=state.tasks.filter(t=>t.bucket==='tickler'&&t.startDate===tm).length;
+$('eT').textContent='Завершити день';
+$('eB').innerHTML=`<div class="card" style="background:var(--sf2);margin-bottom:10px"><div class="sb"><span>Сьогодні закрито: <b>${dTd}</b> задач</span><span class="sub">Звички: ${hDn}/${state.habits.length}</span></div></div>
+${rem.length?`<div class="sb mb6"><strong class="f14">Залишилось у фокусі (${rem.length})</strong><button class="bs bo" onclick="eodClr()">Усі «Сьогодні» → Тиждень</button></div><div class="mb10">${rem.map(t=>`<div class="sb" style="padding:6px 0;border-bottom:1px solid var(--bd)"><span class="f14 fx1">${esc(t.text)}</span><button class="bs bo" onclick="eodWk('${t.id}')">У Тиждень</button></div>`).join('')}</div>`:''}
+<div class="sb mb6"><strong class="f14">План на завтра (${tmr}${wake?` + ${wake} з дати`:''})</strong><span class="sub">Обери потрібне на ранок</span></div>
+<div style="max-height:42vh;overflow-y:auto">${cands.length?cands.map(t=>{const on=t.horizon==='today'||t.horizon==='fire';return `<div class="plrow ${on?'on':''}" onclick="eodTg('${t.id}')"><span class="dot d-${t.horizon}"></span><span class="f14 fx1">${esc(t.text)}</span><span class="sub">${on?'У плані':'Тиждень'}</span></div>`;}).join(''):'<div class="sub">Немає активних задач у Тижні.</div>'}</div>`;
+$('eF').innerHTML=`<button class="bp" style="width:100%" onclick="cls('eMod')">Готово</button>`;
+}
+const eodWk=id=>{const t=state.tasks.find(x=>x.id===id);if(t)t.horizon='week';idbS(KEY,state);rEOD();render();};
+const eodClr=()=>{state.tasks.forEach(t=>{if(t.bucket==='next'&&t.horizon==='today')t.horizon='week';});idbS(KEY,state);rEOD();render();};
+const eodTg=id=>{const t=state.tasks.find(x=>x.id===id);if(!t)return;t.horizon=(t.horizon==='today'||t.horizon==='fire')?'week':'today';idbS(KEY,state);rEOD();render();};
+let fIds=[], fIdx=0;
+function openFocus(tid){
+const av=avN(),pool=state.tab==='today'?fltT(av.filter(t=>t.horizon==='fire'||t.horizon==='today'||t.bucket==='tickler'||(t.deadline&&dDf(t.deadline)<=1))):fltT(av);
+const list=pool.length?pool:av;if(!list.length)return;
+fIds=list.map(t=>t.id);fIdx=tid?Math.max(0,fIds.indexOf(tid)):0;rFoc();$('eMod').classList.add('open');
+}
+function rFoc(){
+fIds=fIds.filter(id=>state.tasks.some(t=>t.id===id&&t.bucket!=='done'));
+if(!fIds.length){cls('eMod');return;}if(fIdx>=fIds.length)fIdx=0;
+const t=state.tasks.find(x=>x.id===fIds[fIdx]),pr=t.projectId?state.projects.find(p=>p.id===t.projectId):null;
+$('eT').textContent=`Лише одна справа (${fIdx+1} з ${fIds.length})`;
+$('eB').innerHTML=`<div class="card" style="background:var(--sf2);margin:6px 0 12px"><div class="tmeta mb6" style="margin-top:0"><span class="dot d-${t.horizon||'week'}"></span><span>${HL[t.horizon||'week']}</span>${t.contexts.length?`<span>· ${esc(t.contexts.join(', '))}</span>`:''}${pr?`<span>· ${esc(pr.name)}</span>`:t.area?`<span>· ${esc(t.area)}</span>`:''}</div><div style="font-size:19px;font-weight:700;line-height:1.35">${esc(t.text)}</div>${t.note?`<div class="tnote mt8" style="font-size:14px">${lnkTxt(t.note)}</div>`:''}</div>`;
+$('eF').innerHTML=`<div class="row"><button class="bg fx1" onclick="focDn('${t.id}')">${svg('chk',1)} Зробив</button>${fIds.length>1?`<button class="bo fx1" onclick="fIdx=(fIdx+1)%fIds.length;rFoc()">Інша →</button>`:`<button class="bo fx1" onclick="cls('eMod')">Закрити</button>`}</div>`;
+}
+const focDn=id=>{if(dnT(id))return;if(fIds.length>1)rFoc();else cls('eMod');};
+function randEasy(exId=''){
+const av=avN();
+let c=av.filter(t=>(t.mode==='quick'||t.mode==='low')&&(state.fC==='Всі'||t.contexts.includes(state.fC)));
+if(!c.length)c=av.filter(t=>t.mode==='quick'||t.mode==='low');
+if(!c.length){alert('Немає активних легких (<15хв або Авто) задач.');return;}
+if(c.length>1&&exId)c=c.filter(t=>t.id!==exId);
+const t=c[Math.floor(Math.random()*c.length)],pr=t.projectId?state.projects.find(p=>p.id===t.projectId):null;
+openE('Легка справа',`<div class="card" style="background:var(--sf2);margin:4px 0 10px"><div class="tmeta mb6" style="margin-top:0">${t.mode==='quick'?'&lt;15хв':'Авто'} · ${esc(t.contexts.join(', '))}${pr?` · ${esc(pr.name)}`:''}</div><div style="font-size:18px;font-weight:700">${esc(t.text)}</div>${t.note?`<div class="tnote mt8">${lnkTxt(t.note)}</div>`:''}</div>`,`<div class="row"><button class="bg fx1" onclick="if(!dnT('${t.id}'))cls('eMod')">${svg('chk',1)} Зробив</button><button class="bo fx1" onclick="randEasy('${t.id}')">Підкинути іншу</button></div>`);
+}
 const openQ=()=>{$('qMod').classList.add('open');setTimeout(()=>$('qIn').focus(),80);};
 const subQ=()=>{const i=$('qIn'),t=i.value.trim();if(!t)return;state.tasks.unshift(mkT({text:t}));i.value='';cls('qMod');save();};
 const addN=()=>{const i=$('nIn'),t=i.value.trim();if(!t)return;state.tasks.unshift(mkT({text:t,bucket:'next',horizon:nH,mode:nM,contexts:[...gQC()]}));i.value='';save();};
-const dnT=id=>{const t=state.tasks.find(x=>x.id===id);if(t){t.bucket='done';t.completedAt=lD();}save();if(t&&t.projectId)chkLast(t.projectId);};
+const dnT=id=>{const t=state.tasks.find(x=>x.id===id);if(t){t.bucket='done';t.completedAt=lD();}save();return (t&&t.projectId)?chkLast(t.projectId):false;};
 const delT=id=>{state.tasks=state.tasks.filter(x=>x.id!==id);save();};
 const rstT=id=>{const t=state.tasks.find(x=>x.id===id);if(t){t.bucket='next';t.completedAt='';t.lastCheckedAt=lD();if(t.projectId&&!state.projects.some(p=>p.id===t.projectId&&!p.done))t.projectId=null;}save();};
 const snzW=id=>{const t=state.tasks.find(x=>x.id===id);if(t)t.remindDate=aD(lD(),3);save();};
@@ -403,32 +525,34 @@ const kpSt=id=>{const t=state.tasks.find(x=>x.id===id);if(t)t.lastCheckedAt=lD()
 const mvSm=id=>{const t=state.tasks.find(x=>x.id===id);if(t){t.bucket='someday';t.projectId=null;t.category=t.category||state.somedayCats[0];}save();};
 const rollT=()=>{state.tasks.forEach(t=>{if(t.bucket==='next'&&t.horizon==='today')t.horizon='week';});save();};
 const finR=()=>{state.lRev=lD();state.revC=Array(7).fill(false);save();alert('Огляд тижня зафіксовано!');};
-let mM='flow',mId=null,mC=[],m1C=[],mH='week',mMd='focus',m1H='week',m1M='focus';
-function rMP(){
-$('mHP').innerHTML=hPills(mH,'setMH');$('mMP').innerHTML=mPills(mMd,'setMM');
-$('m1HP').innerHTML=hPills(m1H,'setM1H');$('m1MP').innerHTML=mPills(m1M,'setM1M');
-$('mCP').innerHTML=cPills(mC,'tMC');$('mS1C').innerHTML=cPills(m1C,'tM1C');
-}
-const setMH=v=>{mH=v;rMP();}, setMM=v=>{mMd=v;rMP();}, setM1H=v=>{m1H=v;rMP();}, setM1M=v=>{m1M=v;rMP();};
+let mM='flow',mId=null,mC=[],mH='week',mMd='focus',mPN=[];
+function rMP(){$('mHP').innerHTML=hPills(mH,'setMH');$('mMP').innerHTML=mPills(mMd,'setMM');$('mCP').innerHTML=cPills(mC,'tMC');}
+const rPNL=()=>{$('mPNL').innerHTML=mPN.map((n,i)=>`<div class="pnote"><span class="fx1">${esc(n)}</span><button type="button" class="bs bo xbt" onclick="mPN.splice(${i},1);rPNL()">✕</button></div>`).join('');};
+const addPN=()=>{const i=$('mS1'),v=i.value.trim();if(!v)return;mPN.push(v);i.value='';rPNL();i.focus();};
+const setMH=v=>{mH=v;rMP();}, setMM=v=>{mMd=v;rMP();};
 const tMC=i=>{const c=state.contexts[i];if(mC.includes(c)){if(mC.length>1)mC=mC.filter(x=>x!==c);}else mC=[...mC,c];rMP();};
-const tM1C=i=>{const c=state.contexts[i];if(m1C.includes(c)){if(m1C.length>1)m1C=m1C.filter(x=>x!==c);}else m1C=[...m1C,c];rMP();};
+const mToFoc=()=>{const id=mId;cls('tMod');openFocus(id);};
 function openM(m,id){
+if(swWas)return;
 const t=state.tasks.find(x=>x.id===id);if(!t)return;mM=m;mId=id;
-const ib=state.tasks.filter(x=>x.bucket==='inbox');
+const ib=state.tasks.filter(x=>x.bucket==='inbox'),pr=t.projectId?state.projects.find(p=>p.id===t.projectId):null;
 $('mTit').textContent=m==='flow'?`Обробити (${ib.findIndex(x=>x.id===id)+1} з ${ib.length})`:m==='toProj'?'У Проєкт':'Редагувати';
 $('mQR').innerHTML=`<button onclick="mQD()" class="bs bg fx1">${svg('chk',1)} Зробив (&lt;2хв)</button><button onclick="mAN()" class="bs bo fx1">${svg('note',1)} В Apple Notes</button>`;
 $('mQR').style.display=m==='flow'?'flex':'none';
 $('mDelB').innerHTML=`${svg('trsh',1)} Видалити`;
+$('mFocB').innerHTML=svg('trg',1);$('mFocB').style.display=t.bucket==='next'?'inline-flex':'none';
 $('mTxt').value=t.text;
-const op=m==='flow'?[['next','Наступна дія'],['project','Проєкт (+ Крок 1)'],['tickler','На дату'],['waiting','Очікування'],['someday','Колись']]:m==='toProj'?[['project','Проєкт (+ Крок 1)'],['next','Залишити дією']]:[['next','Наступна дія'],['project','У Проєкт'],['tickler','Майбутнє'],['waiting','Очікування'],['someday','Колись'],['inbox','Вхідні']];
+const op=m==='flow'?[['next','Наступна дія'],['project','Проєкт (+ у Вхідні)'],['tickler','На дату'],['waiting','Очікування'],['someday','Колись']]:m==='toProj'?[['project','Проєкт (+ у Вхідні)'],['next','Залишити дією']]:[['next','Наступна дія'],['project','У Проєкт'],['tickler','Майбутнє'],['waiting','Очікування'],['someday','Колись'],['inbox','Вхідні']];
 $('mDst').innerHTML=op.map(([v,l])=>`<option value="${v}">${l}</option>`).join('');
 $('mDst').value=m==='flow'?'next':m==='toProj'?'project':(t.bucket==='done'?'next':t.bucket);
-mH=t.horizon||'week';mMd=t.mode||'focus';m1H='week';m1M='focus';
-mC=(t.contexts||[]).filter(c=>state.contexts.includes(c));if(!mC.length)mC=[state.contexts[0]];m1C=[state.contexts[0]];
-$('mAr').innerHTML=aOpt(t.area,1);
+mH=t.horizon||'week';mMd=t.mode||'focus';mPN=[];
+mC=(t.contexts||[]).filter(c=>state.contexts.includes(c));if(!mC.length)mC=[state.contexts[0]];
+const defA=t.area||(pr?pr.area:'');
+$('mAr').innerHTML=aOpt(defA,1);
 $('mPr').innerHTML=`<option value="">— Без проєкту —</option>`+state.projects.filter(p=>!p.done).map(p=>`<option value="${p.id}">${esc(p.name)}</option>`).join('');$('mPr').value=t.projectId||'';
-$('mPA').innerHTML=aOpt(t.area||state.areas[0]);
-$('mPS').checked=true;$('mS1').value='';
+$('mPA').innerHTML=aOpt(defA||state.areas[0]);
+$('mPP').innerHTML=pOpt(t.projectId||'');
+$('mPS').checked=true;$('mS1').value='';rPNL();
 $('mSt').value=t.startDate||aD(lD(),1);$('mDl').value=t.deadline||'';$('mNt').value=t.note||'';$('mRm').value=t.remindDate||'';
 $('mCt').innerHTML=cOpt(state.somedayCats.includes(t.category)?t.category:state.somedayCats[0]);
 $('mSvB').textContent=m==='flow'&&ib.length>1?'Далі →':'Зберегти';
@@ -442,9 +566,12 @@ const mDel=()=>{if(mId){state.tasks=state.tasks.filter(x=>x.id!==mId);save();}ad
 function mSv(){
 const t=state.tasks.find(x=>x.id===mId);if(!t)return;const txt=$('mTxt').value.trim();if(!txt)return;const d=$('mDst').value;
 if(d==='project'){
-const pid=uid(),pa=$('mPA').value;state.projects.unshift({id:pid,name:txt,area:pa,sequential:$('mPS').checked,done:false,note:'',doneAt:''});
-const s1=$('mS1').value.trim();if(s1)state.tasks.push(mkT({text:s1,bucket:'next',horizon:m1H,mode:m1M,contexts:[...m1C],area:pa,projectId:pid,order:1}));
-state.tasks=state.tasks.filter(x=>x.id!==mId);opP.add(pid);if(mM!=='flow'){state.tab='more';state.mt='projects';}save();advF();return;
+const pid=uid(),pa=$('mPA').value,par=$('mPP').value||null,s1=$('mS1').value.trim();
+if(s1)mPN.push(s1);
+state.projects.unshift({id:pid,name:txt,area:pa,sequential:$('mPS').checked,done:false,note:'',doneAt:'',parentId:par});
+mPN.forEach(nt=>state.tasks.push(mkT({text:nt,bucket:'inbox',area:pa,projectId:pid})));
+state.tasks=state.tasks.filter(x=>x.id!==mId);
+if(par)opP.add(par);opP.add(pid);if(mM!=='flow'){state.tab='more';state.mt='projects';}save();advF();return;
 }
 t.text=txt;if(d==='waiting'&&t.bucket!=='waiting')t.waitSince=lD();t.bucket=d;t.lastCheckedAt=lD();
 if(d==='next'||d==='tickler'){
@@ -455,12 +582,12 @@ t.projectId=np;t.startDate=d==='tickler'?$('mSt').value:'';t.deadline=$('mDl').v
 save();advF();
 }
 const cls=id=>$(id).classList.remove('open');
-const addP=()=>{const n=$('pN').value.trim();if(!n)return;const pid=uid();state.projects.unshift({id:pid,name:n,area:$('pA').value,sequential:$('pSq').checked,done:false,note:'',doneAt:''});opP.add(pid);save();};
-const mvP=(id,dir)=>{const ps=state.projects.filter(p=>!p.done&&(state.pA==='Усі'||p.area===state.pA)),k=ps.findIndex(p=>p.id===id),k2=k+dir;if(k<0||k2<0||k2>=ps.length)return;const i=state.projects.indexOf(ps[k]),j=state.projects.indexOf(ps[k2]),t=state.projects[i];state.projects[i]=state.projects[j];state.projects[j]=t;save();};
+const addP=()=>{const n=$('pN').value.trim();if(!n)return;const pid=uid();state.projects.unshift({id:pid,name:n,area:$('pA').value,sequential:$('pSq').checked,done:false,note:'',doneAt:'',parentId:null});opP.add(pid);save();};
+const mvP=(id,dir)=>{const p=state.projects.find(x=>x.id===id);if(!p)return;const ps=state.projects.filter(x=>!x.done&&(x.parentId||null)===(p.parentId||null)&&pAreaMatch(x,state.pA)),k=ps.findIndex(x=>x.id===id),k2=k+dir;if(k<0||k2<0||k2>=ps.length)return;const i=state.projects.indexOf(ps[k]),j=state.projects.indexOf(ps[k2]),t=state.projects[i];state.projects[i]=state.projects[j];state.projects[j]=t;save();};
 const tPS=id=>{const p=state.projects.find(x=>x.id===id);if(p)p.sequential=!p.sequential;save();};
-const dnP=id=>{const p=state.projects.find(x=>x.id===id);if(p&&confirm(`Завершити "${p.name}"?`)){p.done=true;p.doneAt=lD();save();}};
-const rstP=id=>{const p=state.projects.find(x=>x.id===id);if(p){p.done=false;p.doneAt='';}save();};
-const dlP=id=>{if(!confirm('Видалити проєкт?'))return;state.projects=state.projects.filter(x=>x.id!==id);state.tasks=state.tasks.filter(t=>t.projectId!==id||t.bucket==='done');save();};
+const dnP=id=>{const p=state.projects.find(x=>x.id===id);if(p&&confirm(`Завершити "${p.name}"?`)){p.done=true;p.doneAt=lD();save();if(p.parentId)chkLast(p.parentId);}};
+const rstP=id=>{const p=state.projects.find(x=>x.id===id);if(p){p.done=false;p.doneAt='';if(p.parentId&&!state.projects.some(x=>x.id===p.parentId&&!x.done))p.parentId=null;}save();};
+const dlP=id=>{if(!confirm('Видалити проєкт?'))return;const p=state.projects.find(x=>x.id===id);state.projects.forEach(c=>{if(c.parentId===id)c.parentId=p?p.parentId:null;});state.projects=state.projects.filter(x=>x.id!==id);state.tasks=state.tasks.filter(t=>t.projectId!==id||t.bucket==='done');save();};
 const addS=pid=>{const i=$('stp_'+pid),txt=i.value.trim();if(!txt)return;const ex=state.tasks.filter(t=>t.projectId===pid&&t.bucket==='next'),pr=state.projects.find(p=>p.id===pid);state.tasks.push(mkT({text:txt,bucket:'next',horizon:sH[pid]||'week',mode:sM[pid]||'focus',contexts:[...gSC(pid)],area:pr?pr.area:'',projectId:pid,order:ex.length?Math.max(...ex.map(x=>x.order||0))+1:1,deadline:$('sd_'+pid).value}));save();};
 const mvS=(pid,tid,dir)=>{const st=state.tasks.filter(t=>t.projectId===pid&&t.bucket==='next').sort((a,b)=>(a.order||0)-(b.order||0)),i=st.findIndex(x=>x.id===tid),j=i+dir;if(i<0||j<0||j>=st.length)return;st.forEach((s,x)=>s.order=x);const t=st[i].order;st[i].order=st[j].order;st[j].order=t;save();};
 const addTk=()=>{const t=$('tkT').value.trim(),d=$('tkD').value;if(!t||!d)return;state.tasks.unshift(mkT({text:t,bucket:'tickler',startDate:d}));save();};
@@ -492,6 +619,42 @@ const impF=ev=>{const f=ev.target.files[0];if(!f)return;const r=new FileReader()
 const impT=()=>appJ($('jBx').value);
 const appJ=raw=>{try{state=mig(JSON.parse(String(raw).trim()));save();alert('Відновлено!');}catch(e){alert('Невірний JSON');}};
 const fRst=()=>{if(!confirm('Скинути все?'))return;state=defSt();save();};
+(function(){
+const ap=$('app');let el=null,sx=0,sy=0,dx=0,lk='';
+ap.addEventListener('touchstart',e=>{
+if(e.touches.length!==1||e.target.closest('button,a,input,select,textarea'))return;
+const w=e.target.closest('.sww');if(!w)return;
+el=w;sx=e.touches[0].clientX;sy=e.touches[0].clientY;dx=0;lk='';
+},{passive:true});
+ap.addEventListener('touchmove',e=>{
+if(!el)return;
+const t=e.touches[0],mx=t.clientX-sx,my=t.clientY-sy;
+if(!lk){if(Math.abs(my)>10&&Math.abs(my)>Math.abs(mx)){el=null;return;}if(Math.abs(mx)>12&&Math.abs(mx)>Math.abs(my)*1.3)lk='h';else return;}
+e.preventDefault();
+const cL=!!el.dataset.l;
+dx=cL?Math.max(-105,Math.min(105,mx)):Math.max(0,Math.min(105,mx));
+const c=el.querySelector('.swc'),b=el.querySelector('.swb');
+c.style.transition='none';c.style.transform=`translateX(${dx}px)`;
+b.style.opacity=Math.min(1,Math.abs(dx)/65);
+b.style.background=dx>0?'var(--gns)':el.dataset.l==='del'?'var(--rds)':'var(--yls)';
+},{passive:false});
+const end=()=>{
+if(!el)return;const w=el,c=w.querySelector('.swc'),b=w.querySelector('.swb'),id=w.dataset.tid,r=w.dataset.r,l=w.dataset.l;
+el=null;if(lk!=='h')return;
+swWas=true;setTimeout(()=>swWas=false,90);
+if(dx>=68){
+if(r==='flow'){c.style.transform='';b.style.opacity=0;openM('flow',id);return;}
+c.style.transition='transform .18s ease';c.style.transform='translateX(100%)';
+setTimeout(()=>dnT(id),160);return;
+}
+if(dx<=-68&&l){
+c.style.transition='transform .18s ease';c.style.transform='translateX(-100%)';
+setTimeout(()=>{if(l==='del')delT(id);else if(l==='week'){const t=state.tasks.find(x=>x.id===id);if(t)t.horizon='week';save();}},160);return;
+}
+c.style.transition='transform .18s ease';c.style.transform='';b.style.opacity=0;
+};
+ap.addEventListener('touchend',end);ap.addEventListener('touchcancel',end);
+})();
 let swOk=false;
 function updN(){const d=$('netD'),t=$('netT');if(!d||!t)return;if(!navigator.onLine){d.className='doff';t.textContent='Офлайн';}else if(swOk){d.className='dok';t.textContent='Офлайн готовий';}else{d.className='doff';t.textContent='Локально';}}
 if('serviceWorker' in navigator){navigator.serviceWorker.register('./sw.js').then(()=>navigator.serviceWorker.ready).then(()=>{swOk=true;updN();}).catch(()=>updN());}
