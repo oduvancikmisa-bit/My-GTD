@@ -31,6 +31,7 @@ button:active{transform:scale(.96);}
 .dock{pointer-events:auto;display:flex;gap:2px;padding:5px;border-radius:28px;background:var(--gl);backdrop-filter:blur(26px) saturate(190%);-webkit-backdrop-filter:blur(26px) saturate(190%);border:1px solid var(--bdh);box-shadow:var(--sh);}
 .tb{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;background:transparent;padding:7px 24px;min-width:92px;font-size:11px;font-weight:500;color:var(--mu);border-radius:22px;}.tb.on{color:var(--ac);background:var(--acs);font-weight:600;}
 .fab{pointer-events:auto;width:56px;height:56px;border-radius:50%;flex-shrink:0;padding:0;background:linear-gradient(145deg,#6ea0ff,#3f73ff);color:#fff;border:1px solid rgba(255,255,255,.35);box-shadow:0 8px 24px rgba(63,115,255,.45);}
+.tst{position:fixed;bottom:calc(78px + env(safe-area-inset-bottom));left:14px;right:14px;max-width:560px;margin:0 auto;z-index:55;background:var(--gl);backdrop-filter:blur(24px) saturate(190%);-webkit-backdrop-filter:blur(24px) saturate(190%);border:1px solid var(--bdh);box-shadow:var(--sh);border-radius:16px;padding:10px 12px;display:none;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;}.tst.on{display:flex;animation:up .18s ease;}
 .hrow{display:flex;gap:8px;overflow-x:auto;padding-bottom:2px;-webkit-overflow-scrolling:touch;scrollbar-width:none;}.hrow::-webkit-scrollbar{display:none;}
 .hchip{flex-shrink:0;display:flex;flex-direction:column;align-items:stretch;gap:5px;padding:10px 12px;border-radius:14px;background:var(--sf2);border:1px solid var(--bd);min-width:120px;text-align:left;}.hchip.on{background:var(--gns);border-color:rgba(52,211,153,.45);}.hdots{display:flex;gap:4px;align-items:center;}.hd{width:5px;height:5px;border-radius:50%;background:var(--bdh);display:inline-block;}.hd.on{background:var(--gn);}
 .sww{position:relative;overflow:hidden;border-bottom:1px solid var(--bd);}.sww:last-child{border-bottom:none;}
@@ -50,15 +51,18 @@ button:active{transform:scale(.96);}
 .mic{width:32px;height:32px;border-radius:10px;background:color-mix(in srgb,var(--c,var(--ac)) 18%,transparent);color:var(--c,var(--ac));display:flex;align-items:center;justify-content:center;flex-shrink:0;}.mic.big{width:40px;height:40px;border-radius:13px;}
 .mr{width:100%;display:flex;align-items:center;justify-content:flex-start;gap:13px;padding:14px;margin-bottom:9px;border-radius:18px;text-align:left;border:1px solid var(--bd);background:linear-gradient(90deg,color-mix(in srgb,var(--c) 15%,var(--sfs)),var(--sfs) 65%);}.mrt{font-size:16.5px;font-weight:700;}
 .bdg{background:var(--sec,var(--ac));color:var(--onsec,#fff);font-size:12px;font-weight:700;padding:1px 9px;border-radius:999px;}
+.seg{display:inline-flex;background:var(--sf2);border-radius:11px;padding:2px;}.seg button{background:transparent;padding:4px 12px;font-size:13px;border-radius:9px;color:var(--mu);}.seg button.on{background:var(--sec,var(--ac));color:var(--onsec,#fff);font-weight:600;}
 .sh{display:flex;align-items:center;gap:7px;font-size:13px;font-weight:700;color:var(--mu);margin:16px 4px 7px;}
 .ibw{margin-bottom:8px;border-radius:16px;overflow:hidden;border:1px solid var(--bd);}.ib{display:flex;align-items:center;gap:10px;padding:13px 14px;background:var(--sfs);border-left:4px solid var(--sec);cursor:pointer;}
 .db{width:46px;height:50px;border-radius:12px;background:var(--sf2);border:1px solid var(--bd);display:flex;flex-direction:column;align-items:center;justify-content:center;flex-shrink:0;}.db b{font-size:19px;line-height:1.05;color:var(--sec);}.db span{font-size:10px;font-weight:700;color:var(--mu);}
 .pbar{height:4px;border-radius:99px;background:var(--sf2);overflow:hidden;margin-top:6px;}.pfill{height:100%;border-radius:99px;background:var(--sec,var(--ac));transition:width .25s;}
-.subps{margin:8px 0 6px;padding-left:10px;border-left:2px solid color-mix(in srgb,var(--sec) 45%,transparent);}
-.subps .card{margin-bottom:8px;padding:11px 12px;background:var(--sf2);}
+.subps{margin:8px 0 6px;padding-left:10px;border-left:2px solid color-mix(in srgb,var(--sec) 45%,transparent);}.subps .card{margin-bottom:8px;padding:11px 12px;background:var(--sf2);}
 .pnote{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:7px 10px;background:var(--sf2);border-radius:10px;margin-bottom:5px;font-size:13.5px;}
 .abar{height:10px;border-radius:99px;overflow:hidden;display:flex;background:var(--sf2);margin:8px 0;}
 .plrow{display:flex;align-items:center;gap:10px;padding:9px 8px;border-radius:12px;cursor:pointer;border:1px solid transparent;margin-bottom:4px;}.plrow.on{background:color-mix(in srgb,var(--yl) 13%,transparent);border-color:rgba(251,191,36,.35);}
+.tbar{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;}.tlive{border-color:rgba(52,211,153,.45)!important;background:linear-gradient(90deg,var(--gns),var(--sf) 70%);}
+.pls{width:8px;height:8px;border-radius:50%;background:var(--gn);box-shadow:0 0 0 0 rgba(52,211,153,.6);animation:pls 1.6s infinite;display:inline-block;}
+@keyframes pls{0%{box-shadow:0 0 0 0 rgba(52,211,153,.6);}70%{box-shadow:0 0 0 7px rgba(52,211,153,0);}100%{box-shadow:0 0 0 0 rgba(52,211,153,0);}}
 .mbg{position:fixed;inset:0;background:rgba(0,0,0,.55);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);display:none;align-items:flex-end;justify-content:center;z-index:100;}.mbg.open{display:flex;}
 .mod{background:var(--sfs);border-top:1px solid var(--bdh);border-radius:24px 24px 0 0;padding:10px 16px calc(22px + env(safe-area-inset-bottom));width:100%;max-width:600px;max-height:90vh;overflow-y:auto;animation:up .2s cubic-bezier(.2,.9,.3,1);box-shadow:0 -10px 40px rgba(0,0,0,.35);}
 .gr{width:38px;height:4.5px;border-radius:99px;background:var(--bdh);margin:0 auto 12px;}
@@ -70,6 +74,7 @@ svg.ics{width:13px;height:13px;stroke:currentColor;fill:none;stroke-width:2;stro
 <body>
 <header class="top"><div class="npill"><span id="netD" class="doff"></span><span id="netT">Локально</span></div><button class="bs bo" onclick="toggleTheme()" id="thmB"></button></header>
 <main class="main" id="app"><div class="card sub">Завантаження...</div></main>
+<div id="tst" class="tst"></div>
 <div class="dw"><nav class="dock" id="tb"></nav><button class="fab" onclick="openQ()" aria-label="Нова думка"><svg class="ic" style="width:24px;height:24px;stroke-width:2.3" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button></div>
 
 <div class="mbg" id="tMod" onclick="if(event.target===this)cls('tMod')"><div class="mod"><div class="gr"></div>
@@ -139,13 +144,16 @@ trg:'<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/>',
 lnk:'<path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/>',
 shf:'<polyline points="16 3 21 3 21 8"/><line x1="4" y1="20" x2="21" y2="3"/><polyline points="21 16 21 21 16 21"/><line x1="15" y1="15" x2="21" y2="21"/><line x1="4" y1="4" x2="9" y2="9"/>',
 und:'<polyline points="9 14 4 9 9 4"/><path d="M20 20v-7a4 4 0 0 0-4-4H4"/>',
-edt:'<path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/>'
+edt:'<path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/>',
+pie:'<path d="M21.21 15.89A10 10 0 1 1 8 2.83"/><path d="M22 12A10 10 0 0 0 12 2v10z"/>',
+ply:'<polygon points="6 3 20 12 6 21 6 3"/>',
+stp:'<rect x="6" y="6" width="12" height="12" rx="2"/>'
 };
 const svg=(k,sm=0)=>`<svg class="${sm?'ics':'ic'}" viewBox="0 0 24 24">${IC[k]}</svg>`;
-const SEC={def:['#5b8cff','#2f6bff','#fff'],today:['#fbbf24','#d97706','#2b1c00'],inbox:['#38bdf8','#0284c7','#032033'],next:['#7b8cff','#3b4be0','#fff'],projects:['#a78bfa','#7c3aed','#1d0f40'],tickler:['#ff7a6b','#e5483a','#3a0b06'],waiting:['#2dd4bf','#0d9488','#04302b'],someday:['#a9acd8','#7a7fb0','#1a1c38']};
+const SEC={def:['#5b8cff','#2f6bff','#fff'],today:['#fbbf24','#d97706','#2b1c00'],inbox:['#38bdf8','#0284c7','#032033'],next:['#7b8cff','#3b4be0','#fff'],projects:['#a78bfa','#7c3aed','#1d0f40'],tickler:['#ff7a6b','#e5483a','#3a0b06'],waiting:['#2dd4bf','#0d9488','#04302b'],someday:['#a9acd8','#7a7fb0','#1a1c38'],time:['#34d399','#16a34a','#042418']};
 const A_COL=['#5b8cff','#34d399','#fbbf24','#a78bfa','#fb7185','#2dd4bf','#f97316','#94a3b8'];
 const sc=k=>(SEC[k]||SEC.def)[state.theme==='light'?1:0];
-const VM=['menu','inbox','next','projects','areas','search','tickler','waiting','someday','archive','review','settings'];
+const VM=['menu','inbox','next','projects','time','areas','search','tickler','waiting','someday','archive','review','settings'];
 const MN=['СІЧ','ЛЮТ','БЕР','КВІ','ТРА','ЧЕР','ЛИП','СЕР','ВЕР','ЖОВ','ЛИС','ГРУ'];
 const HORS=[['fire','Горить'],['today','Сьогодні'],['week','Тиждень'],['later','Потім']];
 const HL={fire:'Горить',today:'Сьогодні',week:'Цей тиждень',later:'Коли буде час'};
@@ -164,6 +172,9 @@ const aD=(s,n)=>{const d=pD(s);d.setDate(d.getDate()+n);return lD(d);};
 const wS=s=>{const d=pD(s);d.setDate(d.getDate()-((d.getDay()+6)%7));return lD(d);};
 const fD=s=>s?`${s.slice(8,10)}.${s.slice(5,7)}`:'';
 const dDf=s=>{if(!s)return 9999;const t=pD(s),n=new Date();n.setHours(0,0,0,0);return Math.round((t-n)/864e5);};
+const nowHM=(d=new Date())=>`${String(d.getHours()).padStart(2,'0')}:${String(d.getMinutes()).padStart(2,'0')}`;
+const fmtM=m=>{const v=Math.max(0,Math.round(m)),h=Math.floor(v/60),r=v%60;return h?(r?`${h}г ${r}хв`:`${h} год`):`${r} хв`;};
+const fmtH=m=>String(Math.round((m||0)/6)/10);
 const uid=()=>Math.random().toString(36).slice(2,10);
 const esc=s=>String(s||'').replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
 function lnkTxt(s){
@@ -182,7 +193,8 @@ return out+esc(s.slice(last));
 const mkT=o=>Object.assign({id:uid(),text:'',bucket:'inbox',horizon:'week',contexts:[state.contexts[0]||'@Дім'],mode:'focus',area:'',note:'',projectId:null,order:0,startDate:'',deadline:'',remindDate:'',category:'',createdAt:lD(),lastCheckedAt:lD(),completedAt:''},o);
 function defSt(){
 const td=lD(),p1=uid();
-return{v:5,tab:'today',mt:'menu',theme:'dark',fC:'Всі',fM:'Всі',fH:'Всі',pA:'Усі',pG:false,sQ:'',lRev:'',rSt:td,sDone:false,smF:'Усі',lastBackup:'',somedayCats:[...DEFCATS],
+return{v:6,tab:'today',mt:'menu',theme:'dark',fC:'Всі',fM:'Всі',fH:'Всі',pA:'Усі',pG:false,sQ:'',lRev:'',rSt:td,sDone:false,smF:'Усі',lastBackup:'',somedayCats:[...DEFCATS],
+timeBudgets:{},timeLogs:[],activeTimer:null,dayBounds:{focusEnd:'17:00',lightEnd:'19:30'},autoQuickMins:false,
 areas:['Навчання','Побут','Розвиток','Особисте'],contexts:['@Дім','@Магазин','@Універ','@Телефон','@Ноут'],
 habits:[{id:uid(),title:'Вода / Режим',type:'daily',target:1,area:'Особисте',createdAt:td,skipResetAt:td,history:{}},{id:uid(),title:'Спорт / Прогулянка',type:'weekly',target:3,area:'Особисте',createdAt:td,skipResetAt:td,history:{}}],
 projects:[{id:p1,name:'Порядок у справах',area:'Особисте',sequential:true,done:false,note:'',doneAt:'',parentId:null}],
@@ -200,6 +212,12 @@ if(!Array.isArray(s.areas)||!s.areas.length)s.areas=['Особисте'];
 if(!Array.isArray(s.somedayCats)||!s.somedayCats.length)s.somedayCats=[...DEFCATS];
 if(!Array.isArray(s.revC)||s.revC.length!==7)s.revC=Array(7).fill(false);
 if(!s.smF)s.smF='Усі'; if(!s.lastBackup)s.lastBackup=''; delete s.tTop;
+if(!s.timeBudgets||typeof s.timeBudgets!=='object')s.timeBudgets={};
+if(!Array.isArray(s.timeLogs))s.timeLogs=[];
+if(!s.dayBounds||typeof s.dayBounds!=='object')s.dayBounds={focusEnd:'17:00',lightEnd:'19:30'};
+s.dayBounds.focusEnd=s.dayBounds.focusEnd||'17:00';s.dayBounds.lightEnd=s.dayBounds.lightEnd||'19:30';
+s.autoQuickMins=!!s.autoQuickMins;
+if(s.activeTimer&&typeof s.activeTimer.startTs!=='number')s.activeTimer=null;
 const td=lD(),cats=s.somedayCats; if(!s.rSt)s.rSt=td;
 s.tasks=(s.tasks||[]).map(t=>{
 const n=Object.assign({id:uid(),text:'',bucket:'inbox',horizon:'week',contexts:[s.contexts[0]],mode:'focus',area:'',note:'',projectId:null,order:0,startDate:'',deadline:'',remindDate:'',category:'',createdAt:td,lastCheckedAt:td,completedAt:''},t);
@@ -216,14 +234,145 @@ s.habits=(s.habits||[]).map(h=>Object.assign({id:uid(),title:'',type:'daily',tar
 s.projects=(s.projects||[]).map(p=>Object.assign({id:uid(),name:'',area:s.areas[0],sequential:true,done:false,note:'',doneAt:'',parentId:null},p));
 const pids=new Set(s.projects.map(p=>p.id));
 s.projects.forEach(p=>{if(p.parentId&&(!pids.has(p.parentId)||p.parentId===p.id))p.parentId=null;});
-s.v=5; delete s.trackers; return s;
+s.v=6; delete s.trackers; return s;
 }
-let state=defSt(), opP=new Set(), smO=new Set(), selA='', shF=false, arT='t', eFn=null, swWas=false;
+let state=defSt(), opP=new Set(), smO=new Set(), selA='', shF=false, arT='t', tmW='cur', eFn=null, swWas=false, tstTm=null;
 const save=()=>{idbS(KEY,state);render();};
 const actSub=pid=>state.projects.filter(x=>x.parentId===pid&&!x.done);
 function allSubIds(pid,vis=new Set()){
 const res=[];if(vis.has(pid))return res;vis.add(pid);
 state.projects.filter(x=>x.parentId===pid).forEach(c=>{res.push(c.id,...allSubIds(c.id,vis));});return res;
+}
+function curPhase(){
+const hm=nowHM(),fe=state.dayBounds.focusEnd||'17:00',le=state.dayBounds.lightEnd||'19:30';
+return hm<fe?'focus':hm<le?'light':'rest';
+}
+function logArea(l,pm){
+if(l.kind==='rest')return '';
+if(l.projectId&&pm[l.projectId])return pm[l.projectId].area||'';
+return l.area||'';
+}
+function logsWeek(ws){const we=aD(ws,6);return state.timeLogs.filter(l=>l.date>=ws&&l.date<=we);}
+function tStats(logs){
+const pm={};state.projects.forEach(p=>pm[p.id]=p);
+const byA={},byP={};let rest=0,work=0;
+logs.forEach(l=>{
+if(l.kind==='rest'){rest+=l.mins;return;}
+work+=l.mins;
+const a=logArea(l,pm);if(a)byA[a]=(byA[a]||0)+l.mins;
+if(l.projectId&&pm[l.projectId]){
+let cur=pm[l.projectId],vis=new Set();
+while(cur&&!vis.has(cur.id)){vis.add(cur.id);byP[cur.id]=(byP[cur.id]||0)+l.mins;cur=cur.parentId?pm[cur.parentId]:null;}
+}
+});
+return{byA,byP,rest,work,tot:rest+work};
+}
+function recentTargets(){
+const res=[],seen=new Set(),add=(k,a,pid,l)=>{const key=`${k}|${a}|${pid||''}`;if(seen.has(key)||!l)return;seen.add(key);res.push({kind:k,area:a,projectId:pid||null,label:l});};
+add('rest','','','Відпочинок');
+[...state.timeLogs].reverse().forEach(l=>{
+if(l.kind==='rest')return;
+const p=l.projectId?state.projects.find(x=>x.id===l.projectId&&!x.done):null;
+if(p)add('work',p.area,p.id,p.name);else if(l.area&&state.areas.includes(l.area))add('work',l.area,null,l.area);
+});
+state.projects.filter(p=>!p.done).slice(0,4).forEach(p=>add('work',p.area,p.id,p.name));
+state.areas.forEach(a=>add('work',a,null,a));
+return res;
+}
+function timerStaleInfo(t){
+if(!t)return null;
+const now=Date.now(),elM=Math.round((now-t.startTs)/60000),sd=lD(new Date(t.startTs)),td=lD();
+if(t.ackMins&&elM<t.ackMins)return null;
+if(sd<td)return{reason:'night',elM};
+if(elM>=240)return{reason:'long',elM};
+const le=state.dayBounds.lightEnd||'19:30';
+if(t.kind==='work'&&t.ackDate!==td&&nowHM(new Date(t.startTs))<le&&nowHM()>=le)return{reason:'bound',elM,le};
+return null;
+}
+function chkStale(){
+const t=state.activeTimer;if(!t)return;
+const st=timerStaleInfo(t);if(!st||$('eMod').classList.contains('open'))return;
+const stD=new Date(t.startTs),stHm=nowHM(stD),sd=lD(stD),le=state.dayBounds.lightEnd||'19:30';
+let bMin=0;
+if(st.reason==='bound'||(sd===lD()&&stHm<le&&nowHM()>=le)){
+const[lh,lm]=le.split(':').map(Number),bt=new Date(stD);bt.setHours(lh,lm,0,0);
+bMin=Math.max(5,Math.round((bt.getTime()-t.startTs)/60000));
+}
+openE('Уточни час сесії',`<div class="f14 mb10">Сесія <b>«${esc(t.label)}»</b> стартувала ${sd===lD()?'о '+stHm:fD(sd)+' о '+stHm} (${fmtM(st.elM)} тому). Скільки реально тривала?</div>
+<div class="mg" style="margin-bottom:4px">
+<button class="mt" style="justify-content:center" onclick="resStale(30)">30 хв</button>
+<button class="mt" style="justify-content:center" onclick="resStale(60)">1 год</button>
+<button class="mt" style="justify-content:center" onclick="resStale(120)">2 год</button>
+${bMin?`<button class="mt" style="justify-content:center" onclick="resStale(${bMin})">До ${le}</button>`:`<button class="mt" style="justify-content:center" onclick="resStale(${Math.min(240,st.elM)})">Всі ${fmtM(Math.min(240,st.elM))}</button>`}
+</div>`,
+`<div class="sb"><button class="bs br" onclick="resStale(-1)">Не записувати</button><button class="bs bg" onclick="resStale(0)">Досі триває</button></div>`);
+}
+function resStale(m){
+const t=state.activeTimer;cls('eMod');if(!t)return;
+if(m===-1){state.activeTimer=null;save();return;}
+if(m===0){const el=Math.round((Date.now()-t.startTs)/60000);t.ackDate=lD();t.ackMins=el+120;save();return;}
+addLog({date:lD(new Date(t.startTs)),mins:m,kind:t.kind,area:t.area,projectId:t.projectId,label:t.label});
+state.activeTimer=null;save();
+}
+function addLog(o){state.timeLogs.push(Object.assign({id:uid(),date:lD(),mins:10,kind:'work',area:'',projectId:null,label:''},o));}
+function startTm(tgt){
+const cur=state.activeTimer;
+if(cur){
+if(cur.kind===tgt.kind&&cur.area===tgt.area&&(cur.projectId||null)===(tgt.projectId||null))return;
+if(timerStaleInfo(cur)){chkStale();return;}
+const m=Math.round((Date.now()-cur.startTs)/60000);
+if(m>=2)addLog({date:lD(new Date(cur.startTs)),mins:m,kind:cur.kind,area:cur.area,projectId:cur.projectId,label:cur.label});
+}
+state.activeTimer={startTs:Date.now(),kind:tgt.kind,area:tgt.area||'',projectId:tgt.projectId||null,label:tgt.label};
+save();
+}
+function stopTm(){
+const cur=state.activeTimer;if(!cur)return;
+if(timerStaleInfo(cur)){chkStale();return;}
+const sec=Math.round((Date.now()-cur.startTs)/1000);
+state.activeTimer=null;
+if(sec<30){save();showTst(`<span class="sub">Сесія &lt; 1 хв — скинуто</span>`);return;}
+const m=Math.max(1,Math.round(sec/60));
+addLog({date:lD(new Date(cur.startTs)),mins:m,kind:cur.kind,area:cur.area,projectId:cur.projectId,label:cur.label});
+save();showTst(`<span class="f14">Записано: <b>${esc(cur.label)}</b> · ${fmtM(m)}</span>`);
+}
+function openPickTm(){
+const tg=recentTargets();
+openE('Почати трекінг часу',`<div class="sub mb8">Обери справу або відпочинок (діючий інтервал збережеться автоматично):</div>
+<div style="max-height:50vh;overflow-y:auto">${tg.map((x,i)=>`<button class="plrow" style="width:100%;justify-content:space-between;background:var(--sf2);margin-bottom:6px" onclick="cls('eMod');startTm(recentTargets()[${i}])"><span class="f14" style="font-weight:600">${esc(x.label)}</span><span class="sub">${x.kind==='rest'?'Відпочинок':x.projectId?esc(x.area):'Ділянка'}</span></button>`).join('')}</div>`,
+`<button class="bo" style="width:100%" onclick="openAddLog()">+ Записати час вручну</button>`);
+}
+function openAddLog(defK='work'){
+const tg=recentTargets();
+openE('Записати час вручну',`<label class="sub">Куди витрачено час?</label>
+<select id="alTg" class="inp mt4 mb8">${tg.map((x,i)=>`<option value="${i}"${defK==='rest'&&x.kind==='rest'?' selected':''}>${esc(x.label)}${x.projectId?` (${esc(x.area)})`:''}</option>`).join('')}</select>
+<label class="sub">Скільки хвилин? (або обери нижче)</label>
+<div class="row mt4 mb8"><input id="alM" type="number" min="1" value="30" class="inp fx1"><input id="alD" type="date" value="${lD()}" class="inp fx1"></div>
+<div class="pills">${[15,30,45,60,90,120].map(m=>`<button type="button" class="pill" onclick="$('alM').value=${m}">${fmtM(m)}</button>`).join('')}</div>`,
+`<div class="sb"><span></span><button class="bp" onclick="svAddLog()">Записати</button></div>`);
+}
+function svAddLog(){
+const tg=recentTargets()[Number($('alTg').value)||0],m=Math.max(1,Math.round(Number($('alM').value)||0)),dt=$('alD').value||lD();
+if(!tg||!m)return;
+addLog({date:dt,mins:m,kind:tg.kind,area:tg.area,projectId:tg.projectId,label:tg.label});
+cls('eMod');save();showTst(`<span class="f14">+${fmtM(m)} → <b>${esc(tg.label)}</b></span>`);
+}
+function showTst(html,ms=3600){
+const el=$('tst');if(!el)return;
+clearTimeout(tstTm);el.innerHTML=html;el.classList.add('on');
+tstTm=setTimeout(()=>el.classList.remove('on'),ms);
+}
+const hideTst=()=>{clearTimeout(tstTm);$('tst').classList.remove('on');};
+function qLogTask(id,m){
+const t=state.tasks.find(x=>x.id===id);if(!t)return;
+const pr=t.projectId?state.projects.find(p=>p.id===t.projectId):null;
+const a=t.area||(pr?pr.area:'')||'Особисте';
+addLog({date:lD(),mins:m,kind:'work',area:a,projectId:t.projectId||null,label:t.text});
+save();showTst(`<span class="f14">+${fmtM(m)} → <b>${esc(pr?pr.name:a)}</b></span>`,2200);
+}
+function promptTaskTime(t){
+if(state.autoQuickMins&&t.mode==='quick'){qLogTask(t.id,10);return;}
+showTst(`<span class="sub">Час?</span><div class="row" style="gap:5px">${[10,20,40,60].map(m=>`<button class="bs bo" onclick="qLogTask('${t.id}',${m})">${fmtM(m)}</button>`).join('')}<button class="bs bo xbt" onclick="hideTst()">✕</button></div>`,4000);
 }
 function avN(){
 const td=lD(),pm={},fst={}; state.projects.forEach(p=>pm[p.id]=p);
@@ -287,6 +436,16 @@ ${sH?`<div class="pills"><button class="pill ${state.fH==='Всі'?'on':''}" onc
 <div class="pills" style="margin-bottom:2px"><button class="pill ${state.fC==='Всі'?'on':''}" onclick="state.fC='Всі';save()">Усі місця</button>${state.contexts.map((c,i)=>`<button class="pill ${state.fC===c?'on':''}" onclick="state.fC=state.contexts[${i}];save()">${esc(c)}</button>`).join('')}</div>
 </div>`:''}`;
 }
+function tmStrip(){
+const at=state.activeTimer,ph=curPhase(),db=state.dayBounds;
+if(at){
+const el=Math.max(0,Math.round((Date.now()-at.startTs)/60000));
+return `<div class="card tlive"><div class="tbar"><div class="ifx" style="gap:8px;min-width:0"><span class="pls"></span><div style="min-width:0"><div class="f14" style="font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${esc(at.label)}</div><div class="sub" id="tmEl">${fmtM(el)}</div></div></div><div class="row" style="gap:6px"><button class="bs bo" onclick="openPickTm()">Змінити</button><button class="bs bg" onclick="stopTm()">${svg('stp',1)} Стоп</button></div></div></div>`;
+}
+const phTx=ph==='focus'?`Фокус до ${db.focusEnd}`:ph==='light'?`Легкі справи до ${db.lightEnd}`:`Відпочинок після ${db.lightEnd}`;
+const tgs=recentTargets().filter(x=>x.kind!=='rest').slice(0,2);
+return `<div class="card"><div class="tbar"><span class="sub">${phTx}</span><div class="row" style="gap:5px">${tgs.map(x=>{const idx=recentTargets().findIndex(y=>y.kind===x.kind&&y.area===x.area&&y.projectId===x.projectId);return `<button class="bs bo" onclick="startTm(recentTargets()[${idx}])">${svg('ply',1)} ${esc(x.label)}</button>`;}).join('')}<button class="bs bo" onclick="startTm({kind:'rest',area:'',projectId:null,label:'Відпочинок'})">${svg('cld',1)} Відпочинок</button><button class="bs bo" onclick="openPickTm()">•••</button></div></div></div>`;
+}
 function vT(){
 const td=lD(),rD=state.lRev?-dDf(state.lRev):-dDf(state.rSt),nR=rD>=7,ni=state.tasks.filter(t=>t.bucket==='inbox').length;
 const dw=state.tasks.filter(t=>t.bucket==='waiting'&&t.remindDate&&t.remindDate<=td);
@@ -306,6 +465,7 @@ return `<div class="lt"><span>Сьогодні</span><button class="bs ${shF||hA
 ${ni?`<button class="bp" style="width:100%;margin-bottom:12px;padding:12px" onclick="setM('inbox')">${svg('inb',1)} Розібрати Вхідні (${ni})</button>`:''}
 ${nR?`<div class="card sb" style="border-color:rgba(91,140,255,.45)"><span class="f14 ifx">${svg('rfr',1)} Пора зробити <b>Тижневий огляд</b> (${state.lRev?`${rD} дн. тому`:'ще не робив'})</span><button class="bs bp" onclick="setM('review')">Відкрити</button></div>`:''}
 ${state.habits.length?`<div class="card"><div class="sb mb8"><strong class="f14">Звички</strong><button class="bs bo" onclick="setM('settings')">Змінити</button></div><div class="hrow">${state.habits.map(h=>{const dn=!!(h.history&&h.history[td]),wk=hWk(h,wS(td));return `<button class="hchip ${dn?'on':''}" onclick="togH('${h.id}')"><div class="ht">${dn?svg('chk',1):''}${esc(h.title)}</div><div class="sb"><span class="sub">${h.type==='weekly'?`${wk}/${h.target} тиж.`:'Щодня'}</span><span class="hdots">${hDts(h)}</span></div></button>`;}).join('')}</div></div>`:''}
+${tmStrip()}
 ${sH?`<div class="card cw"><div class="f14 mb8">Звичку <b>«${esc(sH.title)}»</b> пропущено ${hSk(sH)} разів. Залишаємо?</div><div class="row"><button class="bs bo" onclick="rstHS('${sH.id}')">Залишити</button><button class="bs br" onclick="delH('${sH.id}')">Видалити</button></div></div>`:''}
 ${sT?`<div class="card cw"><div class="f14 mb8">Задача висить ${-dDf(sT.lastCheckedAt||sT.createdAt)} дн.: <b>«${esc(sT.text)}»</b></div><div class="row"><button class="bs bp" onclick="openM('toProj','${sT.id}')">У Проєкт</button><button class="bs bo" onclick="mvSm('${sT.id}')">Колись</button><button class="bs br" onclick="delT('${sT.id}')">Видалити</button><button class="bs bg" onclick="kpSt('${sT.id}')">Зроблю</button></div></div>`:''}
 ${dw.length?`<div class="card cw"><strong class="f14" style="color:var(--yl)">Очікування до перевірки:</strong>${dw.map(w=>`<div class="sb bt"><span class="f14">${esc(w.text)} <span class="sub">(${fD(w.remindDate)})</span></span><div class="row"><button class="bs bg" onclick="dnT('${w.id}')">${svg('chk',1)}</button><button class="bs bo" onclick="snzW('${w.id}')">+3д</button></div></div>`).join('')}</div>`:''}
@@ -370,15 +530,62 @@ ${lH||`<div class="card sub">Немає проєктів у цій ділянц�
 function vM(){
 const m=state.mt; if(m==='menu')return vMenu();
 const bk=`<button class="bs bo mb8" onclick="setM('menu')">← Меню</button>`;
-const f={inbox:vI,next:vN,projects:vP,areas:vA,search:vSr,tickler:vTk,waiting:vWt,someday:vSm,archive:vAr,review:vRv,settings:vSt}[m];
+const f={inbox:vI,next:vN,projects:vP,time:vTm,areas:vA,search:vSr,tickler:vTk,waiting:vWt,someday:vSm,archive:vAr,review:vRv,settings:vSt}[m];
 return bk+(f?f():'');
 }
 function vMenu(){
-const c=b=>state.tasks.filter(t=>t.bucket===b).length,ni=c('inbox');
-const big=[['inbox','inb','Вхідні','Розібрати думки',ni],['next','blt','Наступні дії','Що робити далі',0],['projects','prj','Проєкти','Цілі й підпроєкти',0]];
+const c=b=>state.tasks.filter(t=>t.bucket===b).length,ni=c('inbox'),ws=wS(lD()),wkT=tStats(logsWeek(ws)).tot;
+const big=[['inbox','inb','Вхідні','Розібрати думки',ni],['next','blt','Наступні дії','Що робити далі',0],['projects','prj','Проєкти','Цілі й підпроєкти',0],['time','pie','Час і баланс',wkT?`Цього тижня: ${fmtH(wkT)} год`:'Бюджет тижня і трекінг',0]];
 const tl=[['tickler','cal','Майбутнє','tickler',`${c('tickler')} відкл.`],['waiting','clk','Очікування','waiting',`${c('waiting')} справ`],['someday','cld','Колись','someday',`${c('someday')} ідей`],['areas','lay','Ділянки','',`${state.areas.length} сфер`],['review','rfr','Огляд тижня','','Чеклист'],['archive','trp','Архів','',`${c('done')} викон.`],['search','src','Пошук','','Усі задачі'],['settings','cog','Налаштування','','Бекап і поля']];
 return `<div class="lt"><span>Ще</span></div>${big.map(([k,ic,l,s,b])=>`<button class="mr" style="--c:${sc(k)}" onclick="setM('${k}')"><div class="mic big">${svg(ic)}</div><div class="fx1"><div class="mrt">${l}</div><div class="sub">${s}</div></div>${b>0?`<span class="bdg" style="--sec:${sc(k)};--onsec:${state.theme==='light'?'#fff':SEC[k][2]}">${b}</span>`:''}</button>`).join('')}
 <div class="mg mt8">${tl.map(([id,ic,l,k,s])=>`<button class="mt" style="--c:${k?sc(k):'var(--mu)'}" onclick="setM('${id}')"><div class="mic">${svg(ic)}</div><div><div>${l}</div><span class="sub">${s}</span></div></button>`).join('')}</div><div class="card sub">Події з часом тримай у <b>Google Календарі</b>, а довгі списки й довідники — в <b>Apple Notes</b>.</div>`;
+}
+function vTm(){
+const ws=tmW==='cur'?wS(lD()):aD(wS(lD()),-7),logs=logsWeek(ws),st=tStats(logs),b=state.timeBudgets;
+const rowB=(lbl,mins,planH,sub=0)=>{
+const pM=(planH||0)*60,pct=pM?Math.min(100,Math.round(mins*100/pM)):0;
+return `<div style="margin:${sub?'4px 0 6px 12px':'8px 0 10px'}"><div class="sb"><span style="font-size:${sub?'13':'14.5'}px;font-weight:${sub?500:600}">${sub?'↳ ':''}${esc(lbl)}</span><span class="sub"><b>${fmtH(mins)}</b>${planH?` / ${planH} год`:' год'}</span></div>${planH?`<div class="pbar"><div class="pfill" style="width:${pct}%"></div></div>`:''}</div>`;
+};
+const activeP=state.projects.filter(p=>!p.done);
+let areasHtml=state.areas.map(a=>{
+const aM=st.byA[a]||0,aPlan=Number(b['area:'+a]||0);
+const subPs=activeP.filter(p=>p.area===a&&(Number(b['proj:'+p.id]||0)>0||(st.byP[p.id]||0)>=10));
+return rowB(a,aM,aPlan,0)+subPs.map(p=>rowB(p.name,st.byP[p.id]||0,Number(b['proj:'+p.id]||0),1)).join('');
+}).join('');
+const rec=[...logs].reverse().slice(0,12);
+return `<div class="lt"><span>Час і баланс</span><button class="bs bp" onclick="openBudgets()">Норми</button></div>
+${tmStrip()}
+<div class="card"><div class="sb mb8"><div class="seg"><button class="${tmW==='cur'?'on':''}" onclick="tmW='cur';render()">Цей тиждень</button><button class="${tmW==='prev'?'on':''}" onclick="tmW='prev';render()">Минулий</button></div><button class="bs bo" onclick="openAddLog()">+ Записати</button></div>
+<div class="sub mb8">Разом: <b>${fmtH(st.tot)} год</b> (Справи: ${fmtH(st.work)} · Відпочинок: ${fmtH(st.rest)})</div>
+${areasHtml}
+${rowB('Відпочинок',st.rest,Number(b.rest||0),0)}
+</div>
+<div class="card"><div class="sb mb6"><strong class="f14">Межі дня</strong><button class="bs bo" onclick="openBounds()">Змінити</button></div>
+<div class="sub">Фокус до <b>${state.dayBounds.focusEnd}</b> · Легкі до <b>${state.dayBounds.lightEnd}</b> · Далі відпочинок</div>
+<label class="row sub mt8 cp"><input type="checkbox" class="cb18" ${state.autoQuickMins?'checked':''} onchange="state.autoQuickMins=this.checked;save()"> Зараховувати +10 хв автоматично для &lt;15хв задач</label>
+</div>
+${rec.length?`<div class="card"><strong class="f14">Записи за обраний тиждень</strong><div class="mt8">${rec.map(l=>`<div class="sb" style="padding:6px 0;border-top:1px solid var(--bd)"><span class="f14 fx1">${esc(l.label)} <span class="sub">· ${fD(l.date)} · ${fmtM(l.mins)}</span></span><button class="bs bo xbt" onclick="delLog('${l.id}')">✕</button></div>`).join('')}</div></div>`:''}`;
+}
+const delLog=id=>{state.timeLogs=state.timeLogs.filter(x=>x.id!==id);save();};
+function openBudgets(){
+const b=state.timeBudgets,ps=state.projects.filter(p=>!p.done);
+openE('Тижневі норми (год)',`<div class="sub mb10">Вкажи план годин на тиждень (0 або пусто — без ліміту).</div>
+${state.areas.map((a,i)=>`<div class="sb mb8"><span class="f14" style="font-weight:600">${esc(a)}</span><input id="bgA_${i}" type="number" min="0" step="0.5" value="${b['area:'+a]||''}" placeholder="0" class="inp inps" style="width:86px;text-align:right"></div>`).join('')}
+<div class="sb mb10"><span class="f14" style="font-weight:600;color:var(--gn)">Відпочинок</span><input id="bgR" type="number" min="0" step="0.5" value="${b.rest||''}" placeholder="0" class="inp inps" style="width:86px;text-align:right"></div>
+${ps.length?`<div class="bt"><div class="sub mb8">Окремі проєкти / предмети (опц.):</div>${ps.map((p,i)=>`<div class="sb mb6"><span class="sub fx1">${esc(p.name)} (${esc(p.area)})</span><input id="bgP_${i}" type="number" min="0" step="0.5" value="${b['proj:'+p.id]||''}" placeholder="0" class="inp inps" style="width:86px;text-align:right"></div>`).join('')}</div>`:''}`,
+`<div class="sb"><span></span><button class="bp" onclick="svBudgets()">Зберегти</button></div>`);
+}
+function svBudgets(){
+const nb={};
+state.areas.forEach((a,i)=>{const v=Number($('bgA_'+i).value);if(v>0)nb['area:'+a]=v;});
+const r=Number($('bgR').value);if(r>0)nb.rest=r;
+state.projects.filter(p=>!p.done).forEach((p,i)=>{const el=$('bgP_'+i),v=el?Number(el.value):0;if(v>0)nb['proj:'+p.id]=v;});
+state.timeBudgets=nb;cls('eMod');save();
+}
+function openBounds(){
+openE('Межі дня',`<div class="sub mb10">Після другої межі активний таймер роботи запропонує зупинитись.</div>
+<div class="row mb10"><div class="f1"><label class="sub">Важка робота до</label><input id="bdF" type="time" value="${state.dayBounds.focusEnd}" class="inp mt4"></div><div class="f1"><label class="sub">Дрібне до (далі відпочинок)</label><input id="bdL" type="time" value="${state.dayBounds.lightEnd}" class="inp mt4"></div></div>`,
+`<div class="sb"><span></span><button class="bp" onclick="state.dayBounds={focusEnd:$('bdF').value||'17:00',lightEnd:$('bdL').value||'19:30'};cls('eMod');save()">Зберегти</button></div>`);
 }
 function vA(){
 if(!selA||!state.areas.includes(selA))selA=state.areas[0]||'';
@@ -440,7 +647,10 @@ const d7=state.tasks.filter(t=>t.bucket==='done'&&t.completedAt&&dDf(t.completed
 const cnt={};d7.forEach(t=>{const a=t.area||(t.projectId&&pm[t.projectId]?pm[t.projectId].area:'')||'Без ділянки';cnt[a]=(cnt[a]||0)+1;});
 const ent=Object.entries(cnt).sort((a,b)=>b[1]-a[1]),tot=d7.length;
 const bal=tot?`<div class="card"><div class="sb mb6"><strong class="f14">Баланс ділянок за 7 днів</strong><span class="sub">${tot} викон.</span></div><div class="abar">${ent.map(([a,n],i)=>`<div style="width:${n*100/tot}%;background:${A_COL[i%A_COL.length]}"></div>`).join('')}</div><div class="tmeta" style="gap:10px">${ent.map(([a,n],i)=>`<span class="ifx"><i class="dot" style="background:${A_COL[i%A_COL.length]}"></i>${esc(a)}: <b>${Math.round(n*100/tot)}%</b> (${n})</span>`).join('')}</div></div>`:'';
-return `<div class="lt"><span>Огляд тижня</span></div>${bal}<div class="card"><div class="sub mb8">${lr}</div>${st.map((s,i)=>{
+const wSt=tStats(logsWeek(wS(td))),tb=state.timeBudgets;
+const tRows=state.areas.filter(a=>(wSt.byA[a]||0)>0||tb['area:'+a]).map(a=>`<span class="sub">${esc(a)}: <b>${fmtH(wSt.byA[a]||0)}</b>${tb['area:'+a]?`/${tb['area:'+a]}г`:'г'}</span>`).join(' · ');
+const tCard=`<div class="card"><div class="sb mb6"><strong class="f14">Час цього тижня (${fmtH(wSt.tot)} год)</strong><button class="bs bo" onclick="openBudgets()">Коригувати норми</button></div><div class="row" style="gap:8px">${tRows||'<span class="sub">Ще немає записів</span>'}${(wSt.rest||tb.rest)?`<span class="sub"> · Відпочинок: <b>${fmtH(wSt.rest)}</b>${tb.rest?`/${tb.rest}г`:'г'}</span>`:''}</div></div>`;
+return `<div class="lt"><span>Огляд тижня</span></div>${bal}${tCard}<div class="card"><div class="sub mb8">${lr}</div>${st.map((s,i)=>{
 const h=hints[i];
 return `<div class="ti" onclick="state.revC[${i}]=!state.revC[${i}];save()"><button class="tc ${state.revC[i]?'ok':''}">${state.revC[i]?svg('chk'):''}</button><div class="tbdy"><div class="ttx" style="${state.revC[i]?'text-decoration:line-through;color:var(--mu)':''}">${s}</div>${h?`<div class="sb mt4"><span class="sub" style="color:${h[4]}">${h[0]}</span>${h[1]?`<button class="bs bo" style="padding:3px 9px;font-size:12px" onclick="event.stopPropagation();setM('${h[2]||h[3]}')">${h[1]}</button>`:''}</div>`:''}</div></div>`;
 }).join('')}</div><button class="bg" style="width:100%" onclick="finR()">${svg('chk',1)} Завершити огляд тижня</button>`;
@@ -473,15 +683,17 @@ function openEOD(){rEOD();$('eMod').classList.add('open');}
 function rEOD(){
 const td=lD(),tm=aD(td,1),dTd=state.tasks.filter(t=>t.bucket==='done'&&t.completedAt===td).length;
 const hDn=state.habits.filter(h=>h.history&&h.history[td]).length;
+const tdSt=tStats(state.timeLogs.filter(l=>l.date===td));
 const rem=state.tasks.filter(t=>t.bucket==='next'&&(t.horizon==='today'||t.horizon==='fire'));
 const cands=avN().filter(t=>t.bucket==='next'&&(t.horizon==='fire'||t.horizon==='today'||t.horizon==='week'));
 const tmr=cands.filter(t=>t.horizon==='fire'||t.horizon==='today').length;
 const wake=state.tasks.filter(t=>t.bucket==='tickler'&&t.startDate===tm).length;
 $('eT').textContent='Завершити день';
-$('eB').innerHTML=`<div class="card" style="background:var(--sf2);margin-bottom:10px"><div class="sb"><span>Сьогодні закрито: <b>${dTd}</b> задач</span><span class="sub">Звички: ${hDn}/${state.habits.length}</span></div></div>
+$('eB').innerHTML=`<div class="card" style="background:var(--sf2);margin-bottom:10px"><div class="sb"><span>Закрито: <b>${dTd}</b> · Звички: <b>${hDn}/${state.habits.length}</b></span><button class="bs bo" onclick="openAddLog()">+ Час</button></div><div class="sub mt4">Час сьогодні: Справи <b>${fmtM(tdSt.work)}</b> · Відпочинок <b>${fmtM(tdSt.rest)}</b></div></div>
 ${rem.length?`<div class="sb mb6"><strong class="f14">Залишилось у фокусі (${rem.length})</strong><button class="bs bo" onclick="eodClr()">Усі «Сьогодні» → Тиждень</button></div><div class="mb10">${rem.map(t=>`<div class="sb" style="padding:6px 0;border-bottom:1px solid var(--bd)"><span class="f14 fx1">${esc(t.text)}</span><button class="bs bo" onclick="eodWk('${t.id}')">У Тиждень</button></div>`).join('')}</div>`:''}
 <div class="sb mb6"><strong class="f14">План на завтра (${tmr}${wake?` + ${wake} з дати`:''})</strong><span class="sub">Обери потрібне на ранок</span></div>
-<div style="max-height:42vh;overflow-y:auto">${cands.length?cands.map(t=>{const on=t.horizon==='today'||t.horizon==='fire';return `<div class="plrow ${on?'on':''}" onclick="eodTg('${t.id}')"><span class="dot d-${t.horizon}"></span><span class="f14 fx1">${esc(t.text)}</span><span class="sub">${on?'У плані':'Тиждень'}</span></div>`;}).join(''):'<div class="sub">Немає активних задач у Тижні.</div>'}</div>`;
+<div style="max-height:30vh;overflow-y:auto;margin-bottom:10px">${cands.length?cands.map(t=>{const on=t.horizon==='today'||t.horizon==='fire';return `<div class="plrow ${on?'on':''}" onclick="eodTg('${t.id}')"><span class="dot d-${t.horizon}"></span><span class="f14 fx1">${esc(t.text)}</span><span class="sub">${on?'У плані':'Тиждень'}</span></div>`;}).join(''):'<div class="sub">Немає активних задач у Тижні.</div>'}</div>
+<div class="bt"><div class="sub mb6">Межі на завтра:</div><div class="row"><div class="f1"><label class="sub">Фокус до</label><input type="time" value="${state.dayBounds.focusEnd}" onchange="state.dayBounds.focusEnd=this.value||'17:00';idbS(KEY,state);render()" class="inp inps mt4"></div><div class="f1"><label class="sub">Легке до (потім відп.)</label><input type="time" value="${state.dayBounds.lightEnd}" onchange="state.dayBounds.lightEnd=this.value||'19:30';idbS(KEY,state);render()" class="inp inps mt4"></div></div></div>`;
 $('eF').innerHTML=`<button class="bp" style="width:100%" onclick="cls('eMod')">Готово</button>`;
 }
 const eodWk=id=>{const t=state.tasks.find(x=>x.id===id);if(t)t.horizon='week';idbS(KEY,state);rEOD();render();};
@@ -513,7 +725,7 @@ openE('Легка справа',`<div class="card" style="background:var(--sf2);
 }
 const openQ=()=>{$('qMod').classList.add('open');setTimeout(()=>$('qIn').focus(),80);};
 const subQ=()=>{const i=$('qIn'),t=i.value.trim();if(!t)return;state.tasks.unshift(mkT({text:t}));i.value='';cls('qMod');save();};
-const dnT=id=>{const t=state.tasks.find(x=>x.id===id);if(t){t.bucket='done';t.completedAt=lD();}save();return (t&&t.projectId)?chkLast(t.projectId):false;};
+const dnT=id=>{const t=state.tasks.find(x=>x.id===id);if(t){t.bucket='done';t.completedAt=lD();}save();const ask=(t&&t.projectId)?chkLast(t.projectId):false;if(!ask&&t)promptTaskTime(t);return ask;};
 const delT=id=>{state.tasks=state.tasks.filter(x=>x.id!==id);save();};
 const rstT=id=>{const t=state.tasks.find(x=>x.id===id);if(t){t.bucket='next';t.completedAt='';t.lastCheckedAt=lD();if(t.projectId&&!state.projects.some(p=>p.id===t.projectId&&!p.done))t.projectId=null;}save();};
 const snzW=id=>{const t=state.tasks.find(x=>x.id===id);if(t)t.remindDate=aD(lD(),3);save();};
@@ -582,7 +794,7 @@ const mvP=(id,dir)=>{const p=state.projects.find(x=>x.id===id);if(!p)return;cons
 const tPS=id=>{const p=state.projects.find(x=>x.id===id);if(p)p.sequential=!p.sequential;save();};
 const dnP=id=>{const p=state.projects.find(x=>x.id===id);if(p&&confirm(`Завершити "${p.name}"?`)){p.done=true;p.doneAt=lD();save();if(p.parentId)chkLast(p.parentId);}};
 const rstP=id=>{const p=state.projects.find(x=>x.id===id);if(p){p.done=false;p.doneAt='';if(p.parentId&&!state.projects.some(x=>x.id===p.parentId&&!x.done))p.parentId=null;}save();};
-const dlP=id=>{if(!confirm('Видалити проєкт?'))return;const p=state.projects.find(x=>x.id===id);opP.delete(id);state.projects.forEach(c=>{if(c.parentId===id)c.parentId=p?p.parentId:null;});state.projects=state.projects.filter(x=>x.id!==id);state.tasks=state.tasks.filter(t=>t.projectId!==id||t.bucket==='done');save();};
+const dlP=id=>{if(!confirm('Видалити проєкт?'))return;const p=state.projects.find(x=>x.id===id);opP.delete(id);delete state.timeBudgets['proj:'+id];state.projects.forEach(c=>{if(c.parentId===id)c.parentId=p?p.parentId:null;});state.projects=state.projects.filter(x=>x.id!==id);state.tasks=state.tasks.filter(t=>t.projectId!==id||t.bucket==='done');state.timeLogs.forEach(l=>{if(l.projectId===id)l.projectId=null;});if(state.activeTimer&&state.activeTimer.projectId===id)state.activeTimer.projectId=null;save();};
 const addS=pid=>{const i=$('stp_'+pid),txt=i.value.trim();if(!txt)return;const ex=state.tasks.filter(t=>t.projectId===pid&&t.bucket==='next'),pr=state.projects.find(p=>p.id===pid);state.tasks.push(mkT({text:txt,bucket:'next',horizon:sH[pid]||'week',mode:sM[pid]||'focus',contexts:[...gSC(pid)],area:pr?pr.area:'',projectId:pid,order:ex.length?Math.max(...ex.map(x=>x.order||0))+1:1,deadline:$('sd_'+pid).value}));save();};
 const mvS=(pid,tid,dir)=>{const st=state.tasks.filter(t=>t.projectId===pid&&t.bucket==='next').sort((a,b)=>(a.order||0)-(b.order||0)),i=st.findIndex(x=>x.id===tid),j=i+dir;if(i<0||j<0||j>=st.length)return;st.forEach((s,x)=>s.order=x);const t=st[i].order;st[i].order=st[j].order;st[j].order=t;save();};
 const wkT=id=>{const t=state.tasks.find(x=>x.id===id);if(t){t.bucket='next';t.startDate='';t.lastCheckedAt=lD();}save();};
@@ -592,8 +804,8 @@ const aC=()=>{let v=$('nCI').value.trim();if(!v)return;if(!v.startsWith('@'))v='
 const rC=i=>{const o=state.contexts[i];let n=prompt('Нова назва:',o);if(!n)return;n=n.trim();if(!n)return;if(!n.startsWith('@'))n='@'+n;if(n===o||state.contexts.includes(n))return;state.contexts[i]=n;state.tasks.forEach(t=>{t.contexts=(t.contexts||[]).map(c=>c===o?n:c);});if(state.fC===o)state.fC=n;save();};
 const dC=i=>{if(state.contexts.length<=1){alert('Мінімум 1 контекст');return;}const r=state.contexts.splice(i,1)[0];state.tasks.forEach(t=>{t.contexts=(t.contexts||[]).filter(c=>c!==r);if(!t.contexts.length)t.contexts=[state.contexts[0]];});if(state.fC===r)state.fC='Всі';save();};
 const aA=()=>{const v=$('nAI').value.trim();if(v&&!state.areas.includes(v))state.areas.push(v);save();};
-const rA=i=>{const o=state.areas[i];let n=prompt('Нова назва:',o);if(!n)return;n=n.trim();if(!n||n===o||state.areas.includes(n))return;state.areas[i]=n;state.projects.forEach(p=>{if(p.area===o)p.area=n;});state.tasks.forEach(t=>{if(t.area===o)t.area=n;});state.habits.forEach(h=>{if(h.area===o)h.area=n;});if(state.pA===o)state.pA=n;save();};
-const dA=i=>{if(state.areas.length<=1){alert('Мінімум 1 ділянка');return;}const r=state.areas.splice(i,1)[0];state.projects.forEach(p=>{if(p.area===r)p.area=state.areas[0];});state.tasks.forEach(t=>{if(t.area===r)t.area='';});state.habits.forEach(h=>{if(h.area===r)h.area='';});if(state.pA===r)state.pA='Усі';save();};
+const rA=i=>{const o=state.areas[i];let n=prompt('Нова назва:',o);if(!n)return;n=n.trim();if(!n||n===o||state.areas.includes(n))return;state.areas[i]=n;state.projects.forEach(p=>{if(p.area===o)p.area=n;});state.tasks.forEach(t=>{if(t.area===o)t.area=n;});state.habits.forEach(h=>{if(h.area===o)h.area=n;});state.timeLogs.forEach(l=>{if(l.area===o)l.area=n;});if(state.timeBudgets['area:'+o]){state.timeBudgets['area:'+n]=state.timeBudgets['area:'+o];delete state.timeBudgets['area:'+o];}if(state.activeTimer&&state.activeTimer.area===o)state.activeTimer.area=n;if(state.pA===o)state.pA=n;save();};
+const dA=i=>{if(state.areas.length<=1){alert('Мінімум 1 ділянка');return;}const r=state.areas.splice(i,1)[0];state.projects.forEach(p=>{if(p.area===r)p.area=state.areas[0];});state.tasks.forEach(t=>{if(t.area===r)t.area='';});state.habits.forEach(h=>{if(h.area===r)h.area='';});delete state.timeBudgets['area:'+r];if(state.pA===r)state.pA='Усі';save();};
 const aK=()=>{const v=$('nKI').value.trim();if(v&&!state.somedayCats.includes(v))state.somedayCats.push(v);save();};
 const rK=i=>{const o=state.somedayCats[i];let n=prompt('Нова назва:',o);if(!n)return;n=n.trim();if(!n||n===o||state.somedayCats.includes(n))return;state.somedayCats[i]=n;state.tasks.forEach(t=>{if(t.category===o)t.category=n;});if(state.smF===o)state.smF=n;if(smO.has(o)){smO.delete(o);smO.add(n);}save();};
 const dK=i=>{if(state.somedayCats.length<=1){alert('Мінімум 1 категорія');return;}const r=state.somedayCats.splice(i,1)[0];state.tasks.forEach(t=>{if(t.category===r)t.category=state.somedayCats[0];});if(state.smF===r)state.smF='Усі';save();};
@@ -647,11 +859,13 @@ c.style.transition='transform .18s ease';c.style.transform='';b.style.opacity=0;
 };
 ap.addEventListener('touchend',end);ap.addEventListener('touchcancel',end);
 })();
+setInterval(()=>{const at=state.activeTimer,el=$('tmEl');if(at&&el)el.textContent=fmtM(Math.max(0,Math.round((Date.now()-at.startTs)/60000)));if(at)chkStale();},15000);
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'){render();chkStale();}});
 let swOk=false;
 function updN(){const d=$('netD'),t=$('netT');if(!d||!t)return;if(!navigator.onLine){d.className='doff';t.textContent='Офлайн';}else if(swOk){d.className='dok';t.textContent='Офлайн готовий';}else{d.className='doff';t.textContent='Локально';}}
 if('serviceWorker' in navigator){navigator.serviceWorker.register('./sw.js').then(()=>navigator.serviceWorker.ready).then(()=>{swOk=true;updN();}).catch(()=>updN());}
 window.addEventListener('online',updN);window.addEventListener('offline',updN);
-(async function(){const s=await idbG(KEY);if(s)state=mig(s);render();updN();})();
+(async function(){const s=await idbG(KEY);if(s)state=mig(s);render();updN();chkStale();})();
 </script>
 </body>
 </html>
