@@ -1166,16 +1166,15 @@ function menuCardsHtml(){
 const td=lD(),ws=wS(td),wkT=tStats(logsWeek(ws)).tot;
 const dueW=state.tasks.filter(t=>t.bucket==='waiting'&&t.remindDate&&t.remindDate<=td).length;
 const hero=[
-['projects','prj','Проєкти','Цілі й підпроєкти','c-prj','#7c3aed'],
-['time','pie','Сфери і час',wkT?`Навчання тижня: ${fmtH(wkT)} год`:'Бюджет, предмети та ділянки','c-tim','#059669'],
-['summary','rfr','Підсумки','Огляд тижня, архів і кошик','c-sum','#007aff']
+['projects','prj','Проєкти','Цілі й підпроєкти',0,'c-prj','#7c3aed'],
+['time','pie','Сфери і час',wkT?`Навчання тижня: ${fmtH(wkT)} год`:'Бюджет, предмети та ділянки',0,'c-tim','#059669'],
+['summary','rfr','Підсумки','Огляд тижня, архів і кошик',0,'c-sum','#007aff']
 ];
 const rows=[
 ['later','cal','Відкладені','Майбутнє · Очікування · Колись',dueW,'c-lat','#ea580c'],
 ['settings','cog','Налаштування','Сфери, трекінг, контексти, бекап',0,'c-set','#475569']
 ];
-const rowH=(arr,big)=>{
-const[k,ic,l,s,b,clsC,hex]=big?arr:[arr[0],arr[1],arr[2],arr[3],arr[4],arr[5],arr[6]];
+const rowH=([k,ic,l,s,b,clsC,hex],big)=>{
 return `<button class="mrow" onclick="setM('${k}')"><span class="mic ${big?'big':''} ${clsC}" style="background-color:${hex};color:#fff">${svg(ic)}</span><span class="mr-in"><span class="fx1" style="min-width:0;display:block"><span class="mrt" style="display:block">${l}</span><span class="sub tn" style="display:block">${s}</span></span>${b>0?`<span class="bdg tn">${b}</span>`:''}<span class="chev">${svg('chv',1)}</span></span></button>`;
 };
 return `<div class="mgrp">${hero.map(x=>rowH(x,1)).join('')}</div>
